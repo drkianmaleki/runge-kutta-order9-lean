@@ -1,0 +1,4 @@
+# built by Lean, downloaded by Lake
+.lake/
+# left behind by Python
+__pycache__/

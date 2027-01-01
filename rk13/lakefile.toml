@@ -1,0 +1,24 @@
+name = "rk13"
+version = "3.0.0"
+defaultTargets = ["RK", "RKExtra", "Spec13", "Proofs13"]
+
+# The 13-stage package of 19 December 2026, unchanged: definitions, data, certificates.
+[[lean_lib]]
+name = "RK"
+
+[[lean_lib]]
+name = "RKExtra"
+
+# The claims, as named propositions. Trusted: a person reads them.
+[[lean_lib]]
+name = "Spec13"
+globs = ["Spec13.+"]
+
+# One file per proved claim, written by the harness.
+[[lean_lib]]
+name = "Proofs13"
+globs = ["Proofs13.+"]
+
+# Written by the judge: every claim that is proved together with all it uses, without hypotheses.
+[[lean_lib]]
+name = "Closed13"
