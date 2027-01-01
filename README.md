@@ -4,6 +4,8 @@ This repository holds 18 explicit Runge–Kutta methods with 13 stages and exact
 
 A person set the method of this work and directed it, and AI models carried out a large part of it. The section "Who did what" has the details. This README itself was written by Claude (Fable 5.2, an AI model made by Anthropic) on 31 December 2026, from the records of the project, and the author of the repository read it before it was published. Please read the section "What this does not say" before quoting anything from here.
 
+A second part, on explicit Runge–Kutta methods of order 9 with 12 stages, is in preparation and will be added when its Lean proofs are complete.
+
 ## What is here
 
 - `rk13/`: the Lean project.
