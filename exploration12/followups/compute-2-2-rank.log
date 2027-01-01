@@ -1,0 +1,48 @@
+# compute-2-2-rank.py  args=none  exit=0  timed_out=False  seconds=37.1  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)
+# ---- stdout
+36 equations, 33 unknowns
+== Part 1: the rank of the Jacobian matrix at the three points of compute-2-2.py, computed exactly
+trial 0 Jacobian rank: 33 (expected 33)
+PASS trial 0: rank 33 in all three ways: (a) DomainMatrix over Q 33, (b) own elimination with fractions 33, (c) modulo 2^61 - 1 33
+trial 1 Jacobian rank: 33 (expected 33)
+PASS trial 1: rank 33 in all three ways: (a) DomainMatrix over Q 33, (b) own elimination with fractions 33, (c) modulo 2^61 - 1 33
+trial 2 Jacobian rank: 33 (expected 33)
+PASS trial 2: rank 33 in all three ways: (a) DomainMatrix over Q 33, (b) own elimination with fractions 33, (c) modulo 2^61 - 1 33
+== Part 2: the elimination that sympy's Matrix.rank() uses, on the matrix of trial 0
+  the matrix: 36 by 33, 355 of its 1188 entries are not zero; the largest numerator or denominator has 99 bits
+  after step  1 of 33: the largest numerator or denominator below the pivot rows has 142 bits
+  after step  2 of 33: the largest numerator or denominator below the pivot rows has 234 bits
+  after step  3 of 33: the largest numerator or denominator below the pivot rows has 427 bits
+  after step  4 of 33: the largest numerator or denominator below the pivot rows has 786 bits
+  after step  5 of 33: the largest numerator or denominator below the pivot rows has 1516 bits
+  after step  6 of 33: the largest numerator or denominator below the pivot rows has 2960 bits
+  after step  7 of 33: the largest numerator or denominator below the pivot rows has 5851 bits
+  after step  8 of 33: the largest numerator or denominator below the pivot rows has 6196 bits
+  after step  9 of 33: the largest numerator or denominator below the pivot rows has 6916 bits
+  after step 10 of 33: the largest numerator or denominator below the pivot rows has 8677 bits
+  after step 11 of 33: the largest numerator or denominator below the pivot rows has 10063 bits
+  after step 12 of 33: the largest numerator or denominator below the pivot rows has 14921 bits
+  after step 13 of 33: the largest numerator or denominator below the pivot rows has 17545 bits
+  after step 14 of 33: the largest numerator or denominator below the pivot rows has 18029 bits
+  after step 15 of 33: the largest numerator or denominator below the pivot rows has 30879 bits
+  after step 16 of 33: the largest numerator or denominator below the pivot rows has 38420 bits
+  after step 17 of 33: the largest numerator or denominator below the pivot rows has 53413 bits
+  after step 18 of 33: the largest numerator or denominator below the pivot rows has 60320 bits
+  after step 19 of 33: the largest numerator or denominator below the pivot rows has 91136 bits
+  after step 20 of 33: the largest numerator or denominator below the pivot rows has 157704 bits
+PASS Part 2: after 20 of the 33 steps the largest entry is more than 1000 times as long as at the start (157704 bits, from 99)
+  sympy's own Matrix.rank() on the first k columns of the same matrix (the times depend on the computer):
+  INFO k = 18: rank 18, 0.44 s
+PASS Part 2: Matrix.rank() of the first 18 columns is 18
+  INFO k = 19: rank 19, 0.89 s, 2.0 times the time for k = 18
+PASS Part 2: Matrix.rank() of the first 19 columns is 19
+  INFO k = 20: rank 20, 2.04 s, 2.3 times the time for k = 19
+PASS Part 2: Matrix.rank() of the first 20 columns is 20
+  INFO k = 21: rank 21, 5.62 s, 2.8 times the time for k = 20
+PASS Part 2: Matrix.rank() of the first 21 columns is 21
+  INFO k = 22: rank 22, 18.36 s, 3.3 times the time for k = 21
+PASS Part 2: Matrix.rank() of the first 22 columns is 22
+Exact: Part 1 (rational numbers, and integers modulo a prime) and the sizes in Part 2. The times in Part 2 are measurements.
+ALL PASS
+
+# ---- stderr

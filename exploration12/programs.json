@@ -56,6 +56,21 @@
     "error": "",
     "verdict": "ran to the end",
     "checked_in": "checks-2026-12-10"
+   },
+   "public_input": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.1,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 9,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "K5  Aq in span(q,cq) on J      rel.resid 0.1829668384726591 (expected NOT small at 13 stages)",
+    "error": "",
+    "verdict": "ran to the end",
+    "given": "S1.float.json"
    }
   },
   {
@@ -105,6 +120,7 @@
     "timed_out": true,
     "seconds": null,
     "where": "",
+    "partial": true,
     "pass_lines": 0,
     "fail_lines": 0,
     "output_lines": 3,
@@ -112,9 +128,24 @@
     "says_some_fail": false,
     "last_line": "eq1 - (2 c3/3) eq0 == 0: True",
     "error": "",
-    "partial": true,
     "verdict": "not finished",
     "checked_in": "checks-2026-12-10"
+   },
+   "january": {
+    "exit": null,
+    "timed_out": false,
+    "seconds": 1996.7,
+    "where": "limit=43200  stopped=by-the-project  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run of 1 January 2027, started 2027-01-01 17:24:43 UTC; the project stopped it after 33 minutes, when followups/compute-2-2-rank.py had shown that it does not finish; the lines under stderr are what Python printed when it was stopped)",
+    "stopped_by_project": true,
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 3,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "eq1 - (2 c3/3) eq0 == 0: True",
+    "error": "_, pivots, _ = _row_reduce(mat, iszerofunc, simpfunc, normalize_last=True,",
+    "verdict": "stopped by the project",
+    "file": "outputs/compute-2-2-partial-2027-01-01.log"
    }
   },
   {
@@ -309,6 +340,7 @@
     "timed_out": true,
     "seconds": null,
     "where": "",
+    "partial": true,
     "pass_lines": 0,
     "fail_lines": 0,
     "output_lines": 38,
@@ -316,9 +348,23 @@
     "says_some_fail": false,
     "last_line": "S0 seed 3 : no root found in 300 tries",
     "error": "",
-    "partial": true,
     "verdict": "not finished",
     "checked_in": "checks-2026-12-10"
+   },
+   "january": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1987.8,
+    "where": "limit=43200  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run of 1 January 2027, started 2027-01-01 17:24:43 UTC)",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 40,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "S0 seed 5 : no root found in 300 tries",
+    "error": "",
+    "verdict": "ran to the end",
+    "file": "outputs/compute-6-2.log"
    }
   },
   {
@@ -407,6 +453,21 @@
     "error": "",
     "verdict": "ran to the end",
     "checked_in": "checks-2026-12-10"
+   },
+   "public_input": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 12,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "j=8  dimE=13  dimD=11  pi=7  n=0",
+    "error": "",
+    "verdict": "ran to the end",
+    "given": "S1.float.json"
    }
   },
   {
@@ -437,6 +498,21 @@
     "error": "",
     "verdict": "ran to the end",
     "checked_in": "checks-2026-12-10"
+   },
+   "public_input": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 8,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "stages 9,10 share node 0.333333: level(e_i-e_j) = 3, level((e_i-e_j)A) = 2",
+    "error": "",
+    "verdict": "ran to the end",
+    "given": "S1.float.json"
    }
   },
   {
@@ -467,6 +543,21 @@
     "error": "",
     "verdict": "ran to the end",
     "checked_in": "checks-2026-12-10"
+   },
+   "public_input": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 13,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "[(np.float64(0.0), np.float64(-0.8022959183673469)), (np.float64(0.5), np.float64(-1.0396825396825458)), (np.float64(0.071429), np.float64(1.34716849537931)), (np.float64(0.8), np.float64(-1.3751494187418158)), (np.float64(0.333333), np.float64(-1.0039424860853408)), (np.float64(0.75), np.float64(0.5112781954886998)), (np.float64(0.583333), np.float64(2.1304808148662318)), (np.float64(1.0), np.float64(0.23214285714285715))]",
+    "error": "",
+    "verdict": "ran to the end",
+    "given": "S1.float.json"
    }
   },
   {
@@ -497,6 +588,21 @@
     "error": "",
     "verdict": "ran to the end",
     "checked_in": "checks-2026-12-10"
+   },
+   "public_input": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 19,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "top identity r=4 (expect 0): 5.55e-17",
+    "error": "",
+    "verdict": "ran to the end",
+    "given": "S1.float.json"
    }
   },
   {
@@ -527,6 +633,21 @@
     "error": "",
     "verdict": "ran to the end",
     "checked_in": "checks-2026-12-10"
+   },
+   "public_input": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 18,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "support of Delta_2: [1, 5, 6, 7, 8, 9, 10, 11, 12]  node values there: [0.0, 0.071428571, 0.333333333, 0.5, 0.583333333, 0.666666667, 0.75, 0.8]",
+    "error": "",
+    "verdict": "ran to the end",
+    "given": "S1.float.json"
    }
   },
   {
@@ -557,6 +678,21 @@
     "error": "",
     "verdict": "ran to the end",
     "checked_in": "checks-2026-12-10"
+   },
+   "public_input": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 5.2,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 7,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "supp tau: [2, 3, 4]  node values there: [0.215439856, 0.375, 0.5]",
+    "error": "",
+    "verdict": "ran to the end",
+    "given": "S1.float.json"
    }
   },
   {
@@ -587,6 +723,21 @@
     "error": "",
     "verdict": "ran to the end",
     "checked_in": "checks-2026-12-10"
+   },
+   "public_input": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 10.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 13,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "Delta_4 on E_4 (expect ~0): 6.64e-16   at stage s: 0.00e+00   max entry: 1.78e-01",
+    "error": "",
+    "verdict": "ran to the end",
+    "given": "S1.float.json"
    }
   },
   {
@@ -1111,6 +1262,21 @@
     "error": "",
     "verdict": "ran to the end",
     "checked_in": "checks-2026-12-10"
+   },
+   "public_input": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.1,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)",
+    "pass_lines": 1,
+    "fail_lines": 0,
+    "output_lines": 29,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "PASS",
+    "error": "",
+    "verdict": "ran to the end",
+    "given": "S1.float.json"
    }
   },
   {
@@ -1578,6 +1744,21 @@
     "error": "",
     "verdict": "ALL PASS",
     "checked_in": "checks-2026-12-10-run3"
+   },
+   "public_input": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)",
+    "pass_lines": 59,
+    "fail_lines": 0,
+    "output_lines": 79,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "given": "a folder with the 19 entries of coefficients/ as floating-point numbers"
    }
   },
   {
@@ -5032,6 +5213,192 @@
     "verdict": "ALL PASS",
     "checked_in": "checks-2026-12-28-run9"
    }
+  }
+ ],
+ "followups": [
+  {
+   "program": "compute-17-1-corrected",
+   "file": "followups/compute-17-1-corrected.py",
+   "runs": true,
+   "reads": [],
+   "written": "December 2026",
+   "stored": {
+    "exit": 1,
+    "timed_out": false,
+    "seconds": 0.7,
+    "header": true,
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 5,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "17.1(a) OK: I_y((t-1)(t-eta)^2) = -(1-y)^2 * (positive definite form)",
+    "error": "AssertionError",
+    "verdict": "stopped with an error"
+   }
+  },
+  {
+   "program": "compute-17-1-corrected-b",
+   "file": "followups/compute-17-1-corrected-b.py",
+   "runs": true,
+   "reads": [],
+   "written": "December 2026",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.1,
+    "header": true,
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 6,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "Part 3 OK: (CI) and Lemma 17.2 on 20 random D(1) tableaux (draws breaking the builder precondition skipped)",
+    "error": "",
+    "verdict": "ran to the end"
+   }
+  },
+  {
+   "program": "followup-33Be-and-T",
+   "file": "followups/followup-33Be-and-T.py",
+   "runs": true,
+   "reads": [],
+   "written": "December 2026",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "header": true,
+    "pass_lines": 4,
+    "fail_lines": 0,
+    "output_lines": 5,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
+   "program": "compute-97-1-joined",
+   "file": "followups/compute-97-1-joined.py",
+   "runs": true,
+   "reads": [],
+   "written": "December 2026",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.6,
+    "header": true,
+    "pass_lines": 7,
+    "fail_lines": 0,
+    "output_lines": 24,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
+   "program": "shared_factor",
+   "file": "followups/shared_factor.py",
+   "runs": true,
+   "reads": [
+    "compute-91-1",
+    "compute-92-1",
+    "compute-102-1"
+   ],
+   "written": "December 2026",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": null,
+    "header": false,
+    "pass_lines": 9,
+    "fail_lines": 2,
+    "output_lines": 78,
+    "says_all_pass": false,
+    "says_some_fail": true,
+    "last_line": "SOME FAIL",
+    "error": "",
+    "verdict": "SOME FAIL"
+   }
+  },
+  {
+   "program": "compute-153-1-fixed",
+   "file": "followups/compute-153-1-fixed.py",
+   "runs": true,
+   "reads": [],
+   "written": "December 2026",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "header": true,
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 30,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "Not tested: Theorem 153A (no 12-stage data), Proposition 153C(b), (c).",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
+   "program": "diag_157",
+   "file": "followups/diag_157.py",
+   "runs": true,
+   "reads": [],
+   "written": "December 2026",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "header": true,
+    "pass_lines": 5,
+    "fail_lines": 0,
+    "output_lines": 31,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS t=1s",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
+   "program": "compute-2-2-rank",
+   "file": "followups/compute-2-2-rank.py",
+   "runs": true,
+   "reads": [],
+   "written": "1 January 2027",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 37.1,
+    "header": true,
+    "pass_lines": 9,
+    "fail_lines": 0,
+    "output_lines": 44,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
+   "program": "join_97",
+   "file": "followups/join_97.py",
+   "runs": false,
+   "why_not": "it reads the two parts of the model's reply in session 97 from a file of the project that is not in this repository"
+  },
+  {
+   "program": "fix_153",
+   "file": "followups/fix_153.py",
+   "runs": false,
+   "why_not": "it reads a program from the project's own folders and writes beside them"
   }
  ]
 }

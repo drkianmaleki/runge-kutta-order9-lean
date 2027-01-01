@@ -1,16 +1,18 @@
-# The 171 programs and what each gave in December 2026
+# The 171 programs and what each gave
 
-Written by a program from the files in `programs/` and `outputs/`. Nothing in this file was written by hand, and nothing was run to make it: the results are the stored ones.
+Written by a program from the files in `programs/`, `outputs/` and `outputs-public-input/`. Nothing in this file was written by hand, and nothing was run to make it: the results are the stored ones.
 
-## How to read the table
+The first table holds the results of December 2026. Two shorter tables after it hold what was run on 1 January 2027: the ten programs that read a tableau, and the two programs that had not finished in December.
+
+## How to read the tables
 
 - **Result** is read off the stored output. `ALL PASS` and `SOME FAIL` are the program's own words, usually its last line; a program with a FAIL line counts as `SOME FAIL`. "ran to the end" means that the program ended without an error and printed values but no such line; whether the values confirm the session's claim is then a matter of reading the output beside the session's text. "stopped with an error" means that Python ended with an exception, which the last column names.
-- **"not finished"** means that the program did not end within 10 minutes in December, and that a second try, with a limit of 60 minutes, was still running when its output so far was copied. That partial output is `outputs/<program>-partial.log`; no complete output of these programs is stored.
+- **"not finished"** means that the program did not end within 10 minutes in December, and that a second try, with a limit of 60 minutes, was still running when its output so far was copied. That partial output is `outputs/<program>-partial.log`. Both programs were started again on 1 January 2027, and the last table of this file says what that gave.
 - **PASS / FAIL** count the lines of the output that begin with these words. Each such line names the check that it reports.
-- **Input** says whether the program reads a file. Ten programs read a tableau. In December they were given a 13-stage tableau of the project that is not in this repository, so `run_all.py` gives them the method `S1` of Part 1 and does not compare their results.
-- **Libraries** are those of sympy, mpmath and numpy that the program imports. A program that imports only sympy computes exactly, with rational or algebraic numbers. mpmath and numpy are used for numbers with many digits and for floating-point numbers.
+- **Input** says whether the program reads a file. Ten programs read a tableau. In December they were given tableaux of the project that are not in this repository, and the first table shows what they gave then. On 1 January 2027 they were run on the methods of Part 1, which are in this repository; the second table shows that.
+- **Libraries** are those of sympy, mpmath and numpy that the program imports. sympy computes exactly, with rational and algebraic numbers and with polynomials, and it can also evaluate a number to a chosen number of digits (`N`, `evalf`, `nroots`). mpmath and numpy compute with numbers of many digits and with floating-point numbers. The column therefore does not say which steps of a program are exact: that is a matter of reading the program, and many programs state it in their last lines.
 
-## The results in short
+## The results of December 2026 in short
 
 - ALL PASS: 129
 - ran to the end: 27
@@ -32,7 +34,7 @@ By run:
 | 8 | 15 | 13 | 0 | 2 | 0 | 0 |
 | 9 | 17 | 15 | 0 | 1 | 1 | 0 |
 
-## The programs
+## The programs, as they ran in December 2026
 
 | Program | Session | Run | Written | Lines | Libraries | Input | Result | PASS | FAIL | Seconds | Last line of the output, or the error |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -207,3 +209,31 @@ By run:
 | `compute-167-1` | 167 | 9 | 2026-12-28 00:33 | 48 | sympy |  | ALL PASS | 5 | 0 | 0.8 | ALL PASS |
 | `compute-168-1` | 168 | 9 | 2026-12-28 00:39 | 35 | sympy |  | ALL PASS | 5 | 0 | 1.2 | ALL PASS |
 | `compute-169-1` | 169 | 9 | 2026-12-28 00:46 | 81 | sympy |  | ALL PASS | 13 | 0 | 1.3 | ALL PASS |
+
+## The ten programs that read a tableau, on the methods of Part 1 (1 January 2027)
+
+In December these programs were given tableaux of the project that are not in this repository. On 1 January 2027 `run_all.py` ran them on the methods of Part 1, whose coefficients are in the folder `coefficients/` of this repository. A program that reads one tableau was given the method `S1`, as floating-point numbers. `compute-49-1` reads a folder of tableaux and was given all 19 entries of `coefficients/`. The outputs are in `outputs-public-input/`, and `run_all.py` compares a new run with them.
+
+| Program | Given | Result | PASS | FAIL | Seconds | Last line of the output, or the error |
+|---|---|---|---|---|---|---|
+| `compute-1-2` | S1.float.json | ran to the end | 0 | 0 | 0.1 | K5 Aq in span(q,cq) on J rel.resid 0.1829668384726591 (expected NOT small at 13 stages) |
+| `compute-9-1` | S1.float.json | ran to the end | 0 | 0 | 0.6 | j=8 dimE=13 dimD=11 pi=7 n=0 |
+| `compute-10-1` | S1.float.json | ran to the end | 0 | 0 | 0.4 | stages 9,10 share node 0.333333: level(e_i-e_j) = 3, level((e_i-e_j)A) = 2 |
+| `compute-11-1` | S1.float.json | ran to the end | 0 | 0 | 0.6 | [(np.float64(0.0), np.float64(-0.8022959183673469)), (np.float64(0.5), np.float64(-1.0396825396825458)), (n... |
+| `compute-12-1` | S1.float.json | ran to the end | 0 | 0 | 0.4 | top identity r=4 (expect 0): 5.55e-17 |
+| `compute-13-1` | S1.float.json | ran to the end | 0 | 0 | 0.5 | support of Delta_2: [1, 5, 6, 7, 8, 9, 10, 11, 12] node values there: [0.0, 0.071428571, 0.333333333, 0.5,... |
+| `compute-14-1` | S1.float.json | ran to the end | 0 | 0 | 5.2 | supp tau: [2, 3, 4] node values there: [0.215439856, 0.375, 0.5] |
+| `compute-15-1` | S1.float.json | ran to the end | 0 | 0 | 10.4 | Delta_4 on E_4 (expect ~0): 6.64e-16 at stage s: 0.00e+00 max entry: 1.78e-01 |
+| `compute-33-1` | S1.float.json | ran to the end | 1 | 0 | 0.1 | PASS |
+| `compute-49-1` | a folder with the 19 entries of coefficients/ as floating-point numbers | ALL PASS | 59 | 0 | 0.5 | ALL PASS |
+
+## The two programs that had not finished in December, on 1 January 2027
+
+Both were started again on 1 January 2027, in the environment of December, with a limit of 12 hours each.
+
+| Program | Result | PASS | FAIL | Minutes | Output | Last line of the output |
+|---|---|---|---|---|---|---|
+| `compute-2-2` | stopped by the project | 0 | 0 | 33 | `outputs/compute-2-2-partial-2027-01-01.log` | eq1 - (2 c3/3) eq0 == 0: True |
+| `compute-6-2` | ran to the end | 0 | 0 | 33 | `outputs/compute-6-2.log` | S0 seed 5 : no root found in 300 tries |
+
+"stopped by the project" means that the program was still running when the project ended it. For `compute-2-2` the reason is in `FOLLOWUPS.md`: the follow-up program `followups/compute-2-2-rank.py` measures why it does not finish, and computes its three ranks in another way.

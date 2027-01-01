@@ -1,0 +1,13 @@
+# compute-1-2.py  args=S1.float.json  exit=0  timed_out=False  seconds=0.1  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)
+# ---- stdout
+|Delta_1| = 7.25249795902232e-16  b_2 = 0.0  q_s = -0.6179976610356357  Delta_2[stage 1] = 0.0005314625850341764
+K1  b∘q = alpha c Delta_2      rel.resid 0.9593988878365528 alpha [-1.98298104]
+K1' b∘q in span(D2, cD2)       rel.resid 0.7294472450450996 coef [ 23.6369895  -39.39041728]
+L4  (c-1)b∘q = h(c)Delta_2     rel.resid 0.43510488382911505 h [ 18.609212   -70.83460884  65.19734396]
+K2  (b∘q)A = v'(c)Delta_2      rel.resid 0.17985783315881576 v' [-26.18855037  55.78087017 -27.37921675]
+K3  Delta_2 A = lin*Delta_2    rel.resid 1.9765349835553278e-14 root 0.583333333333333 c_{s-1} 0.5833333333333334
+K4  Delta_3 = lin*Delta_2      rel.resid 4.6268420594839766e-15
+K4  Delta_4 = quad*Delta_2     rel.resid 6.396727641029637e-15
+K5  Aq in span(q,cq) on J      rel.resid 0.1829668384726591 (expected NOT small at 13 stages)
+
+# ---- stderr

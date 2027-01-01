@@ -1,6 +1,10 @@
 # Corrected copies and follow-up programs of the project
 
-The 171 programs in `programs/` are kept as the model wrote them. Where one of them stopped for a reason of code, or left a question, the project wrote a corrected copy or a follow-up program in December 2026. Claude wrote these too, in the project's chat, and not the model of the runs. They are kept here as records with their outputs. `run_all.py` does not run them, and some of them read files of the project that are not in this repository.
+The 171 programs in `programs/` are kept as the model wrote them. Where one of them stopped for a reason of code, left a question, or did not finish, the project wrote a corrected copy or a follow-up program: in December 2026, and one more on 1 January 2027. Claude wrote them in the project's chat, outside the nine runs. They are kept here with their outputs.
+
+`run_all.py` runs the 8 of them that are programs of their own, and compares each result with the stored one. The other two, `join_97.py` and `fix_153.py`, built a corrected copy from files of the project. They are kept as records and are not run: `join_97.py` because it reads the two parts of the model's reply in session 97 from a file of the project that is not in this repository; `fix_153.py` because it reads a program from the project's own folders and writes beside them. What they built is compared with the originals in the last section.
+
+## The files
 
 | File | What it is |
 |---|---|
@@ -20,3 +24,29 @@ The 171 programs in `programs/` are kept as the model wrote them. Where one of t
 | `followups/compute-153-1-fixed.log` | output of compute-153-1-fixed.py |
 | `followups/diag_157.py` | an exact diagnostic for the two FAIL lines of compute-157-1 |
 | `followups/diag_157.log` | output of diag_157.py |
+| `followups/compute-2-2-rank.py` | written on 1 January 2027: the three ranks that compute-2-2 was written to print, each computed exactly in three ways, and a measurement of why compute-2-2 does not finish |
+| `followups/compute-2-2-rank.log` | output of compute-2-2-rank.py |
+
+## The stored results
+
+Read off the stored outputs, in the same way as in `PROGRAMS.md`.
+
+| Program | Written | Result | PASS | FAIL | Last line of the output, or the error |
+|---|---|---|---|---|---|
+| `followups/compute-17-1-corrected.py` | December 2026 | stopped with an error | 0 | 0 | AssertionError |
+| `followups/compute-17-1-corrected-b.py` | December 2026 | ran to the end | 0 | 0 | Part 3 OK: (CI) and Lemma 17.2 on 20 random D(1) tableaux (draws breaking the builder precondition skipped) |
+| `followups/followup-33Be-and-T.py` | December 2026 | ALL PASS | 4 | 0 | ALL PASS |
+| `followups/compute-97-1-joined.py` | December 2026 | ALL PASS | 7 | 0 | ALL PASS |
+| `followups/shared_factor.py` | December 2026 | SOME FAIL | 9 | 2 | SOME FAIL |
+| `followups/compute-153-1-fixed.py` | December 2026 | ALL PASS | 10 | 0 | Not tested: Theorem 153A (no 12-stage data), Proposition 153C(b), (c). |
+| `followups/diag_157.py` | December 2026 | ALL PASS | 5 | 0 | ALL PASS t=1s |
+| `followups/compute-2-2-rank.py` | 1 January 2027 | ALL PASS | 9 | 0 | ALL PASS |
+
+## How the corrected copies differ from the originals
+
+Checked by the program that wrote this file, on the files of this folder.
+
+- `followups/compute-17-1-corrected.py` and `programs/compute-17-1.py`: line 2 of the original changed (line 2 of the copy); line 26 of the original changed (line 26 of the copy). Every other line is the same.
+- `followups/compute-17-1-corrected-b.py` and `programs/compute-17-1.py`: line 2 of the original changed (line 2 of the copy); line 26 of the original changed (line 26 of the copy); line 50 of the original changed (lines 50 to 51 of the copy); line 68 of the original changed (lines 69 to 71 of the copy). Every other line is the same.
+- `followups/compute-153-1-fixed.py` and `programs/compute-153-1.py`: 5 lines added before line 1 of the original (lines 1 to 5 of the copy); line 37 of the original changed (line 42 of the copy). Every other line is the same.
+- `followups/compute-97-1-joined.py` and `programs/compute-97-1.py`: after two head lines, lines 3 to 96 of the joined program are lines 4 to 97 of the original, which is all of it except its three head lines and its last line, the line that was cut. The other 54 lines of the joined program stand as one block in the model's account, `account/run-6-sessions-83-to-102.md`.

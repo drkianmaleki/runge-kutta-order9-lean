@@ -1,0 +1,14 @@
+# compute-2-2.py  args=none  exit=None  timed_out=False  seconds=1996.7  limit=43200  stopped=by-the-project  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run of 1 January 2027, started 2027-01-01 17:24:43 UTC; the project stopped it after 33 minutes, when followups/compute-2-2-rank.py had shown that it does not finish; the lines under stderr are what Python printed when it was stopped)
+# ---- stdout
+36 equations, 33 unknowns
+identically zero: [4, 5] (expected [4, 5])
+eq1 - (2 c3/3) eq0 == 0: True
+
+# ---- stderr
+Traceback (most recent call last):
+  File "<this folder>/programs/compute-2-2.py", line 32, in <module>
+    print("trial", trial, "Jacobian rank:", J.subs(pt).rank(), "(expected 33)")
+  File "/usr/local/lib/python3.10/dist-packages/sympy/matrices/matrixbase.py", line 3115, in rank
+    return _rank(self, iszerofunc=iszerofunc, simplify=simplify)
+  File "/usr/local/lib/python3.10/dist-packages/sympy/matrices/reductions.py", line 242, in _rank
+    _, pivots, _ = _row_reduce(mat, iszerofunc, simpfunc, normalize_last=True,
