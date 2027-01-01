@@ -1,0 +1,37 @@
+name = "rk12"
+version = "0.1.0"
+defaultTargets = ["Spec12", "Blueprint12", "Proofs12"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+# Mathlib, at the version made for the Lean version in lean-toolchain. The two are changed together.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+# Track 13: its definition of trees, density and order is used here too.
+[[require]]
+name = "rk13"
+path = "../rk13"
+
+# The definitions and the final claims. Trusted: a person reads them.
+[[lean_lib]]
+name = "Spec12"
+globs = ["Spec12.+"]
+
+# The claims in between, as named propositions. Fixed while proofs are looked for; no person has to approve them.
+[[lean_lib]]
+name = "Blueprint12"
+globs = ["Blueprint12.+"]
+
+# One file per proved claim, written by the harness.
+[[lean_lib]]
+name = "Proofs12"
+globs = ["Proofs12.+"]
+
+# Written by the judge: every claim that is proved together with all it uses, without hypotheses.
+[[lean_lib]]
+name = "Closed12"
