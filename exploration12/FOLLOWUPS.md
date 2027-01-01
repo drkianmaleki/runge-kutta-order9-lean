@@ -1,8 +1,8 @@
 # Corrected copies and follow-up programs of the project
 
-The 171 programs in `programs/` are kept as the model wrote them. Where one of them stopped for a reason of code, left a question, or did not finish, the project wrote a corrected copy or a follow-up program: in December 2026, and one more on 1 January 2027. Claude wrote them in the project's chat, outside the nine runs. They are kept here with their outputs.
+The 171 programs in `programs/` are kept as the model wrote them. Where one of them stopped for a reason of code, left a question, or did not finish, the project wrote a corrected copy or a follow-up program, in December 2026 and on 1 January 2027. Claude wrote them in the project's chat, outside the nine runs. They are kept here with their outputs. The files named `certificate-row-...` are exact forms of last steps that the model's table has on numbers; the folder's `README.md` says what they show.
 
-`run_all.py` runs the 8 of them that are programs of their own, and compares each result with the stored one. The other two, `join_97.py` and `fix_153.py`, built a corrected copy from files of the project. They are kept as records and are not run: `join_97.py` because it reads the two parts of the model's reply in session 97 from a file of the project that is not in this repository; `fix_153.py` because it reads a program from the project's own folders and writes beside them. What they built is compared with the originals in the last section.
+`run_all.py` runs the 9 of them that are programs of their own, and compares each result with the stored one. The other two, `join_97.py` and `fix_153.py`, built a corrected copy from files of the project. They are kept as records and are not run: `join_97.py` because it reads the two parts of the model's reply in session 97 from a file of the project that is not in this repository; `fix_153.py` because it reads a program from the project's own folders and writes beside them. What they built is compared with the originals in the last section.
 
 ## The files
 
@@ -26,6 +26,8 @@ The 171 programs in `programs/` are kept as the model wrote them. Where one of t
 | `followups/diag_157.log` | output of diag_157.py |
 | `followups/compute-2-2-rank.py` | written on 1 January 2027: the three ranks that compute-2-2 was written to print, each computed exactly in three ways, and a measurement of why compute-2-2 does not finish |
 | `followups/compute-2-2-rank.log` | output of compute-2-2-rank.py |
+| `followups/certificate-row-18.py` | written on 1 January 2027: an exact form of the last step of row 18 (12 not in T) of the model's table, the condition (R9), which compute-128-1 decides on 60-digit numbers |
+| `followups/certificate-row-18.log` | output of certificate-row-18.py |
 
 ## The stored results
 
@@ -41,6 +43,7 @@ Read off the stored outputs, in the same way as in `PROGRAMS.md`.
 | `followups/compute-153-1-fixed.py` | December 2026 | ALL PASS | 10 | 0 | Not tested: Theorem 153A (no 12-stage data), Proposition 153C(b), (c). |
 | `followups/diag_157.py` | December 2026 | ALL PASS | 5 | 0 | ALL PASS t=1s |
 | `followups/compute-2-2-rank.py` | 1 January 2027 | ALL PASS | 9 | 0 | ALL PASS |
+| `followups/certificate-row-18.py` | 1 January 2027 | ALL PASS | 11 | 0 | ALL PASS |
 
 ## How the corrected copies differ from the originals
 

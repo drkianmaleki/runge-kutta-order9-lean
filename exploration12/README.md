@@ -11,7 +11,7 @@ That no such method exists was proved in Lean by the three groups named in the m
 ## What kind of evidence this is
 
 - **It is the account of one AI model.** It is not a proof, and it has not been verified independently.
-- **The model's own list of what stands between its account and a proof** is in `account/final-state-after-session-169.md`. By that list, the last step is a numerical computation and not an exact one in eight rows and sub-rows of its table of cases. In one more row the list does not say whether four of the programs are exact. For one pattern of one row, the last run could not see the earlier texts that the argument rests on.
+- **The model's own list of what stands between its account and a proof** is in `account/final-state-after-session-169.md`. By that list, the last step is a numerical computation and not an exact one in eight rows and sub-rows of its table of cases. In one more row the list does not say whether four of the programs are exact. For one pattern of one row, the last run could not see the earlier texts that the argument rests on. Since 1 January 2027 the project writes exact forms of those eight last steps, one row at a time. The section "Exact certificates for the numerical endings" says how far that is.
 - **A second reader read only the beginning.** On 11 December 2026 ChatGPT read three texts with the statements on which the later work rests. It gave sixteen verdicts: eight "CORRECT AS WRITTEN" and eight "CORRECT, WITH GAPS I COULD FILL". Nothing that was written after session 59 of the 169 has been read by a second AI model.
 - **No person has read it.**
 - **It is not formalized in Lean, and it is not written up in one piece.** The account is nine notebooks, as the model wrote them session by session. They include steps that later sessions corrected or replaced.
@@ -26,7 +26,7 @@ That no such method exists was proved in Lean by the three groups named in the m
 - `outputs/`: the output of each program as it was stored in December 2026. The first line of a file says how the program ended, how long it took, and with which versions it ran. In that line a person's name was replaced by "the author". Nothing else was changed. Two files are of 1 January 2027 and come from the two programs that had not finished in December: `compute-6-2.log` and `compute-2-2-partial-2027-01-01.log`.
 - `outputs-public-input/`: the outputs of the ten programs that read a tableau, as they ran on 1 January 2027 on the methods of Part 1.
 - `PROGRAMS.md`: one line for each program, with its result. `programs.json` holds the same for `run_all.py`.
-- `followups/` and `FOLLOWUPS.md`: corrected copies and follow-up programs that the project wrote in December 2026 and on 1 January 2027, with their outputs. In the first lines of three of them a person's name was replaced by "the author".
+- `followups/` and `FOLLOWUPS.md`: corrected copies and follow-up programs that the project wrote in December 2026 and on 1 January 2027, with their outputs. In the first lines of three of them a person's name was replaced by "the author". The files named `certificate-row-...` are the exact certificates.
 - `run_all.py`: runs the programs and the follow-up programs again and compares each result with the stored one.
 - `MANIFEST.sha256`: the SHA-256 value of every other file in this folder.
 
@@ -55,6 +55,25 @@ What the project's records say about the fifteen that did not pass:
 
 `FOLLOWUPS.md` lists the follow-up programs with their stored results, and says line by line how each corrected copy differs from its original.
 
+## Exact certificates for the numerical endings
+
+By the model's own table (session 168, section 3.3), eight leaves end on numbers: their last step is a value computed with 50 to 70 digits at algebraic points. On 1 January 2027 the project began to write exact forms of these last steps, as follow-up programs. Claude writes them in the project's chat, with the device that the model itself had prepared for this (its Lemma 142.1 and `compute-142-1`). Nobody else has read them.
+
+An exact certificate changes one thing: the last step of that leaf no longer rests on rounding. It does not check the arguments that lead to that step. Those stay the account of one model, as the section "What kind of evidence this is" says.
+
+| Leaf of the table | Where the numerical step is | Exact certificate |
+|---|---|---|
+| 18, with 12 not in T | the condition (R9), in `compute-128-1` | `followups/certificate-row-18.py`, 1 January 2027 |
+| 15 | (R9), and `compute-117-1`, `compute-118-1` | none yet |
+| 14, Frames A and B | (R9), and `compute-121-1` to `compute-125-1` | none yet |
+| 16 | `compute-106-1` to `compute-112-1` | none yet |
+| 13 | `compute-97-1` | none yet |
+| 7d | `compute-57-1` | none yet |
+| 7f | `compute-70-1` | none yet |
+| 7c | `compute-52-1` | none yet |
+
+**Row 18, with 12 not in T.** The model's program takes the common points of two curves, forms six nodes and a quadrature rule on them, and finds with 60 digits that a sum called (R9) is not zero, in both orders of two of the nodes, at both real points. The certificate shows the same without rounding. The points belong to an irreducible polynomial of degree 12. Over the field that this polynomial defines, the product of (R9) over the two orders is one element, and that element is not zero. So (R9) is not zero in either order at any of the twelve roots, real or complex. A second, independent computation encloses (R9) at the two real roots in intervals that exclude zero. It agrees with the first to 40 digits and reproduces the model's four numbers. Not tested: the lemmas of session 128 that lead to (R9), and why the points of the other factor of the resultant need no test.
+
 ## How to run the programs again
 
 You need Python 3 with sympy, mpmath and numpy:
@@ -70,9 +89,9 @@ cd exploration12
 python run_all.py
 ```
 
-This runs 169 of the 171 programs and then the 8 follow-up programs, one after the other, and takes a few minutes. `python run_all.py --jobs 4` runs four at a time. Each program runs as its own process in an empty scratch folder, and nothing in this folder is changed. For each program the command prints how it ended when its result was stored and how it ends now, and compares the numbers of `PASS` and `FAIL` lines and the last line of the output.
+This runs 169 of the 171 programs and then the 9 follow-up programs, one after the other, and takes a few minutes. `python run_all.py --jobs 4` runs four at a time. Each program runs as its own process in an empty scratch folder, and nothing in this folder is changed. For each program the command prints how it ended when its result was stored and how it ends now, and compares the numbers of `PASS` and `FAIL` lines and the last line of the output.
 
-- **The expected last lines,** with the versions named below, are `Result for the 169 programs: 169 same.` and `Result for the 8 follow-up programs: 8 same.`
+- **The last lines on the author's computer** are `Result for the 169 programs: 169 same.` and `Result for the 9 follow-up programs: 9 same.` On another computer a few of the programs that print floating-point numbers can show "same verdict" instead of "same". The last digits of such numbers depend on the processor, on the versions of the libraries, and on how numpy's linear algebra is set up.
 - **"same verdict"** means that a program ended in the same way, with the same numbers of `PASS` and `FAIL` lines, and that only its last line differs. This happens where the last line holds a time or the last digits of a floating-point number.
 - **The programs that fail or stop do so again.** That is the stored result, and `run_all.py` reports it as "same".
 - **The ten programs that read a tableau** are given the methods of Part 1, from the folder `coefficients/` of this repository. A program that reads one tableau gets the method `S1`. `compute-49-1` reads a folder of tableaux and gets all 19 entries. The results are compared with `outputs-public-input/`. What these programs gave in December, on tableaux of the project that are not in this repository, is in `outputs/`.
@@ -88,9 +107,9 @@ In December 2026 the programs ran in a Linux environment on the author's compute
 
 - **The programs that had finished in December.** `run_all.py` ran all 169. The 159 that read no file each ended as in December, with the same numbers of `PASS` and `FAIL` lines and the same last line.
 - **The ten programs that read a tableau** were run on the methods of Part 1, and their outputs were stored in `outputs-public-input/`. Nine ran to the end and printed values. `compute-49-1` printed 59 `PASS` lines and `ALL PASS`. `PROGRAMS.md` has a table of them.
-- **The follow-up programs.** The seven of December were run again, and each gave its stored result. The eighth, `compute-2-2-rank.py`, was written and run on this day.
+- **The follow-up programs.** The seven of December were run again, and each gave its stored result. The other two, `compute-2-2-rank.py` and `certificate-row-18.py`, were written and run on this day.
 - **The two programs that had not finished in December,** as the section above tells.
-- **A second computer.** `run_all.py` was then run from a copy of this folder on another computer, under Linux with Python 3.13.18, sympy 1.14.0, mpmath 1.3.0 and numpy 2.5.3. Its last lines were `Result for the 169 programs: 168 same, 1 same verdict.` and `Result for the 8 follow-up programs: 8 same.` The one program with "same verdict" is `compute-15-1`, whose last line holds floating-point numbers of the size of rounding errors. `compute-6-2` was not run there.
+- **A second computer.** `run_all.py` was then run from a copy of this folder on another computer, under Linux with Python 3.13.18, sympy 1.14.0, mpmath 1.3.0 and numpy 2.5.3. Its last lines were `Result for the 169 programs: 168 same, 1 same verdict.` and `Result for the 9 follow-up programs: 9 same.` The one program with "same verdict" is `compute-15-1`, whose last line holds floating-point numbers of the size of rounding errors. `compute-6-2` was not run there.
 
 It has not been run under Windows or macOS, and not with another version of sympy or of mpmath.
 

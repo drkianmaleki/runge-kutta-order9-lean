@@ -1,0 +1,28 @@
+# certificate-row-18.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)
+# ---- stdout
+== Part A: the points of Script EB, and the field K = Q[u]/(P12)
+PASS A1 Res_y(G, K~) = const * quartic^3 * P12: the factor degrees are [(4, 3), (12, 1)], Script EB keeps P12 only, and P12 is irreducible over Q
+PASS A4 nothing is lost in the elimination: the leading coefficients of G in y and of K~ in t have no common root, so the u of every common point is a root of the resultant; and the quartic that Script EB leaves out is 126 D(2u)
+PASS A2 y0 in K is a common root of G(u, .) and K~(u, .), and G = g3 (t - y0)(t^2 + e1 t + e0) over K
+PASS A3 self-test of the arithmetic: n + n' = -e1 and n n' = e0; norm(n - 2) g3 (2 - y0) = G(u, 2); G(u, n) = 0
+== Part B: the six nodes 0, 2u, y0, n, n', 1 at every root of P12
+PASS B1 n differs from 0, 2u, y0, n' and 1 at every root of P12 (the norm of the product of the differences is not zero in K), so the weights of n and n' are defined
+PASS B2 the six-node rule is exact to degree 8 at every root of P12: int_0^1 omega(x) x^i dx = 0 for i = 0, 1, 2, as elements of K[t]/(t^2 + e1 t + e0)
+== Part C: the condition (R9) of Script EB (lines 87 to 98), exactly
+PASS C0 T_y(n) is not zero at either twin at every root of P12 (the norm is not zero in K); this is the ending (E) of Script EB, part C2, and B1 of Script EP
+PASS C1 (R9) is not zero in either order at any root of P12, real or complex: the norm of its numerator is not zero in K, and K is a field
+   the norm as an element of K: degree 11 in u, leading coefficient a rational number with 27 digits in its numerator
+== Part D: the sum (R9) itself at the real roots of P12, in interval arithmetic with 120 digits
+   u ~ 0.232705638291, y0 in [1.3361895907626458, 1.3361895907626458], (c_9, c_10) in ([0.79978482916901081, 0.79978482916901081], [0.15674902401358078, 0.15674902401358078]): (R9) in [-4.9215279217245571e-5, -4.9215279217245571e-5]
+   u ~ 0.232705638291, y0 in [1.3361895907626458, 1.3361895907626458], (c_9, c_10) in ([0.15674902401358078, 0.15674902401358078], [0.79978482916901081, 0.79978482916901081]): (R9) in [1.4663079452736657e-5, 1.4663079452736657e-5]
+   u ~ 0.441617116132, y0 in [0.3589273364238178, 0.3589273364238178], (c_9, c_10) in ([0.6441707730294139, 0.6441707730294139], [0.11816447298199117, 0.11816447298199117]): (R9) in [9.6064931804416766e-5, 9.6064931804416766e-5]
+   u ~ 0.441617116132, y0 in [0.3589273364238178, 0.3589273364238178], (c_9, c_10) in ([0.11816447298199117, 0.11816447298199117], [0.6441707730294139, 0.6441707730294139]): (R9) in [-1.1612134691209e-5, -1.1612134691209e-5]
+PASS D1 at the 2 real roots of P12 with real twins, every enclosure of (R9) excludes zero (4 values)
+PASS D2 parts C and D agree: at each of these roots the product of the two sums equals the norm of part C divided by the norm of the denominators, to 40 digits
+PASS D3 the four sums that Script EB printed (1.46631e-5, -4.92153e-5, -1.16121e-5, 9.60649e-5) are reproduced to the digits printed
+Exact: parts A, B and C (rational numbers and polynomials; C1 holds at all twelve roots of P12). Part D: interval arithmetic with outward rounding, on roots isolated exactly.
+Not tested: the lemmas of session 128 that lead to (R9), that (R9) is the right condition for this leaf, and why the points with D(2u) = 0 need no test here.
+run time 0.3 s
+ALL PASS
+
+# ---- stderr

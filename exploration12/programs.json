@@ -5389,6 +5389,27 @@
    }
   },
   {
+   "program": "certificate-row-18",
+   "file": "followups/certificate-row-18.py",
+   "runs": true,
+   "reads": [],
+   "written": "1 January 2027",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "header": true,
+    "pass_lines": 11,
+    "fail_lines": 0,
+    "output_lines": 24,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
    "program": "join_97",
    "file": "followups/join_97.py",
    "runs": false,
