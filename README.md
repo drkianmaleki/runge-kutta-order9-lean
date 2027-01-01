@@ -2,7 +2,7 @@
 
 This repository holds 18 explicit Runge–Kutta methods with 13 stages and exact rational coefficients. It also holds a Lean 4 project in which Lean's kernel has checked that each of them has order exactly 9 and carries two embedded pairs, of orders 9(7) and 9(8), and that two general statements about such methods hold. The Lean project needs Lean 4.37.1 and nothing else: no Mathlib.
 
-AI models did much of the work behind this repository, and the section "The roles of Claude, ChatGPT and Lean" says which parts. This README itself was written by Claude (Fable 5.2, an AI model made by Anthropic) on 31 December 2026, from the records of the project. Please read the section "What this does not say" before quoting anything from here.
+A person set the method of this work and directed it, and AI models carried out a large part of it. The section "Who did what" has the details. This README itself was written by Claude (Fable 5.2, an AI model made by Anthropic) on 31 December 2026, from the records of the project, and the author of the repository read it before it was published. Please read the section "What this does not say" before quoting anything from here.
 
 ## What is here
 
@@ -68,7 +68,8 @@ A proof in Lean shows that a statement follows from the definitions as they are 
 - **`IsEmbeddedPair` does not ask that the second order is lower than the first.** It is used here only with the orders 9 and 7, and 9 and 8.
 - **`Explicit` and `HasOrder` alone do not ask that the lists of a tableau have the right lengths.** `WellFormed` does, and each of the 21 statements asks for it: the two general statements as a hypothesis, and the 19 others as a part of the claim.
 - **"Order" means the order conditions.** A tableau has order $p$ here if it satisfies the order condition of every rooted tree with at most $p$ vertices. That these conditions give a method that converges with order $p$ is Butcher's classical theorem, which is not proved in this project.
-- **No claim of novelty is made here,** and nothing is said about how well these methods perform in computation.
+- **No claim of novelty is made here.**
+- **No comparison with other methods is made here.** These are Runge–Kutta methods like any other, and they can be used as such. This repository proves their order; it does not compare their accuracy or their cost with those of other methods.
 - **Nothing here is about fewer than 13 stages.**
 - **Some comments in the Lean files are older than the proofs, or name things that are not here.** The head of `RK/Targets.lean` says that its two statements are not proved; they are, in `Proofs13/T13_001.lean` and `Proofs13/T13_002.lean`. In `lakefile.toml`, "Trusted: a person reads them" names the role of a file in the project's checking harness, a file that is meant for a person to read and that the proving model may not change; it does not say that the reading has happened. Comments also name `SPEC.md`, `FABLE-BRIEF.md`, "the report", `tools/gen_lean.py`, `tools/judge.py`, "the harness" and "the judge", which belong to the project and are not in this repository. The Lean files are kept byte for byte as they were checked, so these comments were not edited.
 
@@ -133,15 +134,24 @@ python tools/export_coefficients.py --check
 - That 13 stages suffice for an explicit method of order 9 with exact coefficients is a theorem of Moenius: M. Moenius, "An explicit 13-stage Runge–Kutta method of order 9 with exact algebraic coefficients", Zenodo preprint, 2026, https://doi.org/10.5281/zenodo.23874041 .
 - The starting point of the work behind this repository was the 13-stage tableau of order 9 that Khashin found by numerical search and printed: S. I. Khashin, "A symbolic-numeric approach to the solution of the Butcher equations", preliminary version of 1 August 2010, section 4.4, https://math.ivanovo.ac.ru/dalgebra/Khashin/articles/2010_08_Khashin_RK_prelim.pdf . The article is in Canadian Applied Mathematics Quarterly 17(3), 2009, 555–569.
 
-## The roles of Claude, ChatGPT and Lean
+## Who did what: the author, Claude, ChatGPT and Lean
 
-The methods and the Lean project come from a research project on finding numerical methods with AI models. People chose the goals, started and supervised the runs, and decided what to keep. The rest was divided as follows.
+The methods and the Lean project come from a research project on finding numerical methods with AI models. People set the goals and made the decisions. AI models carried out a large part of the work, inside a process that was built so that no result rests on an AI model's word.
+
+**The author of this repository** orchestrated the work:
+
+- **The method of work.** AI models propose, and programs decide. The definitions, the statements, the verifier programs and the build settings are *trusted* files: they are changed only on a person's decision, and they are locked by their checksums. Everything else is untrusted and has to pass the checks. A method is accepted only when two separate verifier programs accept it, and a proof only when Lean accepts it.
+- **The decisions along the way.** What each run may cost and when it starts, what to keep, what to do after each result, and what goes into this repository.
+- **A second reader.** The decision to have a second AI model, from another maker, read the Lean definitions and statements against the mathematics, so that this reading does not rest on the model that wrote them.
+- **The runs.** They were started and supervised on the author's own computer.
+
+One thing no person has done yet: referee the Lean definitions, the statements and the report line by line.
 
 **Claude** (AI models made by Anthropic):
 
 - wrote the programs with which the methods were constructed and searched for;
 - wrote the Lean project. Claude Fable 5.2 wrote the definitions, the checker with the proof that it is sound, the two general statements, and the script that generates the files of numbers and certificates (19 December 2026). Claude Opus 5.6 wrote the 19 statements about the entries and the short proofs that join the certificates to them (30 December 2026);
-- found the proofs of the two general statements. Claude Fable 5.2 wrote them in the night of 30 to 31 December 2026, in unattended sessions of a checking harness, also written by Claude, which hands each proposed proof to Lean and keeps only what Lean accepts;
+- found the proofs of the two general statements. Claude Fable 5.2 wrote them in the night of 30 to 31 December 2026, in unattended sessions of the checking harness, which hands each proposed proof to Lean and keeps only what Lean accepts. Claude wrote the programs of that harness;
 - compared the typed definitions and statements with the text they were typed from, checked each finding of ChatGPT against the Lean files, and wrote this README, the JSON files and the script that makes them.
 
 **ChatGPT** (made by OpenAI; which of its models answered was not recorded) was the second reader:
@@ -151,8 +161,6 @@ The methods and the Lean project come from a research project on finding numeric
 - it wrote no file of this repository, and it was not asked to check the proofs.
 
 **Lean 4** decided what counts as proved: its kernel for every proof, and its separate checker `leanchecker` for the compiled files. No AI model's judgment is used for that.
-
-**No person** has yet refereed the Lean definitions, the statements or the report.
 
 ## License and how to cite
 
