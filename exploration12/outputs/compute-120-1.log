@@ -1,0 +1,25 @@
+# compute-120-1.py  args=none  exit=0  timed_out=False  seconds=0.9  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 (t - 2u) divides K(u,t); Z_0 = t^2 (t-2u)^2/4; J_3(2u) = 4u^5/15
+PASS A2 Omega = J_3 - nu tD = -t K(u,t)/(60 D(2u)), and Omega(2u) = 0
+PASS A3 pinned A((c-lam)v3) = (t-lam) Z_0 - Omega = t (t-2u) T_lam(t)/(60 D(2u))
+   Res_y(G, K~): factor degrees in u (with multiplicity): [(4, 3), (12, 1)]
+PASS B0 Res_y(G, K~) is not identically zero
+   u = 0.0698799321719: D(2u) = 0, excluded
+   u = 0.208204783816: D(2u) = 0, excluded
+   u = 0.361578493181: D(2u) = 0, excluded
+   u = 0.471447901943: D(2u) = 0, excluded
+   u = 0.232705638291241, y = 1.33618959076265, other real twins: ['0.156749024014', '0.799784829169']
+      T_y(n) at n = 0.156749024014: 0.00192560518864
+      T_y(n) at n = 0.799784829169: -0.00521046902732
+   u = 0.441617116131536, y = 0.358927336423818, other real twins: ['0.118164472982', '0.644170773029']
+      T_y(n) at n = 0.118164472982: -0.00255146855151
+      T_y(n) at n = 0.644170773029: -0.00631906181475
+   real u with a real common root: 2; values T_y(n) tested: 4
+PASS B ending (E), b_1 != 0: T_y(n) != 0 at every real point (expected: 2 points, 4 values +0.0019256, -0.0052105, -0.0025515, -0.0063191)
+   gcd degree: 0
+PASS C ending (E), b_1 = 0: no two distinct roots a = 2u, y of D(1-t) satisfy K~(u,y) = 0 (exact gcd = 1)
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 4, dim W_4 = 1, Frame A with |H| = 2): A1-A3, B0 and C are exact; B is exact elimination followed by 60-digit evaluation at every real root. With ALL PASS the ending (E) of Theorem 120A is excluded for b_1 = 0 (exact) and for b_1 != 0 (numbers). The case reduction of 120A itself (principle (P), the chain, the four cases) is on paper and is not tested here.
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,17 @@
+# compute-113-1.py  args=none  exit=0  timed_out=False  seconds=1.5  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 J3 = t^3 (3t^2-15ut+20u^2)/60, quadratic has discriminant -15u^2, J3(2u) = 4u^5/15
+PASS A2 K = (t-2u) K~, K~ cubic in t, K~(u,0) = -10u^3/63, Omega = -t K/(60 D(2u))
+PASS A3 divided differences of Z0/pi: -u^2/(4 prod) on three nodes, +u^2/(4 prod) on four
+PASS A4 Res(q1,q2) = +-u^2 c6 (2u-c6); q1 P_1 + q2 P_1 = P_3 (det^2 = Res^2); q1 P_2 + q2 P_2 = P_4
+PASS A5 P2(a): the two moment sums equal minus the residues at 0 and 2u (two rational node sets)
+PASS A6 P3: k1 Omega - k2 (t-y) Z0 = -t (t-2u) F/(60 D(2u)), F(0) = k1 K~(u,0)
+PASS A7 K_4(t,0) = 630 D(t): reproduces p(0) on P_4, and 630 D(0) = 25
+PASS A8 Delta_2(11) = b11 (1-w)^2/2; Delta_2(10) = -b11 (1-w) a_{11,10} + b10 (1-c10)^2/2
+PASS A9 P4: delta = 0 on five nodes off {0,2u}; with a node 2u delta sits there; nu = 0 on four nodes
+PASS A10 ladder (L): X(v) vanishes on stages <= m+1, X(v)_{m+2} = a_{m+2,m+1} v_{m+1} (c_{m+1}-c_{m+2})
+PASS A11 Lemma 113.4 on synthetic nodes (without and with a node at u): only psi = 0
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 5, piece (5-0) with distinct nonzero weighted nodes): everything here is exact. A1-A11 PASS confirms the identities, spans, residues and divided differences used in Lemmas 113.1-113.4 and Theorem 113A (patterns P1-P4 empty). Not tested: the arguments on paper, the inputs 13A, 31.1, 49A, 49C, 58.1 and the (alpha3) data, and the open pieces (5-N) and (5-R).
+ALL PASS
+
+# ---- stderr

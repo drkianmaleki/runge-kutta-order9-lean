@@ -1,0 +1,29 @@
+# compute-79-1.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+Res(D(t), D(2t-1)) = -313111/183742537104
+PASS A1 Res(D(t), D(2t-1)) != 0 (no root xi of D with 2 xi - 1 a root)
+PASS A2 the monic quartic p with (t-1)p orthogonal to P_3 is unique and equals D(1-t)
+PASS A3 D has four real roots
+  xi = 0.139759864343780552152087081125   2xi-1 = -0.720480271312   D(2xi-1) = 2.3484786628141791125
+  xi = 0.416409567631083179943302331337   2xi-1 = -0.167180864738   D(2xi-1) = 0.17703963089972503572
+  xi = 0.723156986361876172319954002314   2xi-1 = 0.446313972724   D(2xi-1) = 0.0012602790061762772380
+  xi = 0.942895803885482317806878807446   2xi-1 = 0.885791607771   D(2xi-1) = -0.0032521068067832364431
+PASS A4 |D(2 xi - 1)| > 1e-4 at every root xi
+determinant in u: (4704*u**6 - 10584*u**5 + 9212*u**4 - 3990*u**3 + 910*u**2 - 105*u + 5)/889056000
+PASS B1 the determinant is not identically zero
+  degree in u: 6
+  real roots u: [0.298178850127546, 0.809039266804020]
+  for comparison, AX (session 46): 0.298178850128, 0.809039266804
+  u = 0.298178850127546  e1 = 0.944802738123061  e2 = 0.0693604306124368  third equation: 2.83e-43  disc = 0.61521
+    NODE SET 1 : nodes 0, u, 2u, N, n_4, 1 = ['0.0', '0.298178850127546', '0.596357700255093', '0.864578144098976', '0.0802245940240846', '1.0']
+      weights = ['0.0178260774847', '0.274533925397', '0.302520287243', '0.216208787629', '0.150157121697', '0.0387538005494'] ; degree 6..8 residual: 2.87e-42
+      (either of the last two interior nodes may be c_6)
+  u = 0.80903926680402  e1 = 0.635061492892288  e2 = 0.0761441490731543  third equation: -4.37e-43  disc = 0.0987265
+    NODE SET 2 : nodes 0, u, 2u, N, n_4, 1 = ['0.0', '0.80903926680402', '1.61807853360804', '0.474634616116789', '0.160426876775499', '1.0']
+      weights = ['0.0460189858196', '0.29070595625', '-1.64470434848e-5', '0.350233498835', '0.255435605988', '0.0576224001513'] ; degree 6..8 residual: 2.44e-41
+      (either of the last two interior nodes may be c_6)
+PASS B2 every listed root satisfies the third equation and every node set is exact to degree 8
+number of real admissible node sets for (Xak4), b_1 != 0: 2
+ALL PASS
+
+# ---- stderr

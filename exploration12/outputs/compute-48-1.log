@@ -1,0 +1,25 @@
+# compute-48-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  A1 I_y((t-1)(t-w)) = -p^2 (3 om - 2p)/6
+PASS  A2 I_y((t-1)(t-w)^2) = -p^2 (6 om^2 - 8 om p + 3 p^2)/12
+PASS  A3 6X^2 - 8X + 3 has negative discriminant
+PASS  A4 eight nodes, degree <= 6 killed: the row is a multiple of 1/Pi'
+PASS  B1 (E4) = y4^2 F4/12
+PASS  B2 (E3) = (1-y3)^2 F3/12
+PASS  B3 the quartic pi_4 + a0 pi_3 is orthogonal to quadratics for t(1-t)
+PASS  B4 (e1, e2) solved from (E3), (E4)
+   N0: total degree 5, 15 terms
+   N1: total degree 5, 15 terms
+   N2: total degree 5, 15 terms
+   eliminant in y4: degree 1 : 9*(4*y4 - 3)
+   eliminant in y3: degree 1 : 9*(4*y3 - 1)
+PASS  B5 no resultant vanishes identically
+   real candidates: 1 values of y3, 1 values of y4
+   common zero on the line den = 0 (see B7): 0.250000000000 0.750000000000
+PASS  B6 no admissible real node set off the exceptional line
+PASS  B7a on den = 0 the numerator of e1 vanishes only at y3 = 1/4
+   exceptional line, gcd in e1: 1
+PASS  B7 exceptional line y3 = 1/4, y4 = 3/4: no common solution
+ALL PASS
+
+# ---- stderr

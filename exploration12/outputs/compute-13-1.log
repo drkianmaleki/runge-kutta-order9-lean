@@ -1,0 +1,22 @@
+# compute-13-1.py  args=candidate-A-rk13-order9-rational.float.json  exit=0  timed_out=False  seconds=0.7  python 3.10.12
+# ---- stdout
+G_r - (1-x)^2 g_r (expect [0,0,0]): [0, 0, 0]
+2x2 minors of [u(y); G(x)]: [(x - 1)**2*(y - 1)*(2*x - 3*y + 1)/6, (x - 1)**2*(y - 1)*(x**2 + 2*x - 2*y**2 - 2*y + 1)/4, (x - 1)**2*(y - 1)*(3*x**2*y + 3*x**2 - 4*x*y**2 + 2*x*y + 2*x - 8*y**2 + y + 1)/12]
+Fact U: Groebner basis with x != 1, y != 1 (expect [1]): [1]
+y = x, first two components (expect -(x-1)^4/6): -(x - 1)**4/6
+stages: 13  |Delta_1| (D(1), expect 0): 8.33e-17  b_s = 3.108e-02
+pairs of equal rows of A (expect none): []
+dim E_2 = 4, dim D_2 = 1
+dim E_3 = 6, dim D_3 = 2
+dim E_4 = 9, dim D_4 = 4
+max |w_1| over D_4 (expect 0): 3.86e-14
+(T) r=2, max residual (expect 0): 1.87e-16
+(T) r=3, max residual (expect 0): 1.67e-16
+(T) r=4, max residual (expect 0): 6.94e-17
+kappa_4 . E_4 (expect 0): 1.23e-14
+(star): max |(b o w) . E_4| over D_4 (expect 0): 3.86e-15
+dim N_4 = 4, dim N_4^0 = 3  (Theorem 13A: >= 3;  s - 6 - dim D_4 = 3)
+dim L_4 = 3;  L_4 . E_4 (expect 0): 2.19e-16
+support of Delta_2: [1, 5, 6, 7, 8, 9, 10, 11, 12]  node values there: [0.0, 0.167446592, 0.25, 0.286585366, 0.6, 0.6875, 0.7, 0.888888889]
+
+# ---- stderr

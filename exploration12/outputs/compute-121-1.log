@@ -1,0 +1,15 @@
+# compute-121-1.py  args=none  exit=0  timed_out=False  seconds=0.4  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 G(u,u) = CD's sextic
+   factor of degree 4 (mult 3): divides D(2u): True; gcd with sextic has degree 0
+   factor of degree 12 (mult 1): divides D(2u): False; gcd with sextic has degree 0
+PASS A2 ending (E2), b_1 != 0, exact: gcd(P_12, G(u,u)) = 1 (also 105B's gcd)
+   u = 0.232705638291241: real twins of 2u: ['0.156749024014', '0.799784829169', '1.33618959076']; min |twin - u| = 0.075956614
+   u = 0.441617116131536: real twins of 2u: ['0.118164472982', '0.358927336424', '0.644170773029']; min |twin - u| = 0.08268978
+PASS A3 ending (E2), b_1 != 0, 60 digits: u is not a twin of 2u (expected 2 points, 0.0760 and 0.0827)
+   patterns: 240; endings: {'dead': 218, '(E2)': 5, '(E)': 17}; unassigned: []
+PASS B every pattern (S-positions, low H-stages, f) is assigned to dead, (E) or (E2)
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 4, dim W_4 = 1, Frame A with |H| = 3): A1, A2 exact; A3 at 60 digits after exact elimination; B is an exact enumeration that tests only the coverage of the case tree of Theorem 121A, not its rules. The ending (E) (T_y(n) != 0) is tested by Script DT, not here. With ALL PASS here and in DT, Corollary 121B holds given Theorem 121A.
+ALL PASS
+
+# ---- stderr

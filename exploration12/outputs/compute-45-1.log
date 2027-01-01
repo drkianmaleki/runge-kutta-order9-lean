@@ -1,0 +1,23 @@
+# compute-45-1.py  args=none  exit=0  timed_out=False  seconds=0.4  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  K9=[9], K8=[8]: form (K9)
+PASS  K9=[9], K8=[8]: form (K8)
+PASS  K9=[9], K8=[8, 10]: form (K9)
+PASS  K9=[9], K8=[8, 10]: form (K8)
+PASS  K9=[9], K8=[8, 11]: form (K9)
+PASS  K9=[9], K8=[8, 11]: form (K8)
+PASS  K9=[9], K8=[8, 10, 11]: form (K9)
+PASS  K9=[9], K8=[8, 10, 11]: form (K8)
+PASS  K9=[9, 10], K8=[8]: form (K9)
+PASS  K9=[9, 10], K8=[8]: form (K8)
+PASS  K9=[9, 10], K8=[8, 11]: form (K9)
+PASS  K9=[9, 10], K8=[8, 11]: form (K8)
+PASS  K9=[9, 11], K8=[8]: form (K9)
+PASS  K9=[9, 11], K8=[8]: form (K8)
+PASS  K9=[9, 11], K8=[8, 10]: form (K9)
+PASS  K9=[9, 11], K8=[8, 10]: form (K8)
+PASS  det(delta_w, delta_1, I_w, I_y) = (1-w)^4 (1-y)^2 (y-w)^2/24
+PASS  top-block determinant = -(x-1)^4/6
+ALL PASS
+
+# ---- stderr

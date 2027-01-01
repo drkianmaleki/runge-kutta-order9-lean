@@ -1,0 +1,38 @@
+# compute-41-1.py  args=none  exit=0  timed_out=False  seconds=1.0  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  Jacobi form of K3
+PASS  (K2)
+PASS  (K4)
+PASS  row 3 satisfies (R1)-(R5)
+PASS  row 4 satisfies (R1)-(R5)
+PASS  row 5 satisfies (R1)-(R5)
+INFO  (R3)/(E1) = -1
+PASS  (E1): (R3) is a nonzero constant times (E1)
+INFO  (R5)/(a6 pi(w)(w-c)) = 4/5
+PASS  (E2): (R5) is a nonzero constant times a6*pi(w)*(w-c)
+PASS  unique-type row: x g = Gamma(c)
+PASS  Lemma 41.1: row at node u
+PASS  Lemma 41.1: row at node 0
+PASS  pair row: (R3) and (R5) hold
+PASS  pair row: x g = Gamma(w) + rho h(w)
+PASS  (Q): 3(hP - Gamma)/u^3 = w^3(3w^2-15uw+20u^2)/(8u^4)
+PASS  twin: lambda_8 = -3D(2u)/u^3, f(2u) = -4D(2u)/u
+PASS  Phi vanishes at 0, u, 2u
+PASS  L is a polynomial in t of degree <= 2
+PASS  L(0) = D(0)/(2u^2), L(2u) = (tD)'(2u)/(2u^2)
+INFO  K3(u,2u) = 60*(4704*u**6 - 10584*u**5 + 9212*u**4 - 3990*u**3 + 910*u**2 - 105*u + 5)
+INFO  real roots: [0.298178850128, 0.809039266804]
+PASS  K3(u,2u) has exactly two distinct real roots, both in (0,1)
+PASS  G = (K3(w,2u)-K3(u,2u))/(w-u) is a polynomial
+PASS  Q vanishes at the spurious root w = 2u
+INFO  degree in u of Res_w(G,Q1): 23
+INFO  gcd(K3(u,2u), Res_w) = 20
+PASS  Case B: gcd is constant (no common solution of K3(u,2u), G, Q)
+PASS  gcd(K3(u,2u), 189u^3-196u^2+63u-6) is constant
+INFO  u = 0.29817885  w = 0.080224594  E = 0.000668608
+INFO  u = 0.29817885  w = 0.86457814  E = -0.000642365
+INFO  u = 0.80903927  w = 0.16042688  E = -0.317978
+INFO  u = 0.80903927  w = 0.47463462  E = -1.92835
+ALL PASS
+
+# ---- stderr

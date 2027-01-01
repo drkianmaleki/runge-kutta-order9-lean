@@ -1,0 +1,17 @@
+# compute-165-1.py  args=none  exit=0  timed_out=False  seconds=0.9  limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A0 beta = -xi10 W^2/(xi9 Y^2) (RA at column 9 with 141.1) 
+PASS A1 t = 9: the Delta_3 equation at column g = 9 reduces to -r(1-y)/3 = 0 
+PASS A2 (star): 2Y(2W^2 - YW - 3XY) xi = -X^2 (3YW + XY - 2XW)(3Y - 2W) 
+PASS A3 (L5g) short form: I_q(k)*c1 = d1*[interpolated bracket], and bracket = -Y(W-Y)B'/(6(W-Y)(3Y-2W)) 
+PASS A4 compatibility: c1 d2 - c2 d1 = 18 X^2 Y^2 (3Y-2W)(X-Y)(X-W)^2 
+PASS A5 homogeneous column: RA-equation / xi = (2W^2 - YW - 3 Xt Y)/(3(3Y-2W));  k-identity is B'(Xt) = 0 
+PASS A6 (i) into (ii): B'(Xt) = W(2W-3Y)(W-2Y)/Y; at W = 2Y: Xt = W and beta = 1 
+PASS B1 real roots of S: 2 in all; 1 in (-3,0), 0 in [0,0.3], 1 in (0.3,0.5), 0 in [0.5,3] (2, 1, 0, 1, 0)
+PASS B2 16 S(1/2+v) = 4704v^6 + 7056v^5 + 1568v^4 - 616v^3 - 98v^2 + 49v + 5 
+PASS B3 S'(0.3+v) = 1764v^5 + 441v^4 - 666.4v^3 + 37.38v^2 + 24.542v + 0.72002 
+PASS B4 S(1+v) has coefficients 294, 1323, 2303, 1995, 910, 210, 20 
+VERDICT: exact identities and exact root counts only. If ALL PASS: the algebra of Lemma 165.1 (a), (b), (c) and Lemma 165.2 is confirmed. NOT tested: the frame of (I5) and the derivation of the three column equations.
+ALL PASS
+
+# ---- stderr

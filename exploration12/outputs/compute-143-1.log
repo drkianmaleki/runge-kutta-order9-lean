@@ -1,0 +1,18 @@
+# compute-143-1.py  args=none  exit=0  timed_out=False  seconds=1.3  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 tD _|_ P_3; int D = 1/630; (tD)' = 5 D(1-t); ((1-t)D(1-t))' = -5 D  [0s]
+PASS A2 (103.2) K_3 = 79380 [D(s)D(1-t) - D(1-s)D(t)]/(s-t) reproduces P_3 for the weight t(1-t); symmetric  [0s]
+PASS A3 (103.1) Uhat_a = a(1-t)K_3(t,a): Uhat(1) = 0, int Uhat t^k = a^k (k = 1..4), 1 - int Uhat = 126 D(1-a)  [1s]
+PASS A4 K_3(1,2u) = 120 C(u); K_3(y,2u) = 60 G(u,y); G(u,u) = CD's sextic  [1s]
+PASS A5 (104.2) 126 D(1-a) K_3(0,a) + K_3(a,a) = -15120 D(a) C(a/2)  [1s]
+PASS A6 gcd(D(t), D(1-t)) = 1; D and D(1-t) are orthogonal to P_2 for the weight t(1-t) (plane of 104.1)  [1s]
+PASS A7 (103.3c) class rule: b_1 = 1/(25 - 5 phi), b_12 = phi/(25 phi - 5)  [1s]
+PASS B1 (E_0) from (U1),(U2),(U4): sum' a_ij pi(c_j) = (u/2)(c-2u)(Y - P(c)) = c^2(c-2u)^2/4 + (u/2)(c-2u)Y  [1s]
+PASS B2 (105.2c,d) H_0(2u) = -4u^5/15; H_0 - t Z_0 = -J_3; H(2u) = 0; H(y) + (y-2u)(uy/2)P(y) = y K(u,y)/(60 D(2u))  [1s]
+PASS B3 (104.3) Theta'(0) = 5 nu/126, Theta'(2u) = 5 nu D(1-2u) for every lambda; product-form derivatives  [1s]
+PASS B4 (105A Steps 3,4) Xi_1(0) = Xi_1(2u) = 0, deg <= 5, and the two derivative formulas  [1s]
+PASS C1 (105B, row 12, kappa = 0) (y-2u) | K, and gcd(G(u,u), Res_y(G, K~)) = 1  [1s]
+VERDICT: every part is exact. Checked: the identities of 103.1-103.3, 104.1 (plane), 104.2, 104.3, 105.2(c)-(d), 105A Step 4, and the gcd behind 105B. Not tested: the frames (86B, 90A, 92A, 84A), the hand arguments of 104A, 105.3, 105A, and Proposition 143.1 (which uses A5 and B3 only).
+ALL PASS
+
+# ---- stderr

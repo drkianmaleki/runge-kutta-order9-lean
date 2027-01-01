@@ -1,0 +1,20 @@
+# compute-157-1.py  args=none  exit=0  timed_out=False  seconds=1.2  limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 D and D(1-t) are orthogonal to P_2 for the weight t(1-t) 
+PASS A2 (1-lam)D + lam D(1-t) = Nn - s Cc with lam = 5 - 9s/4; 14 Cc = (2t-1)(7t^2-7t+1); D - D(1-t) = -(4/9)Cc 
+PASS A3 t p_2 is orthogonal to P_1 on [0,x] 
+PASS A4 Q = p_2: x Z(y) - Z_1(y) = -y^2 (y-x)^2 (4y-3x)/20 
+PASS A5 n_1 = 0: sigma_2 = 3s/2 - 5/3 reads 378x^2 - 531x + 200 = 0, which has no real root 
+FAIL A6 control at s = 2: twin polynomial vanishes, s recovered, t^2 - e1 t + e0 has the other two roots 
+PASS B1 p_2(t;x) divides D(t) for no x, real or complex (exact gcd of the remainder's coefficients) 
+PASS C1 no root x of 14x^3-21x^2+9x-1 has 2x/3 as a root (exact resultant) 
+  degrees (x,y): twin (3, 3), (i) (5, 2), (ii) (8, 6)
+PASS D1 the twin curve meets (i), and meets (ii), in finitely many points (both eliminants nonzero) deg R12 = 21, deg R13 = 42, t=1s
+FAIL D2 EXACT DECISION: gcd(R12, R13) has no factor besides x, x-1 and the factors of C(x) admissible common factors: [3]
+  real points of {twin, (i)} with x != y, both outside {0,1}: 0
+PASS D3 numbers (60 digits): (ii) is nonzero at every real point of {twin, (i)} [no such point: (i) alone excludes frame A] smallest relative |(ii)| = n/a
+DECISION: frame A is empty ON NUMBERS only (D3); the exact gcd test D2 did not decide.
+Exact: A1-A5, B1, C1, D1, D2. Numbers: A6 (control), D3. NOT tested: the hand frame (157.1, 157.2, 157A steps 1-4, 157.3) and the cited 13A, 20.1, 49.1, 42B.
+SOME FAIL t=1s
+
+# ---- stderr

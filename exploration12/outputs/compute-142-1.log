@@ -1,0 +1,20 @@
+# compute-142-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 (y-2u) divides K(u,y) = 8u^4 D(y) - D(2u) y^2 (3y^2-15uy+20u^2)  [0s]
+PASS A2 Res_y(G,K~) = const * P12 * (factors of 126 D(2u)); P12 irreducible of degree 12  [0s]
+PASS A3 y0 in K = Q[u]/P12 is a common root of G(u,.) and K~(u,.); G = g3 (t-y0)(t^2 + e1 t + e0) over K  [0s]
+PASS B0 self-test of normK: norm(t-2) g3 (2-y0) = G(u,2), and norm(G(u,t)) = 0  [0s]
+PASS B1 norm(T_y) != 0 in K: T_y(n) != 0 at both other twins at EVERY root of P12 (ending (E), b_1 != 0)  [1s]
+    u ~ 0.232705638291, twin n in [0.79978482916901081, 0.79978482916901081]: T_y(n) in [-0.0052104690273192556, -0.0052104690273192556]
+    u ~ 0.232705638291, twin n in [0.15674902401358078, 0.15674902401358078]: T_y(n) in [0.001925605188636071, 0.001925605188636071]
+    u ~ 0.441617116132, twin n in [0.6441707730294139, 0.6441707730294139]: T_y(n) in [-0.0063190618147455922, -0.0063190618147455922]
+    u ~ 0.441617116132, twin n in [0.11816447298199117, 0.11816447298199117]: T_y(n) in [-0.0025514685515126245, -0.0025514685515126245]
+PASS C1 certified intervals: T_y(n) != 0 at every real root of P12 with real twins  [1s]
+PASS C2 EF's four values +0.0019256, -0.0052105, -0.0025515, -0.0063191 are reproduced (closed form 142.2)  [1s]
+PASS D1 BI's sextic is CD's reflected, BI(w) = CD(1-w), and G(u,u) = CD  [1s]
+INFO CD = G(u,u) sextic: degrees of irreducible factors over Q [6], real roots 2
+INFO BD/BG sextic: degrees of irreducible factors over Q [6], real roots 2
+VERDICT: A, B, D exact (B1 holds at all twelve roots of P12, real or complex). C: interval arithmetic, certified enclosures at the real roots. Not tested: (R9), (TM1), the table of 106, T0-T3 of BI/BU, (N4): their formulas are not available to this script (see HOOK).
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,30 @@
+# compute-44-1.py  args=none  exit=0  timed_out=False  seconds=0.4  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  kernel cubic: integral over [w,1] is 0
+PASS  integral of (t-1)(t-w) over [w,1] = -(1-w)^3/6
+PASS  F(y) = -(1-y)^2 (y-w)^2/4
+PASS  det(delta_w, delta_1, I_w, I_y) = (1-w)^4 (1-y)^2 (y-w)^2/24
+PASS  Sh-T, p<=7: class K9 = [9] has the form (K9)
+PASS  Sh-T, p<=7: class K8 = [8] has the form (K8)
+PASS  Sh-T, p=8: class K9 = [9] has the form (K9)
+PASS  Sh-T, p=8: class K8 = [8, 10, 11] has the form (K8)
+PASS  Sh-P, p,r<=7: class K9 = [9] has the form (K9)
+PASS  Sh-P, p,r<=7: class K8 = [8] has the form (K8)
+PASS  Sh-P, r=8: class K9 = [9] has the form (K9)
+PASS  Sh-P, r=8: class K8 = [8, 10] has the form (K8)
+PASS  Sh-P, p=8: class K9 = [9] has the form (K9)
+PASS  Sh-P, p=8: class K8 = [8, 11] has the form (K8)
+PASS  Sh-P, r=9, 8 single: class K9 = [9, 10] has the form (K9)
+PASS  Sh-P, r=9, 8 single: class K8 = [8] has the form (K8)
+PASS  Sh-P, r=9, p=8: class K9 = [9, 10] has the form (K9)
+PASS  Sh-P, r=9, p=8: class K8 = [8, 11] has the form (K8)
+PASS  Sh-P, p=9, 8 single: class K9 = [9, 11] has the form (K9)
+PASS  Sh-P, p=9, 8 single: class K8 = [8] has the form (K8)
+PASS  Sh-P, p=9, r=8: class K9 = [9, 11] has the form (K9)
+PASS  Sh-P, p=9, r=8: class K8 = [8, 10] has the form (K8)
+PASS  cross-check: Lambda kills (t-1)(t-w)(t-e), e = x + h/4
+PASS  cross-check: e is the midpoint of [w, 1]
+PASS  cross-check: Delta_4(9)/b_9 = 9 h^4/64
+ALL PASS
+
+# ---- stderr

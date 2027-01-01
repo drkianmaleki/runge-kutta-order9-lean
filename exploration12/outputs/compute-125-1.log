@@ -1,0 +1,28 @@
+# compute-125-1.py  args=none  exit=0  timed_out=False  seconds=0.7  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 Z_0, J_3(2u) = 4u^5/15, Omega = -tK/(60D(2u)), (t-lam)Z_0 - Omega = t(t-2u)T_lam/(60D(2u))
+PASS A2 T_lam(0) = -10u^3/63 and T_lam(2u) = -126 D(1-2u) T_lam(0)
+PASS A3 K_3(y,2u) = 60 G(u,y)
+PASS A4 K_3(2u,u) + 126 D(1-2u) K_3(0,u) = (79380/u) D(1-u) (D(2u) - 5D(1-2u)), and D(2u) - 5D(1-2u) = (4u/21) G(u,0)
+   G(u,0) = -336*u**3 + 280*u**2 - 70*u + 5 ; deg G(u/2,(3u-1)/2) = 6 ; gcd degree 0
+PASS A5 exact: gcd(G(u,0), G(u/2,(3u-1)/2)) = 1 (125A, case w = u, b_1 != 0)
+PASS A6 Res(D(t), D(3t/2)) != 0 and Res(D(t), D(1-t)) != 0
+PASS B0 exact: no two distinct right-Radau nodes 2u, y with K~(u,y) = 0 ((E), (E2) for b_1 = 0)
+   kept factor degrees: [12]
+PASS B1 exact: gcd(kept factor, G(u,u)) = 1 (ending (E2) for b_1 != 0)
+   (E) u = 0.232705638291, y = 1.33618959076, twin 0.156749024: T_y = 0.0019256052
+   (E) u = 0.232705638291, y = 1.33618959076, twin 0.799784829: T_y = -0.005210469
+   (E) u = 0.441617116132, y = 0.358927336424, twin 0.118164473: T_y = -0.0025514686
+   (E) u = 0.441617116132, y = 0.358927336424, twin 0.644170773: T_y = -0.0063190618
+PASS B2 ending (E) fails at every node set (expected T_y = 0.0019256, -0.0052105, -0.0025515, -0.0063191)
+   G(u,0) root u = 0.12305309261: phi(u) = -0.70027279, phi((3u-1)/2) = 1.8668334
+      twins of u: ['0.37039295', '0.6565204', '0.8892073']; min |K~(u,y)| over twins = 0.00017267; |T_y| at the other two: 0.00452298, 0.0191499
+   G(u,0) root u = 0.283075205194: phi(u) = -22.716117, phi((3u-1)/2) = 2.9902032
+      twins of u: ['0.064771957', '0.5872119', '0.86145891']; min |K~(u,y)| over twins = 0.000127373; |T_y| at the other two: 0.000558393, 0.0016992
+   G(u,0) root u = 0.427205035529: phi(u) = 0.1256694, phi((3u-1)/2) = 0.037183018
+      twins of u: ['0.14336763', '0.7422', '0.9733305']; min |K~(u,y)| over twins = 0.000122393; |T_y| at the other two: 0.00525409, 0.0100672
+PASS C1 case w = u, b_1 != 0: (3u-1)/2 is no twin of u at the three roots of G(u,0) (expected phi pairs (-0.700, 1.867), (-22.8, 2.99), (0.126, 0.038))
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 4, dim W_4 = 1, Frame B, residual (BR2), shape {5,6}): A1-A6, B0, B1 exact; B2, C1 at 60 digits after exact elimination. With ALL PASS, shape {5,6} is empty (Theorem 125A), given the hand proofs and 124B. The K~ and T_y lines under C1 are extra information, not part of the decision. Not decided here: Frame C; the |H| = 3 transfer of 122A(b).
+ALL PASS
+
+# ---- stderr

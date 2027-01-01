@@ -1,0 +1,19 @@
+# compute-105-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 H(y) - y^3 (y-2u)^2/4 = y K(u,y)/(60 D(2u))  [rows 6,7: Theta(y)=0 with lambda(y)=uy/2 is 38C]
+PASS A2 a row with empty tail has x q = c^2 - c^3/(2u)  [constants of d_3, d_4]
+  Res_y(G, K~): (degree, multiplicity) of factors: [(4, 3), (12, 1)]
+PASS A3 (y-2u) divides K, and Res_y(G, K~) has exactly one factor of degree 12
+PASS A4 K3(u,2u) = 60*sextic and gcd(sextic, Res_y(G, K~)) = 1: (Z12-R2) main with kappa = 0 is EMPTY (exact)
+  u = 0.232705638291241, y = 1.33618959076265, class {0.156749024014, 0.799784829169}, C(u) = -0.061151411, eps K3(0,a)+K3(a,a) = 1.8158218, lead of Xi_1 = -0.057609053, c* = 3.32317006854381632529836417953
+    |c* - BF's c*| = 2.92e-30
+PASS B u = 0.2327056383: Xi_1 has degree 5, roots 0, u, 2u, y, c*; Xi_1 not identically 0; C(u) != 0; c* agrees with BF
+  u = 0.441617116131536, y = 0.358927336423818, class {0.118164472982, 0.644170773029}, C(u) = 0.90036535, eps K3(0,a)+K3(a,a) = 45.124734, lead of Xi_1 = 0.73228058, c* = -0.106801668982179199108534739223
+    |c* - BF's c*| = 2.71e-31
+PASS B u = 0.4416171161: Xi_1 has degree 5, roots 0, u, 2u, y, c*; Xi_1 not identically 0; C(u) != 0; c* agrees with BF
+PASS B both reference points (u = 0.232706, 0.441617) found among the real roots of P_12
+PASS C ladder: X(v) = 0 on stages <= m+1 and X(v)_{m+2} = a_{m+2,m+1} v_{m+1} (c_{m+1} - c_{m+2})
+VERDICT: Part A and Part C exact, Part B at 70 digits. A4 decides (Z12-R2) main with kappa = 0 (given Proposition 105.3). Theorem 105A (kappa != 0) is a hand proof; B only cross-checks its row system against BF's c* and shows the certificate C(u) != 0 at the two points. Not tested here: the frame 103.4 (Delta_2(1) != 0, c*Delta_2 = kappa mu) and the (alpha3) data.
+ALL PASS
+
+# ---- stderr

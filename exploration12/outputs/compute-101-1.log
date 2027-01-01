@@ -1,0 +1,31 @@
+# compute-101-1.py  args=none  exit=0  timed_out=False  seconds=1.0  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 rows 3,4,5,6 satisfy (R1),(R2),(R3),(RQ),(L5) with w = c^2 - 2u^2
+PASS A2 (E_0) from (R1)-(R3); (L5)-2u(RQ)-8(R3)+6u(R2) is (E2) times 2/u
+PASS A3 K = (v-2u) K~; H - t^3 (t-2u)^2/4 = t K(u,t)/(60 D(2u)); H(2u) = 0; G1' = t pi
+PASS A4 Theta(u) = 0 with lambda(u) = 7u^2/30 + 2 nu D(u)/u^2
+  pair (xi_1, xi_2): |K~| = 0.00794956291871
+  pair (xi_1, xi_3): |K~| = 0.00164885421003
+  pair (xi_1, xi_4): |K~| = 0.00602275817544
+  pair (xi_2, xi_1): |K~| = 0.00232936186189
+  pair (xi_2, xi_3): |K~| = 0.00174570477052
+  pair (xi_2, xi_4): |K~| = 0.00189644479068
+  pair (xi_3, xi_1): |K~| = 0.00587660023767
+  pair (xi_3, xi_2): |K~| = 0.00125575541437
+  pair (xi_3, xi_4): |K~| = 0.000257354725403
+  pair (xi_4, xi_1): |K~| = 0.0301567993905
+  pair (xi_4, xi_2): |K~| = 0.00893271826731
+  pair (xi_4, xi_3): |K~| = 0.000780335806825
+  exact: degree of gcd(Res_t(K~, D(t)), D(s)) = 4
+  smallest |K~| over the 12 pairs (50 digits): 0.000257354725402758
+PASS B  no pair of distinct right-Radau nodes (2u, v_2) satisfies K~ = 0
+  B exact certificate (gcd of degree 0): no: gcd nontrivial, rely on the 50-digit values above
+PASS C0 F and K~ have no common component (finitely many (u, v_2))
+  eliminant in u: degree 16 ; factor degrees [4, 12]
+  u = 0.232705638291241, v_2 = 1.33618959076265, {v_3, w} = {0.156749024013581, 0.799784829169011}: ADMISSIBLE, weights ['0.04491001543', '0.3459159821', '-0.0002313475184', '0.24991828', '0.296409063', '0.06307800709']
+  u = 0.441617116131536, v_2 = 0.358927336423818, {v_3, w} = {0.118164472981991, 0.644170773029414}: ADMISSIBLE, weights ['0.03355518124', '0.1882544326', '0.2779723524', '0.190207509', '0.2769051068', '0.03310541792']
+LIST (Part C, 50-digit numbers from an exact eliminant): 2 admissible weighted node set(s) 0, 2u, v_2, v_3, w, 1 for (6-S) with w_2 <= 8 and b_1 != 0. This is a list, not a decision.
+VERDICT: Part A exact (algebra of 101.1, 101A). Part B decides (6-S), w_2 <= 8, b_1 = 0: EMPTY (gcd exact, values at 50 digits). Part C lists node sets and decides nothing.
+ALL PASS
+
+# ---- stderr

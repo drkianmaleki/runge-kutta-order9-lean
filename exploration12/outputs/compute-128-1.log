@@ -1,0 +1,25 @@
+# compute-128-1.py  args=none  exit=0  timed_out=False  seconds=0.9  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 Omega(2u) = 0; Omega = -t(t-2u)K~/(60 D(2u)); J_3(2u) = 4u^5/15
+PASS A2 interpretation of A((c-lam)v3) = (t-lam)Z_0 - J_3; pinned form t(t-2u)T_lam/(60 D(2u))
+PASS A3 X(v3) has interpretation 0
+PASS A4 column 10: a_{11,10} = b_10 h_10^2/(2 b_11 (1-w)); lambda = b_11(1-w)(1+2c_10-3w)/3
+PASS A5 column 9: a_{11,9} = b_9 h_9^2 (3h_10 - 2h_9)/(2 b_11 (1-w) h_10)
+PASS A6 Delta_3(11) = b_11 (1-w)^2 (2+w)/3
+PASS B1 (exact) no two distinct right-Radau nodes 2u, y satisfy K~(u,y) = 0
+   Res_y(G, K~): factor degrees [(4, 3), (12, 1)]
+   u = 0.232705638291, y = 1.33618959076, n = 0.156749024014 : T_y(n) = 0.0019256052
+   u = 0.232705638291, y = 1.33618959076, n = 0.799784829169 : T_y(n) = -0.005210469
+   (R9) c_9 = 0.15674902, c_10 = 0.79978483 : terms 1.79779e-5, -3.31485e-6, sum 1.46631e-5
+   (R9) c_9 = 0.79978483, c_10 = 0.15674902 : terms -3.5254e-5, -1.39612e-5, sum -4.92153e-5
+   u = 0.441617116132, y = 0.358927336424, n = 0.118164472982 : T_y(n) = -0.0025514686
+   u = 0.441617116132, y = 0.358927336424, n = 0.644170773029 : T_y(n) = -0.0063190618
+   (R9) c_9 = 0.11816447, c_10 = 0.64417077 : terms -2.37522e-5, 1.21401e-5, sum -1.16121e-5
+   (R9) c_9 = 0.64417077, c_10 = 0.11816447 : terms 6.59786e-5, 3.00863e-5, sum 9.60649e-5
+PASS C1 (60 digits) both known node sets appear; each is a six-node rule exact to degree 8
+PASS C2 (60 digits) T_y(n) != 0 at every other twin (expected +0.0019256, -0.0052105; -0.0025515, -0.0063191)
+PASS C3 (60 digits) (R9) fails in both orders at every point (expected sums about 1.47e-5, -4.92e-5, -1.16e-5, 9.61e-5)
+VERDICT (row M = 1, m = 1, z >= 2, sub-leaf (W1) with 12 not in T): Part A exact (identities of 128.3 and of the columns in 128B); Part B exact (ending (E) with b_1 = 0); Part C exact elimination, then 60-digit numbers (ending (E) and test (R9) with b_1 != 0). ALL PASS confirms the endings of 128A and of patterns (Pb), (Pc), (Pd) of 128B; it does not test the lemmas, and patterns (P3), (P4a), (P4e) are NOT decided by this script.
+ALL PASS
+
+# ---- stderr

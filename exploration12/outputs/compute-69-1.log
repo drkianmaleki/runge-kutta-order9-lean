@@ -1,0 +1,28 @@
+# compute-69-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=75  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS A1: r = 5, E_3 has rank 4 on stages 1..4 (also with a T-node at 0)
+PASS A2: r = 6, E_3 has rank 5 on stages 1..5 when row 5 has stage order 4
+PASS A3: control, rank 4 when S is proportional to (x, x^2, x^3)
+PASS B1: q = beta2 Y^2 (3W-2Y)/W^3
+PASS B2: beta1 a12 = beta2 Y^2 (Y-W)/W^2
+PASS B3: khat1*theta/beta1 = (Y-W) W^3/(4(3W-2Y))
+PASS B4: alpha = W/(2Y-3W)
+  V from minor(1,2,4): [Y*(-W + 2*Y)/(3*W)]
+PASS C1: minor(1,2,4) fixes V uniquely
+  minor(1,2,3) at that V: -W**3*Y**2*(W - Y)*(2*W - Y)/12
+PASS C2: its numerator has only the factors W, Y, Y-W, 3W-2Y, Y-2W
+PASS C3: it vanishes at Y = 2W, and there V = 2W
+PASS C4: brace = 9 W (W-V)(Y-V)^2
+  det(position 8 off T) = V**2*W**2*Y*(V - W)*(V - Y)**2*(W - Y)/(4*(3*W - 2*Y))
+PASS D: det = +-W^2 Y V^2 (Y-W)(W-V)(Y-V)^2/(4(3W-2Y))
+  Res(D(t), D(2t)) = 709375/26248933872
+PASS E1: Res(D(t), D(2t)) != 0
+PASS E2: (t-1) D(1-t) is orthogonal to P_3
+PASS E3: D has four roots in (0,1)
+  INFO eliminant in W: -W*(4704*W**6 - 10584*W**5 + 9212*W**4 - 3990*W**3 + 910*W**2 - 105*W + 5)/588
+  INFO BI's sextic (w = 1 - W) divides it: True
+  INFO W = 0.298178850127546  roots of the quartic: [0.135421855901, 0.403642299745, 0.701821149872, 0.919775405976]
+  INFO W = 0.809039266804020  roots of the quartic: [-0.618078533608, 0.190960733196, 0.525365383883, 0.839573123224]
+ALL PASS
+
+# ---- stderr

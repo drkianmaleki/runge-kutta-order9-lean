@@ -1,0 +1,15 @@
+# compute-68-1.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=75  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+  det(delta_w, I_w, I_y) = -W**4*Y**2*(W - Y)**2/24
+PASS A: det = -W^4 Y^2 (Y-W)^2/24
+PASS B1: Delta_2(top) = b (1-c)^2/2
+PASS B2: Delta_3(top) = b (1-c)^2 (2+c)/3
+PASS B3: Delta_2(10) = b10 (1-c10)^2/2 - b11 (1-c11) a_{11,10}
+PASS C: Gram matrix of t(1-t) on cubics is nonsingular
+PASS D: det[[t1,t1^2],[t2,t2^2]] = t1 t2 (t2-t1)
+PASS E: dim R = 7 - min(nu,5); C-invariant iff nu = 5, then zero node sums
+PASS F: class sums G_K = ghat(K) Psi + class-min terms (seeds 1..4)
+PASS G: sum Delta_2(i) a_i = 0  <=>  sum_{t in G} b_t (a_t - a_g) = 0
+ALL PASS
+
+# ---- stderr

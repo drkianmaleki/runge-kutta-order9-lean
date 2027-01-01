@@ -1,0 +1,17 @@
+# compute-17-1-corrected.py  args=none  exit=1  timed_out=False  seconds=0.7  python 3.10.12
+# ---- stdout
+Part 1 OK: G_r = (1-x)^2 g_r and I_x(u_r) = -G_r(x)
+17.1(b) OK: det[I_x, ev_x, I_y] = (x - 1)**4*(x - y)**2*(y - 1)**2/24
+17.1(c) OK: det[ev_y, ev_x, I_x] = (x - 1)**4*(x - y)*(y - 1)*(x - 2*y + 1)/12
+Simpson OK: I_x = (1-x)(2/3 ev_{(1+x)/2} + 1/6 ev_x) on cubics vanishing at 1
+17.1(a) OK: I_y((t-1)(t-eta)^2) = -(1-y)^2 * (positive definite form)
+
+# ---- stderr
+Traceback (most recent call last):
+  File "/sessions/rcw-013vw786mggj3hfabvnc2whw/mnt/rk-discovery/runs/checks-2026-12-10/scripts/compute-17-1-corrected.py", line 68, in <module>
+    print('Part 3 OK: (CI) and Lemma 17.2 on', len([trial(k) for k in range(20)]), 'random D(1) tableaux')
+  File "/sessions/rcw-013vw786mggj3hfabvnc2whw/mnt/rk-discovery/runs/checks-2026-12-10/scripts/compute-17-1-corrected.py", line 68, in <listcomp>
+    print('Part 3 OK: (CI) and Lemma 17.2 on', len([trial(k) for k in range(20)]), 'random D(1) tableaux')
+  File "/sessions/rcw-013vw786mggj3hfabvnc2whw/mnt/rk-discovery/runs/checks-2026-12-10/scripts/compute-17-1-corrected.py", line 50, in trial
+    assert all(c[i] != 1 for i in range(s-2)) and c[s-2] == 1 and c[s-1] == 1
+AssertionError

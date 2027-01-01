@@ -1,0 +1,32 @@
+# compute-106-1.py  args=none  exit=0  timed_out=False  seconds=0.7  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A0 G = K3(y,2u)/60 and G(u,u) = sextic
+PASS A1 J3(2u) = 4u^5/15 and J3 - nu t D = -t K(u,t)/(60 D(2u))  [106.3]
+PASS A2 J4(2u) = -4u^5 y/15 and triple integral of pi = t^4 (t^2 - 6ut + 10u^2)/120  [106A]
+PASS A3 shift: A^2 v = 0 on stages <= m+2 and A^3 v = 0 on stages <= m+3  [106.2]
+PASS A4 Res_y(G, K~) has exactly one factor of degree 12
+  u = 0.232705638291241, y = 1.33618959076265, class {0.156749024014, 0.799784829169}; degree-8 defect of the six-node rule 3.4e-71
+    weights: ['0.044910015', '0.34591598', '-0.00023134752', '0.24991828', '0.29640906', '0.063078007']
+    j_4 at 2u, y, n1, n2: ['-0.26602319', '-0.069127993', '0.16123616', '0.63152645']
+    120 j_3 at 2u, y, n1, n2: ['5.5595491', '4.1476796', '-0.68080433', '-11.8893']
+    relative |Omega_4(v_3)| (w_2 = 7): ['1.0', '1.0']  relative |Omega^(3)(v_3)| (w_2 = 8, w_3 = 9): ['1.0', '1.0']
+PASS B rule at u = 0.2327056383 is exact to degree 8
+PASS B hand values of session 106 reproduced at u = 0.2327056383
+  u = 0.441617116131536, y = 0.358927336423818, class {0.118164472982, 0.644170773029}; degree-8 defect of the six-node rule 1.81e-71
+    weights: ['0.033555181', '0.18825443', '0.27797235', '0.19020751', '0.27690511', '0.033105418']
+    j_4 at 2u, y, n1, n2: ['0.54914214', '0.32442661', '-0.069215982', '-0.44286168']
+    120 j_3 at 2u, y, n1, n2: ['-81.07844', '-19.465597', '0.84770009', '64.91931']
+    relative |Omega_4(v_3)| (w_2 = 7): ['1.0', '1.0']  relative |Omega^(3)(v_3)| (w_2 = 8, w_3 = 9): ['0.82476', '1.0']
+PASS B rule at u = 0.4416171161 is exact to degree 8
+PASS B hand values of session 106 reproduced at u = 0.4416171161
+  admissible real points of P_12 (real class, distinct nodes): 2
+PASS B both reference points (u = 0.232706, 0.441617) found
+PASS B7 (6-S), b_1 != 0, w_2 = 7: Omega_4(v_3) != 0 at every admissible point, both v_3: EMPTY (70 digits)
+PASS B89 (6-S), b_1 != 0, w_2 = 8, w_3 = 9: Omega^(3)(v_3) != 0 at every admissible point, both v_3: EMPTY (70 digits)
+  sextic root u = 0.298178850127546: other twins of 2u: ['0.0802245940241', '0.864578144099']; relative |K(u,y)|: ['0.90909', '1.0']
+  sextic root u = 0.80903926680402: other twins of 2u: ['0.160426876775', '0.474634616117']; relative |K(u,y)|: ['1.0', '0.992']
+PASS C (Z12-R2) main, kappa = 0: K(u,y) != 0 at both real roots of the sextic, for every twin y (70 digits)
+VERDICT: Part A exact; Parts B and C at 70 digits. B7 and B89 decide (6-S) with b_1 != 0 for w_2 = 7 (w_3 = 8, 9, 10) and for w_2 = 8 with w_3 = 9, given Theorem 106A and the level-set rule (102A, 103). C is a numerical cross-check of DE A4, not an exact certificate. Not tested here: the frame 99.1, the order list 100.2, the D_6 basis used for w_3 = 10.
+ALL PASS
+
+# ---- stderr

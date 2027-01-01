@@ -1,0 +1,26 @@
+# compute-132-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 (v - 2u) divides K(u,v)
+   Res_y(G, K~): (degree, multiplicity) of factors: [(4, 3), (12, 1)]
+PASS A2 Res_y(G, K~) = const * (126 D(2u))^k * P_12 with one irreducible degree-12 factor
+PASS B1 gcd(P12, s1) = 1 and y0 = -s0/s1 is a common root of G(u,.), K~(u,.) mod P12 (exact)
+PASS B2 ending (E), b_1 != 0: gcd(P12, s1^d N(u,y0)) = 1, so T_y(n) != 0 at both other twins, at every root of P12 (exact)
+PASS B3 (TM) of 123B: nonzero for both third twins w at every root of P12 (exact)
+PASS C1 G(u,u) = CD's sextic and gcd(P12, G(u,u)) = 1: ending (E2); (Z12-R2) main kappa = 0 (exact)
+PASS D1 b_1 = 0: no two distinct right-Radau nodes 2u, y have K~(u,y) = 0 (exact gcd = 1)
+   u = 0.232705638291241136  y = 1.33618959076265  twins n = ['0.156749024014', '0.799784829169']  T_y(n) = ['0.0019256052', '-0.005210469']
+      (R9) c_9 = 0.15674902 : terms 1.7978e-5 -3.3149e-6  sum 1.4663e-5
+      (R9) c_9 = 0.79978483 : terms -3.5254e-5 -1.3961e-5  sum -4.9215e-5
+      (TM) w = 0.15674902 : -0.00083534
+      (TM) w = 0.79978483 : 0.00024888
+   u = 0.441617116131535938  y = 0.358927336423818  twins n = ['0.118164472982', '0.644170773029']  T_y(n) = ['-0.0025514686', '-0.0063190618']
+      (R9) c_9 = 0.11816447 : terms -2.3752e-5 1.214e-5  sum -1.1612e-5
+      (R9) c_9 = 0.64417077 : terms 6.5979e-5 3.0086e-5  sum 9.6065e-5
+      (TM) w = 0.11816447 : -0.00096605
+      (TM) w = 0.64417077 : 0.00011677
+PASS E1 two admissible node sets, rules exact to degree 8, the four hand values of T_y(n) reproduced
+PASS E2 (R9) and (TM) are nonzero at both node sets, both orders (60-digit numbers)
+VERDICT: A1, A2, B1-B3, C1, D1 are exact (they hold at all 12 roots of P_12, real or complex); E1, E2 are 60-digit numbers at the admissible real roots. ALL PASS: ending (E) is impossible (b_1 != 0 by B1, B2; b_1 = 0 by D1), (E2) and (Z12-R2) main kappa = 0 by C1, (TM) by B3, (R9) on numbers. Not tested: the hand proofs that reduce each leaf to these endings.
+ALL PASS
+
+# ---- stderr

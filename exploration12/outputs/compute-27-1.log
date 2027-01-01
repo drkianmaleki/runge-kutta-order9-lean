@@ -1,0 +1,25 @@
+# compute-27-1.py  args=none  exit=0  timed_out=False  seconds=2.1  python 3.10.12
+# ---- stdout
+PASS data: tau_3 = tau_4 = 0, R3 at stage 4, theta, z3
+PASS 5 off T: x4 (w - v) = 0
+PASS 5 off T: x4 != 0 forces v = 2
+PASS 5 off T: x4 = 0 forces w in {0, 1, v}
+PASS 5 off T: x4 = 0 gives row 1
+PASS 5 off T: x4 = 0 gives row 3
+PASS 5 off T: x4 = 0 gives row 4
+PASS 5 in T: x4 != 0 forces v = 2
+PASS 5 in T: x4 != 0 forces a = 2
+PASS 5 in T: x4 = 0 is row 2
+PASS (a) row 5 satisfies the relations
+PASS (a) Lambda(g) = -a^2 (psi + 2)/6
+PASS (a) 6 in T forces a = 2
+PASS (a) 6 in T, a = 2: row (3 eta, -8 eta, eta, 0)
+PASS (a) 6 off T, w != 2: Y_6 = P(w)
+PASS (a) 6 off T, w = 2: a_65 = 0
+PASS (b) row 5 satisfies the relations
+PASS (b) 6 in T: a_65 = 0
+PASS (b) 6 off T at node 2: a_65 = 0
+PASS (b) 6 off T, w != 2: unique row
+ALL PASS
+
+# ---- stderr

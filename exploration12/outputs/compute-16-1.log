@@ -1,0 +1,22 @@
+# compute-16-1.py  args=none  exit=0  timed_out=False  seconds=4.0  python 3.10.12
+# ---- stdout
+tree counts (expect 1 1 2 4 9 20 48 115 286 719): [1, 1, 2, 4, 9, 20, 48, 115, 286, 719]
+k=1  vertices= 1  trees=   1  changed weights=0
+k=1  vertices= 2  trees=   1  changed weights=0
+k=1  vertices= 3  trees=   2  changed weights=0
+k=1  vertices= 4  trees=   4  changed weights=0
+k=1  vertices= 5  trees=   9  changed weights=0
+k=1  vertices= 6  trees=  20  changed weights=0
+k=1  vertices= 7  trees=  48  changed weights=3
+k=4  vertices= 1  trees=   1  changed weights=0
+k=4  vertices= 2  trees=   1  changed weights=0
+k=4  vertices= 3  trees=   2  changed weights=0
+k=4  vertices= 4  trees=   4  changed weights=0
+k=4  vertices= 5  trees=   9  changed weights=0
+k=4  vertices= 6  trees=  20  changed weights=0
+k=4  vertices= 7  trees=  48  changed weights=0
+k=4  vertices= 8  trees= 115  changed weights=0
+k=4  vertices= 9  trees= 286  changed weights=0
+k=4  vertices=10  trees= 719  changed weights=40
+
+# ---- stderr

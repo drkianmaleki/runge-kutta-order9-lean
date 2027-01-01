@@ -1,0 +1,25 @@
+# compute-67-1.py  args=none  exit=0  timed_out=False  seconds=0.9  limit=75  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS A1: a_65 = y^2 (y-x)/x^2
+PASS A2: g_6/g_5 = y^2 (3x-2y)/x^3
+  k = 3 residual: -y**2*(x - y)**2/4
+PASS A3: k = 3 residual = -y^2 (y-x)^2/4
+  det(delta_x, I^x, I^y) on t*P_2 = -x**4*y**2*(x - y)**2/24
+PASS A4: det = -x^4 y^2 (y-x)^2/24
+PASS A5: kernel cubic: I^x = 0 and I^y = y^2 (y-x)^2/4
+PASS A6: delta_x, I^x independent on t*P_2 (minor -x^4/6)
+PASS B: row 6 solvable only for c_6 in {0, c_5}; then row 6 = row 5 or the zero row (seeds 1..4)
+PASS C1: q = b2 Y^2 (3W-2Y)/W^3
+PASS C2: a12 = b2 Y^2 (Y-W)/W^2
+PASS C3: alpha = W/(2Y-3W)
+PASS C4: theta~ = (Y-W) W^3/(4(2Y-3W))
+  det (K_3 weighted) = -V**2*W**2*Y*(V - W)*(V - Y)**2*(W - Y)/(4*(3*W - 2*Y))
+PASS C5: det = W^2 Y V^2 (Y-W)(W-V)(Y-V)^2/(4(2Y-3W))
+PASS C5': det = -9 at (W,Y,V) = (1,2,3)
+PASS C6: K_3 zero-weight: eigen relation gives V = Y(2Y-W)/(3W)
+  minor(1,2,3) at V*: -W**3*Y**2*(W - Y)*(2*W - Y)/12
+PASS C7: minor = W^3 Y^2 (Y-W)(2W-Y)/12, so Y = 2W
+PASS C8: at Y = 2W, V* = Y
+ALL PASS
+
+# ---- stderr

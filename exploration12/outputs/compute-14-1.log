@@ -1,0 +1,11 @@
+# compute-14-1.py  args=candidate-A-rk13-order9-rational.float.json  exit=0  timed_out=False  seconds=8.0  python 3.10.12
+# ---- stdout
+Part 1: all 32 branches empty (expect True): True 32
+Part 2a: third equation (expect -X**2*(X - 1)**2/4): -X**2*(X - 1)**2/4
+Part 2b: all 18 branches empty (expect True): True 18
+stages: 13  c_2 = 0.400000  equal rows among 1..4 (expect none): []
+dim D_3 = 2, rank on stages {2,3} = 2 (expect 2)
+dim D_4 = 4, rank on stages {2,3,4} = 3 (expect 3)
+supp tau: [2, 3, 4]  node values there: [0.360761243, 0.4, 0.666666667]
+
+# ---- stderr

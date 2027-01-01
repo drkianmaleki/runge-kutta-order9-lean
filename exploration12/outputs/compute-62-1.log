@@ -1,0 +1,34 @@
+# compute-62-1.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=165  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS D has four real roots in (0,1)
+Res(D(t),D(2t)) = 709375/26248933872
+Res(D(2t),D(3t)) = -721971875/47636954064
+PASS no two roots of D in ratio 2:1 (lead 62C)
+PASS no two roots of D in ratio 3:2 (R1)
+PASS Delta_2(11) = b11 x1^2/2
+PASS Delta_2(k2)=0 gives b11*a = bk x2^2/(2 x1)
+PASS then Delta_3(k2) = bk x2^2 (3 x1 - 2 x2)/6
+PASS third-stage integral = -(h^2/12)(6AB - 4(A+B)h + 3h^2)
+PASS zero-weight copy above k2: a_{11,e} = x1/2
+PASS sum s_i tau_i = 0
+PASS sum s_i tau_i^2 = 0
+PASS sum s_i = 1/(tau1 tau2 tau3)
+roots of D: ['0.139759864343781', '0.416409567631083', '0.723156986361876', '0.942895803885482']
+ratios: ['1.3038605', '1.7366483', '2.2643471', '2.9794646', '5.1742823', '6.7465421']
+PASS numeric: every ratio differs from 2 and 3/2 by more than 0.1
+  h=xi_1, {a,b}={xi_2,xi_3}: G = 1.228312719
+  h=xi_1, {a,b}={xi_2,xi_4}: G = 1.654478126
+  h=xi_1, {a,b}={xi_3,xi_4}: G = 3.218379339
+  h=xi_2, {a,b}={xi_1,xi_3}: G = -0.3107066129
+  h=xi_2, {a,b}={xi_1,xi_4}: G = -0.4924479929
+  h=xi_2, {a,b}={xi_3,xi_4}: G = 1.836319624
+  h=xi_3, {a,b}={xi_1,xi_2}: G = 0.3092609075
+  h=xi_3, {a,b}={xi_1,xi_4}: G = -0.7721780226
+  h=xi_3, {a,b}={xi_2,xi_4}: G = -0.007311619171
+  h=xi_4, {a,b}={xi_1,xi_2}: G = 0.9187022644
+  h=xi_4, {a,b}={xi_1,xi_3}: G = 0.0190047143
+  h=xi_4, {a,b}={xi_2,xi_3}: G = 0.175964331
+PASS numeric: min |G| over the 12 assignments > 1e-3 (R2)
+ALL PASS
+
+# ---- stderr

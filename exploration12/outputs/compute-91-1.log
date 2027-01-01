@@ -1,0 +1,22 @@
+# compute-91-1.py  args=none  exit=0  timed_out=False  seconds=0.7  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 K4(1,t) = 630 D(1-t) and K4(0,t) = 630 D(t)
+PASS A2 Uh_s(1) = 0 and int t^(k+1) Uh_s = s^(k+1) for k = 0..3
+PASS A3 trivial factors: u | S1, (y-1) | S1, (y-2u) | S2, (y-2u) | S3-S1
+PASS A4 Theta(y) with lambda(y) = u*y/2 equals y*S2/(60 D(2u))  (38C's equation)
+PASS A5 a row at node 2u on stages 2,3,4 satisfies (1),(2),(3),(4) for every Y (affine line of 91.1)
+PASS A6 on the line: A(Ac) = 4u^3/3 - u*Y/3; d_5 = (x^3 + 4u^3/3)*Y + 4u^5/15; sum rho_0*Y^2 = -(Y4-Y5)(Y5-Y6)(Y6-Y4)
+PASS A7 (E_0): (4) - 3u*(2) + 2u^2*(1) has right side (u/2)(t-2u)(Y - P(t))
+    degrees in u of Res(S1,Sd), Res(S1,S2), Res(Sd,S2): -oo 29 24
+    a resultant vanishes identically: common component, inspect by hand
+FAIL B1 (Z12-R2), main case: S1 = Sd = S2 = 0 has no admissible real solution
+    double-Radau case: degree of gcd(Res_y(D(1-y), S2/(y-2u)), D(1-2u)) = 4 ; smallest normalised |S2| over the 12 pairs: 0.01768
+FAIL B2 (Z12-R2), case D(1-2u) = D(1-y) = 0: 38C's equation fails at every pair
+    gcd(C_1, C_2): 4704*u**6 - 10584*u**5 + 9212*u**4 - 3990*u**3 + 910*u**2 - 105*u + 5  real nonzero roots: ['0.298178850127546', '0.80903926680402']
+FAIL C1 (Z12-7) with rho = u: C_1(u) = C_2(u) = 0 has no real root u != 0
+    real pairs listed: 0  (for (Z12-7) with rho = c_6 or c_7: a list, not a decision)
+RESULT: (Z12-R2) NOT decided: survivors 0 ; undecided 1 ; double-Radau gcd degree 4
+RESULT: (Z12-7) with rho = u NOT decided: see the roots above
+SOME FAIL
+
+# ---- stderr

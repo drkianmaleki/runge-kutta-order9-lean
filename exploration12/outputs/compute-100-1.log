@@ -1,0 +1,11 @@
+# compute-100-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS Z1 rows 1-5 (c5 = 2u, Y free): tau = -(x^2/2)e2, d3 = alpha e2 + beta q, Aq = (u-c)q, d4 = -(x^4/4)e2 + (d1 + d2 c)q
+PASS Z2 (3) = (2u-y)(y^2-2Y)/(2x); (4) = -(2u-y)(y^2(2u-y)-2uY)/4
+PASS Z3 y != 2u forces y^2 (u - y) = 0; y = 0 is the zero row (row 1), y = u is row 3
+PASS Z4 at y = 2u: a53 = 4u/3 - 4Y/(3u), a54 = u/3 + Y/(6u); Y = 0 Simpson (u/3, 0, 4u/3, u/3); Y = -2u^2 is row 4
+PASS Z5 stage 6: (4) vanishes at Y = P(y) = y^2 - y^3/(2u); with Y = 0 it is -y^2 (2u-y)^2/4
+VERDICT: all checks exact (symbolic); this script checks algebra only and decides no leaf.
+ALL PASS
+
+# ---- stderr

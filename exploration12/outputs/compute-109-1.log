@@ -1,0 +1,25 @@
+# compute-109-1.py  args=none  exit=0  timed_out=False  seconds=0.4  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 int(t*pi) = t*Z0 - J3 (interpretation of X(v3) is zero); Z0 = t^2(t-2u)^2/4
+PASS A2 K = (t-2u)K~ and Omega = J3 + nu*t*D = -t*K/(60 D(2u))
+PASS A3 (t-lam)Z0 - Omega = t(t-2u)T_lam/(60 D(2u)); T_lam(lam) = K~(u,lam)
+PASS A4 J4 = t^6/30 - e1 t^5/20 + e2 t^4/12 - e3 t^3/6
+  factor of degree 4, exponent 3 (u or 126 D(2u))
+  factor of degree 12, exponent 1
+PASS P Res_y(G, K~) has a degree-12 factor besides u and 126 D(2u)
+  u = 0.232705638291241: y = 1.33618959076265, D(2u) = 0.00196388, |K~(u,y)| = 1.49e-62
+     n = 0.156749024013581: D(n) = -0.00196431, K~(u,n) = 0.000244594, second term = 0.00168101, T_y(n) = 0.0019256052 (rel 1.0), rel dd j4[2u,y,n] = 1.0
+     n = 0.799784829169011: D(n) = -0.00277488, K~(u,n) = -0.000984718, second term = -0.00422575, T_y(n) = -0.005210469 (rel 1.0), rel dd j4[2u,y,n] = 1.0
+  u = 0.441617116131536: y = 0.358927336423818, D(2u) = -0.0033146989, |K~(u,y)| = 4.62e-62
+     n = 0.118164472981991: D(n) = 0.00321364, K~(u,n) = -0.00146926, second term = -0.00108221, T_y(n) = -0.0025514686 (rel 1.0), rel dd j4[2u,y,n] = 0.584609
+     n = 0.644170773029414: D(n) = 0.00271074, K~(u,n) = -0.00850313, second term = 0.00218406, T_y(n) = -0.0063190618 (rel 0.5913), rel dd j4[2u,y,n] = 1.0
+PASS B at every real root (2 found): one twin y with K~(u,y) = 0, D != 0 at 2u, y and the other twins, and T_y(n) != 0, j4[2u,y,n] != 0 for both other twins n
+  hand T_y(n) at u = 0.232706, n = 0.156749: 0.00193; script: 0.0019256052
+  hand T_y(n) at u = 0.232706, n = 0.799785: -0.00521; script: -0.005210469
+  hand T_y(n) at u = 0.441617, n = 0.118164: -0.00255; script: -0.0025514686
+  hand T_y(n) at u = 0.441617, n = 0.644171: -0.00632; script: -0.0063190618
+PASS C the four hand values of session 109 (3.4) agree to 3e-5
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 6, branch (6-C), orders (5,8,9), (5,8,10), (5,9,10)): Part A is exact; Parts B and C are numeric at 60 digits. B PASS means: off configuration (B1), Theorem 109A's six sub-cases fail at every real root of the non-trivial factors (b_1 != 0). Not tested: Lemma 109.2 and the case split of 109A (linear algebra on paper), the b_1 = 0 gcd (Script DH Part D), configuration (B1), and the (alpha3) data.
+ALL PASS
+
+# ---- stderr

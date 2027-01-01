@@ -1,0 +1,5 @@
+# compute-2-2.py  second try in the Claude Science VM (python -I -u, limit 3600 s, started about 13:45 Central)
+# PARTIAL: copied at 14:06 Central while the script was still running; stdout and stderr together
+36 equations, 33 unknowns
+identically zero: [4, 5] (expected [4, 5])
+eq1 - (2 c3/3) eq0 == 0: True

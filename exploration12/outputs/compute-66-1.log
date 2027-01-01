@@ -1,0 +1,15 @@
+# compute-66-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=75  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+  det(delta_W, I_W, I_Y) = -W**4*Y**2*(W - Y)**2/24
+PASS (I4) det = -W^4 Y^2 (Y-W)^2/24
+PASS (I1) delta_X, I_X independent (minor -X^4/6)
+PASS Case B: X*I_X(phi_1) - I_X(phi_2) = X^3/6 and the delta-parts cancel
+PASS Delta_2(10) = 0 (weighted) gives a_{11,10} = b10 W^2/(2 b11 X)
+PASS Delta_2(e) = -beta with e = 10 gives a_{11,e} = X/2
+PASS six nodes, moments 0..4: null space of dimension 1, no zero entry
+PASS 66B(b): sum chi tau c^k = 0, 0, 1 for k = 0, 1, 2
+PASS 66B(b): four deltas on Q have one dependency, no zero entry
+PASS 66.1: folded identity and triangularity, three seeds
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,19 @@
+# compute-71-1.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS A1 row 3: d_3 gives kappa = x^2 - 2xu/3
+PASS A2 row 4: stage order, d_3, Aq with a_43 = 4u
+PASS A3 row 5 (q_5 = 0): a_53 = 4u/3, a_54 = u/3, d_3 holds
+PASS A4 det of the row-6 system = 2u^3 (q_5 - q_4)
+PASS A5 row 6 at node 2u, q_6 = q_5 = 0: equals row 5
+PASS A6 row 6 at node 0, q_6 = 0: zero row
+PASS A7 row 6 at node u, q_6 = q_3, q_5 = 0: equals row 3
+PASS A8 G_0 = t^2 (t-2u)^2/4 = -(u/2)(t-2u) P
+PASS A9 row 3 fixes the q-coefficient; P(u) = u^2/2 = Y_3
+PASS B1 dim of rows on U killing P_4 / P_5: (3,3,3,3,4) / (2,2,2,3,4) for nu_U = 8..4; six-node measure kills P_4 and has c^5-moment 1
+PASS C1 theta kills 1 and q; theta.q^2 = (p1-p2)(p1-p3)(p2-p3)
+PASS C2 weight lemma: det = p1 p2 (p2 - p1)
+PASS C3 virtual row: sum sigma = 1, sigma.q = 0
+PASS C4 Lemma 56.1: det(delta_w, I_w, I_y) = const * W^4 Y^2 (Y-W)^2, const != 0
+ALL PASS
+
+# ---- stderr

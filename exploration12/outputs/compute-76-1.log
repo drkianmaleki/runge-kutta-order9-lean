@@ -1,0 +1,18 @@
+# compute-76-1.py  args=none  exit=0  timed_out=False  seconds=1.4  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS A1 column j2: (F) holds with M, k2, theta as stated
+PASS A2 column j2: (E) gives z' = W/(2Y-3W)
+PASS A3 uniqueness: det(delta_W, J_W, ell) = -W^4/6
+PASS A4 Y = 0 or Y = W: minor of (delta_W, J_W) on s, s^2 is -W^4/6
+   det = -V**2*W**2*Y*(V - W)*(V - Y)**2*(W - Y)/(4*(3*W - 2*Y))
+PASS B1 det = (V-free, nonzero) * V^2 (W-V)(Y-V)^2
+PASS B2 V = 0: the system in (a, b, K) has rank 3, so K = 0
+PASS B3 V = W: one solution line, with K = beta
+PASS B4 V = Y (Y != 2W): one solution line, K/beta = -Y^2(2Y-3W)/W^3
+PASS B5 Y = V = 2W: rank 2
+PASS B6 constants at Y = 2W: p*k2 = -4*b2, M = 4*W*b2, z' = 1, theta = -p*W^3/4
+PASS B7 determinant of (3'), (4') = +-9 W (W-V)(Y-V)^2
+PASS C1 solvability: (U-2W)(beta U^2 (U-2W) + K W^3) = 0
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,17 @@
+# compute-11-1.py  args=candidate-A-rk13-order9-rational.float.json  exit=0  timed_out=False  seconds=0.9  python 3.10.12
+# ---- stdout
+L11.2 third equation after elimination: -x**2*(x - 1)**2/4
+   x = 0: U = 0, sigma = 0
+   x = 1: U = 0, sigma = 1
+L11.3 resultant in xi: -(x - 1)**6/72
+L11.3 coefficient of xi in I1: (x - 1)**2/2
+L11.3 one node: -(x - 1)**2/2
+L11.5 g_r: {2: 1/2, 3: gamma2/3 + 2/3, 4: gamma2**2/4 + gamma2/2 + 3/4}
+L11.5 Groebner basis with Xi != 0 and gamma2 != 1: [1]
+L11.6 K(0), K(1), int K, int K^2: 25 5 1 25
+L11.6 int K t^m, m = 1..4: [0, 0, 0, 0]
+nu moments m = 0..4 (expect 0): [3.241851231905457e-14, 2.4424906541753444e-14, 1.9206858326015208e-14, 1.582067810090848e-14, 1.329492071988625e-14]
+support points of nu: 9
+[(np.float64(0.0), np.float64(-0.004882710540504043)), (np.float64(0.7), np.float64(-0.10151311998761314)), (np.float64(0.286585), np.float64(-4.211151193621572)), (np.float64(0.888889), np.float64(-0.3619736862443687)), (np.float64(0.167447), np.float64(-0.9585102308186083)), (np.float64(0.25), np.float64(4.888405526574467)), (np.float64(0.6875), np.float64(0.2987211487970299)), (np.float64(0.6), np.float64(0.29552322104856843)), (np.float64(1.0), np.float64(0.1553810447926338))]
+
+# ---- stderr

@@ -1,0 +1,34 @@
+# compute-46-1.py  args=none  exit=0  timed_out=False  seconds=1.5  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  A1 A, B, E form a basis: det^2 = p^8
+PASS  A2 (Tay) at a general node
+PASS  A3 column 9 is solved by the stated s, k(9), w_4, a_{10,9}
+PASS  B1 L in the basis (A, B, E)
+PASS  B2 reduced form (*) of column 8
+PASS  B3 M~_w = Phi(w)/lambda
+PASS  B4 Phi_0 kills Phi(y) and M~_y
+PASS  B5 L(Phi_0) = -3 r (q - r)(p - r)
+PASS  B6 column-8 determinant: factors p, r, q, p-r, p-q, D, weights, and (q - r) with multiplicity 2
+PASS  B7 M~_c prop. to Phi(c) only for c in {v, w}
+PASS  C1 L prop. to M~_y forces r = 2p and q = r
+PASS  C2 L prop. to Phi(w) forces r = 2p
+PASS  C3 at r = 2p: L = (12/p) M~_w = -(3/p) Phi(w), lambda = -4, s = 1
+PASS  C4 L is never prop. to Phi(v)
+PASS  C5 T-case solution of column 8, and a_{10,9}, w_4 at r = 2p
+PASS  C6 column 7: one solution, with the stated k(7) and a_97
+PASS  D1 pi_3, pi_4 orthogonal to lower degrees for the weight t(1-t)
+PASS  D2 Q is a sextic in p
+   Q(p) = -32*(4704*p**6 - 10584*p**5 + 9212*p**4 - 3990*p**3 + 910*p**2 - 105*p + 5)
+PASS  D3 p = 0.298178850128: nodes contain p and 2p, quadrature exact to degree 8
+     s-nodes         : ['0.0802245940241', '0.298178850128', '0.596357700255', '0.864578144099']
+     t-nodes 0,..,1  : ['0.0', '0.919775405976', '0.701821149872', '0.403642299745', '0.135421855901', '1.0']
+     weights         : ['0.0387538005494', '0.150157121697', '0.274533925397', '0.302520287243', '0.216208787629', '0.0178260774847']
+PASS  D3 p = 0.809039266804: nodes contain p and 2p, quadrature exact to degree 8
+     s-nodes         : ['0.160426876775', '0.474634616117', '0.809039266804', '1.61807853361']
+     t-nodes 0,..,1  : ['0.0', '0.839573123225', '0.525365383883', '0.190960733196', '-0.618078533608', '1.0']
+     weights         : ['0.0576224001513', '0.255435605988', '0.350233498835', '0.29070595625', '-1.64470434848e-5', '0.0460189858196']
+PASS  D4 the two candidates expected from the AF table occur (p = 0.29818, 0.80904)
+   real roots p with four real distinct nodes: ['0.298178850127546', '0.80903926680402']
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,32 @@
+# compute-34-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  reproducing property, k=0
+PASS  reproducing property, k=1
+PASS  reproducing property, k=2
+PASS  reproducing property, k=3
+PASS  Christoffel-Darboux form, constant 15/8
+PASS  pi4 - 2 pi3 = (z-1) N
+PASS  N(4u-1) = 8 C(u)
+PASS  K3(1,2u) = const*C(u), const 120
+PASS  C irreducible over Q
+PASS  F1 vanishes at t = u
+PASS  F1/(t-u) is a quadratic in t
+T numerator = -u*(168*u**3 - 112*u**2 + 21*u - 1)*(2016*u**4 - 2240*u**3 + 840*u**2 - 120*u + 5)
+PASS  C divides T
+PASS  T = const * u^k * C(u) * D(2u)
+V(u) = 60*(56448*u**6 - 98784*u**5 + 70672*u**4 - 26264*u**3 + 5320*u**2 - 560*u + 25)
+PASS  gcd(V, C) = 1  (generic (S1) empty)
+PASS  resultant(V, C) = 1314456863440896000 is nonzero
+gcd(V, T) = 1  (information only)
+PASS  W2 = -2(840u^4-560u^3-42u^2+71u-8)
+PASS  W2 mod C = 294u^2 - 152u + 16
+PASS  u*V + 4*kap*pi3(4u-1)*W2 = 0 mod C
+u = 0.0727949644714   U3(2u)/U3(u) = 0.657070514673547   (needed: -4)
+PASS  ratio differs from -4 at u = 0.072794964
+u = 0.216924794806   U3(2u)/U3(u) = 1.74129013961553   (needed: -4)
+PASS  ratio differs from -4 at u = 0.21692479
+u = 0.376946907390   U3(2u)/U3(u) = -5.84134311042943   (needed: -4)
+PASS  ratio differs from -4 at u = 0.37694691
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,17 @@
+# compute-15-1.py  args=candidate-A-rk13-order9-rational.float.json  exit=0  timed_out=False  seconds=17.0  python 3.10.12
+# ---- stdout
+Part 1a (expect [0, 0, 0]): [0, 0, 0]
+Part 1b (expect [0, 0, 0]): [0, 0, 0]
+Part 2 (expect -(x - 1)*(x - y)**2/24): -(x - 1)*(x - y)**2/24
+Part 3 (expect x = (2*y + 1)/3 and -(y - 1)**2/36): 2*y/3 + 1/3 -(y - 1)**2/36
+Part 4 (expect True): True
+Part 5a (expect [1, 0, 0, 0, 0]): [1, 0, 0, 0, 0]
+Part 5b (expect 25, 5, 0): 25 5 0
+stages: 13  dim E_4 = 9  dim N_4 = 4
+D(1) residual: 8.326672684688674e-17  c_s = 1.0
+kappa_4 on E_4 (expect ~0): 1.69e-14   kappa_4(s)/b_s (expect 5 if c_s = 1): 5.000000000000
+Delta_2 on E_4 (expect ~0): 8.79e-17   at stage s: 0.00e+00   max entry: 5.48e-02
+Delta_3 on E_4 (expect ~0): 1.67e-16   at stage s: 0.00e+00   max entry: 8.44e-02
+Delta_4 on E_4 (expect ~0): 2.19e-16   at stage s: 0.00e+00   max entry: 9.94e-02
+
+# ---- stderr

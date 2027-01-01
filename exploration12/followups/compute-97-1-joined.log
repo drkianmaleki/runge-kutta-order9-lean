@@ -1,0 +1,28 @@
+# compute-97-1-joined.py  args=none  exit=0  timed_out=False  seconds=1.6  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 weighted row on columns 1,3,4 at node gm*u: third moment leaves -gm^2 (gm-2)^2 u^4/4
+PASS A2 stage 4: a43 = 4u, Y4 = -2u^2, Aq = (u-c)q, d4 = (x^2 - u^2 + u c/2) Y
+PASS A3 stage 5 off T at node v: Y5 = v^2/2 and the d4 residual is -v^2 (v-u)(v-2u)/4
+PASS A4 F_a = t^2 (t-a)^2/4; 120 D(a) F_d = G_d; the three stage-5 values are a^5/120, -a^5/120, a^5/120
+PASS A5 G_d divisible by t(t-a); G_d(y) = -2y*(38C); row-8 equation = r(r-a)((r-y)E2 - E1)
+INFO r eliminated after 0.9 s
+INFO y eliminated after 1.0 s
+PASS B1 both eliminants in a are nonzero polynomials (degrees 78, 78)
+INFO degree of the exact gcd of the two eliminants: 40
+INFO gcd factor of degree 4, multiplicity 4, 2 real roots
+   tested a = 1.657636487326, y = -0.20324651255812, r = -0.0182398718782603: scaled residual 0.00015501
+   tested a = 1.657636487326, y = -0.20324651255812, r = 1.2915025599857: scaled residual 0.00028849
+   tested a = 1.657636487326, y = 0.0612862824481698, r = 0.0646376080550117: scaled residual 4.8493e-5
+   tested a = 1.657636487326, y = 0.0612862824481698, r = 1.20862508005243: scaled residual 7.1926e-5
+INFO gcd factor of degree 4, multiplicity 6, 4 real roots
+   skip a = 0.94289580388548231781 (u = 0, or 2u = 1, or D(2u) = 0)
+   skip a = 0.13975986434378055215 (u = 0, or 2u = 1, or D(2u) = 0)
+   skip a = 0.41640956763108317994 (u = 0, or 2u = 1, or D(2u) = 0)
+   skip a = 0.72315698636187617232 (u = 0, or 2u = 1, or D(2u) = 0)
+INFO triples (a, y, r) tested: 4; smallest scaled residual: 4.8493e-5
+PASS B2 no admissible real solution of (N4): leaf (B4) is empty
+VERDICT: the eliminants and their gcd are exact; the tests at the real roots of the gcd are 60-digit numerics. A FAIL on B1 means a possible one-parameter family, not emptiness. A SURVIVOR is a candidate node set only, not a method.
+run time 1.1 s
+ALL PASS
+
+# ---- stderr

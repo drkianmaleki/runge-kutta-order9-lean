@@ -1,0 +1,15 @@
+# compute-3-1.py  args=none  exit=0  timed_out=False  seconds=1.0  python 3.10.12
+# ---- stdout
+a43 = -v**2*(u - v)/u**2
+a42 = v**2*(3*u - 2*v)/(2*u*x)
+b1  = u/(3*u - 2*v)   b0 + b1*u = 0
+row 5 linear in its entries: True
+det of augmented 4x4 matrix = -u**2*v*w**2*(u - v)*(u - w)*(v - w)**2/(4*(3*u - 2*v))
+ranks (coefficients, augmented): 3 4 (expected 3 4)
+ranks (coefficients, augmented): 3 4 (expected 3 4)
+ranks (coefficients, augmented): 3 4 (expected 3 4)
+ranks (coefficients, augmented): 3 4 (expected 3 4)
+ranks (coefficients, augmented): 3 4 (expected 3 4)
+ranks (coefficients, augmented): 3 4 (expected 3 4)
+
+# ---- stderr

@@ -1,0 +1,49 @@
+# compute-35-1.py  args=none  exit=0  timed_out=False  seconds=1.2  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  reproducing property, k=0
+PASS  reproducing property, k=1
+PASS  reproducing property, k=2
+PASS  reproducing property, k=3
+PASS  (K0) K3(0,T) = -60(42T^3-70T^2+35T-5)
+PASS  (K0) T*K3(0,T) = 630 D(T) - 3150 D(1-T)
+PASS  (K1) K3(1,T) = 60(42T^3-56T^2+21T-2)
+PASS  (K1) K3(1,2u) = 120 C(u)
+PASS  K3(T,T) = 60(5+70nu+350nu^2+588nu^3)
+PASS  (KR) (1-T) int t K3 - 1 = -126 D(T)
+PASS  (KR) int K3 t (t-T) = -126 D(T)
+PASS  (KZ) K3(0,T)(tD)'(T) + D(0)K3(T,T) = -5 K3(1,T) D(T)
+PASS  (KZ) in u: left side = -600 C(u) D(2u)
+PASS  (T6): D(0)(T-c6)(T-c7) - c6c7 (tD)' = (5T/126)(T-c6-c7-2c6c7 m)
+det of the (S,Pi) system / (T*K3(1,T)*D(T)) = 126
+PASS  34.4(a): determinant = const * T * K3(1,T) * D(T)
+34.4(a) system, generic solution: [{Pi: 0, S: T}]
+PASS  34.4(a) system: unique generic solution is S = T, Pi = 0
+PASS  gcd(C(u), D(2u)) = 1
+PASS  C irreducible over Q
+PASS  int U3 (t^2 - t^1) = T^1
+PASS  int U3 (t^3 - t^2) = T^2
+PASS  int U3 (t^4 - t^3) = T^3
+PASS  int U3 (t^5 - t^4) = T^4
+b_12 as a function of T = 2u: (126*T**4 - 280*T**3 + 210*T**2 - 60*T + 5)/(60*(T - 1)*(42*T**3 - 56*T**2 + 21*T - 2))
+PASS  b_12 = -21 D(2u)/(20 (1-2u) C(u))
+X_a(T) = 500*(2*T - 1)*(7*T**2 - 7*T + 1)*(42*T**4 - 84*T**3 + 56*T**2 - 14*T + 1)/21
+PASS  X_a(1/2) = 0  (u = 1/4 passes)
+gcd(X_a, 7T^2-7T+1) has degree 2  (0: the other two (X2) values fail in sub-case (a))
+PASS  r - 1 = 5 (T-1) K3(1,T) D(T) / den
+Z_P: degree 27
+  factor of degree 1, multiplicity 1, real roots T = 2u: [0.500000000000000]
+  factor of degree 2, multiplicity 1, real roots T = 2u: [0.172673164646011, 0.827326835353989]
+     T = 0.827326835353989  u = 0.413663417676994  r = -40069665737.0
+  factor of degree 3, multiplicity 1, real roots T = 2u: [0.246106185220843, 0.566150410388662, 0.854410071057162]
+     T = 0.246106185220843  u = 0.123053092610421  r = 6.48312399582e-15
+     T = 0.566150410388662  u = 0.283075205194331  r = -3.16287755212e-12
+     T = 0.854410071057162  u = 0.427205035528581  r = 1.82056657529e-11
+  factor of degree 3, multiplicity 1, real roots T = 2u: [0.145589928942837, 0.433849589611338, 0.753893814779157]
+     T = 0.145589928942837  u = 0.0727949644714187  r = 1.00000000000
+     T = 0.433849589611338  u = 0.216924794805669  r = 1.00000000000
+     T = 0.753893814779157  u = 0.376946907389579  r = 1.00000000001
+  factor of degree 6, multiplicity 1, real roots T = 2u: []
+  factor of degree 12, multiplicity 1, real roots T = 2u: []
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,12 @@
+# compute-146-1.py  args=none  exit=0  timed_out=False  seconds=0.4  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 Fact F: det(ev_x, I_x, I_y) on cubics vanishing at 1 = -(x-1)^4 (y-1)^2 (x-y)^2/24
+PASS A2 Lemma 146.1: det(ev_x, I_x, al*ev_x - be*I_y) = -be*det(Fact F), so I_x and the second functional are independent when be != 0, x != 1, y != 1, x != y
+PASS A3 G_2 = (1-x)^2/2, G_3 = (1-x)^2(2+x)/3, G_4 = (1-x)^2(3+2x+x^2)/4
+PASS A4 column identity (E''): sum_r q_r Delta_r(j) = sum_i b_i phi(c_i) a_ij - b_j int_{c_j}^1 phi (20 random exact tableaux, Delta_1 term kept)
+   survivors (b_1 != 0, |Z'|, |S|, |B'|): {2: [(False, 2, 4, 5), (True, 2, 4, 5), (True, 2, 5, 4), (True, 3, 4, 4)], 3: [(True, 1, 6, 4)]}
+PASS A5 count of 146A Step 2 and 146B(c): M = 3 leaves (b_1 != 0, 1, 6, 4) only; M = 4..7 nothing; M = 2 leaves four patterns
+VERDICT: A1-A3 exact identities (sympy); A4 exact rational arithmetic on random tableaux; A5 an enumeration that tests only the arithmetic of the count, not the constraints fed to it. Not tested: Lemma 146.1 as a whole, Steps 3-5 of Theorem 146A, the inputs 13A, 20.1, 69A', 23.0(b), and nothing about M >= 8, m = 2 or (E1).
+ALL PASS
+
+# ---- stderr

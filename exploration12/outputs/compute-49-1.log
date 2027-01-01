@@ -1,0 +1,199 @@
+# compute-49-1.py  args=checks-2026-12-10/calibration/tableaux  exit=0  timed_out=False  seconds=0.8  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  A1 int K t^k = delta_k0 for k <= 4
+PASS  A2 K(0) = 25, K(1) = 5, int K^2 = 25
+candidate-A-rk13-order9-rational.float.json: s=13 quad-residual=2.2e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 candidate-A-rk13-order9-rational.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 candidate-A-rk13-order9-rational.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 candidate-A-rk13-order9-rational.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+candidate-B-rk13-order9-rational.float.json: s=13 quad-residual=2.2e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 candidate-B-rk13-order9-rational.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 candidate-B-rk13-order9-rational.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 candidate-B-rk13-order9-rational.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-C4.float.json: s=13 quad-residual=1.3e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-C4.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-C4.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-C4.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-DT1.float.json: s=13 quad-residual=2.2e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-DT1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-DT1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-DT1.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-E5.float.json: s=13 quad-residual=4.5e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-E5.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-E5.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-E5.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-EQ1.float.json: s=13 quad-residual=5.8e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-EQ1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-EQ1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-EQ1.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-H1.float.json: s=13 quad-residual=2.2e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-H1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-H1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-H1.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-H2.float.json: s=13 quad-residual=1.1e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-H2.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-H2.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-H2.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-H2eq.float.json: s=13 quad-residual=2.0e-14 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-H2eq.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-H2eq.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-H2eq.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-N1.float.json: s=13 quad-residual=1.1e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-N1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-N1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-N1.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-R1.float.json: s=13 quad-residual=1.1e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-R1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-R1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-R1.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-R2.float.json: s=13 quad-residual=1.9e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-R2.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-R2.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-R2.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-R4.float.json: s=13 quad-residual=4.1e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-R4.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-R4.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-R4.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-R5.float.json: s=13 quad-residual=4.1e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-R5.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-R5.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-R5.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-S2.float.json: s=13 quad-residual=2.2e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-S2.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-S2.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-S2.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-S3.float.json: s=13 quad-residual=2.2e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-S3.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-S3.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-S3.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-S4.float.json: s=13 quad-residual=1.4e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-S4.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-S4.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-S4.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-S5.float.json: s=13 quad-residual=1.5e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-S5.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-S5.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-S5.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-S6.float.json: s=13 quad-residual=2.8e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-S6.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-S6.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-S6.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-S7.float.json: s=13 quad-residual=2.2e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-S7.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-S7.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-S7.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-T1.float.json: s=13 quad-residual=2.9e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-T1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-T1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-T1.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-T2.float.json: s=13 quad-residual=5.6e-17 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-T2.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-T2.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-T2.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-T3.float.json: s=13 quad-residual=5.6e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-T3.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-T3.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-T3.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-W2.float.json: s=13 quad-residual=2.5e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-W2.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-W2.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-W2.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-X4.float.json: s=13 quad-residual=3.6e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-X4.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-X4.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-X4.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+member-X5.float.json: s=13 quad-residual=9.4e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 member-X5.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 member-X5.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 member-X5.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+pair13-9-7-R3.float.json: s=13 quad-residual=7.8e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4] rank(N4|Z')=0
+PASS  B1 pair13-9-7-R3.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair13-9-7-R3.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair13-9-7-R3.float.json: |Z'| + 2 dim W4 = 5 <= s - 6 = 7
+pair13-9-7-S1.float.json: s=13 quad-residual=2.9e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 8] rank(N4|Z')=1
+PASS  B1 pair13-9-7-S1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair13-9-7-S1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair13-9-7-S1.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 7
+pair14-9-8-C4.float.json: s=14 quad-residual=1.3e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-C4.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-C4.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-C4.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-DT1.float.json: s=14 quad-residual=2.2e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-DT1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-DT1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-DT1.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-E5.float.json: s=14 quad-residual=4.5e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-E5.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-E5.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-E5.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-EQ1.float.json: s=14 quad-residual=5.8e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-EQ1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-EQ1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-EQ1.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-H1.float.json: s=14 quad-residual=2.2e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-H1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-H1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-H1.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-H2.float.json: s=14 quad-residual=1.1e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-H2.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-H2.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-H2.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-H2eq.float.json: s=14 quad-residual=2.0e-14 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-H2eq.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-H2eq.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-H2eq.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-N1.float.json: s=14 quad-residual=1.1e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-N1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-N1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-N1.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-R4.float.json: s=14 quad-residual=4.1e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-R4.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-R4.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-R4.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-R5.float.json: s=14 quad-residual=4.1e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-R5.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-R5.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-R5.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-S1-dup41.float.json: s=14 quad-residual=2.9e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 8, 14] rank(N4|Z')=2
+PASS  B1 pair14-9-8-S1-dup41.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-S1-dup41.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-S1-dup41.float.json: |Z'| + 2 dim W4 = 7 <= s - 6 = 8
+pair14-9-8-S1.float.json: s=14 quad-residual=2.9e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 8, 14] rank(N4|Z')=2
+PASS  B1 pair14-9-8-S1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-S1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-S1.float.json: |Z'| + 2 dim W4 = 7 <= s - 6 = 8
+pair14-9-8-S6.float.json: s=14 quad-residual=2.8e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-S6.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-S6.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-S6.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-T1.float.json: s=14 quad-residual=2.9e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-T1.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-T1.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-T1.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-T2.float.json: s=14 quad-residual=5.6e-17 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-T2.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-T2.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-T2.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-T3.float.json: s=14 quad-residual=5.6e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-T3.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-T3.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-T3.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-W2.float.json: s=14 quad-residual=2.5e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-W2.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-W2.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-W2.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-X4.float.json: s=14 quad-residual=3.6e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-X4.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-X4.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-X4.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-9-8-X5.float.json: s=14 quad-residual=9.4e-15 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-9-8-X5.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-9-8-X5.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-9-8-X5.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+pair14-candidate-A-c14-1over2.float.json: s=14 quad-residual=2.2e-16 dimE4=9 dimD4=4 dimW4=1 Zprime=[2, 3, 4, 14] rank(N4|Z')=1
+PASS  B1 pair14-candidate-A-c14-1over2.float.json: dim E4 = dim D4 + 5 and kappa_4 kills E4
+PASS  B2 pair14-candidate-A-c14-1over2.float.json: rank(N4|Z') = |Z'| - dim D4 + dim W4
+PASS  B3 pair14-candidate-A-c14-1over2.float.json: |Z'| + 2 dim W4 = 6 <= s - 6 = 8
+ALL PASS
+
+# ---- stderr

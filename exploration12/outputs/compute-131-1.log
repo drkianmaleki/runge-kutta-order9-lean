@@ -1,0 +1,21 @@
+# compute-131-1.py  args=none  exit=0  timed_out=False  seconds=0.9  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 (v - 2u) divides K(u,v)
+PASS A2 60D(2u)Omega = -tK(u,t), Omega(2u) = 0, 60D(2u)((t-z)Z_0 - Omega) = t(t-2u)T_z(t)
+PASS A3 int_c^1 (t-z)(t-1) dt = -(1-c)^2 (1+2c-3z)/6
+PASS A4 Res(D(t), D(3t/2)) != 0 and Res(q(t), q(3t/2)) != 0 (no 3:2 ratios; exact)
+PASS A5 (r2): G(u,u) = CD's sextic and gcd(G(u,u), G(u,(3u-1)/2)) = 1 (exact)
+   deg R12, R13, R14 = 18 51 15
+PASS B1 R12 = Res_y(G(u,y), G(u,(1+2y)/3)) is not identically zero
+   exact gcd(R12, R13, R14) = 2
+   u = 0.25 cubic not solved: 
+   candidate u = 0.27172286069991762302  c_9 = -0.183689131987347  zeta = 0.210873912008435  c_8 = 0.84655147632047  T_zeta(c_8) = 0.0069533761  (TM1) = -6.0100976
+   candidate u = 0.37304408306908734845  c_9 = 0.144100633181371  zeta = 0.429400422120914  c_8 = 0.981327497527038  T_zeta(c_8) = 0.002051246  (TM1) = 0.54190928
+   candidate u = 0.42327573816023486908  c_9 = -0.183689131987347  zeta = 0.210873912008435  c_8 = 0.543445721399835  T_zeta(c_8) = -0.0037368639  (TM1) = 3.2299298
+   candidate u = 0.49066374876351912873  c_9 = 0.144100633181371  zeta = 0.429400422120914  c_8 = 0.746088166138175  T_zeta(c_8) = 0.0089380847  (TM1) = 2.3613116
+   admissible points of the link 3 zeta = 1 + 2 c_9 on twins: 4  survivors: 0
+PASS B2 (r1), b_1 != 0: no admissible point has T_zeta(c_8) = 0 and (TM1) = 0
+VERDICT (row M = 1, m = 1, z >= 2, sub-leaf (W2), generic, zeta != x): A1-A5 exact; B1 and the gcd exact; B2 = exact root isolation of R12, then 60-digit values of T_zeta(c_8) and (TM1). ALL PASS: (r2) empty exactly (A4, A5), (r1) empty (b_1 = 0 exact by A4; b_1 != 0 on numbers unless the list is empty). A survivor in B2 is a CANDIDATE for (r1), not a method: follow item 10. Not tested: Lemmas 131.1, 131.2 and the pattern list of 131B.
+ALL PASS
+
+# ---- stderr

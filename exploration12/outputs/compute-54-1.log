@@ -1,0 +1,75 @@
+# compute-54-1.py  args=none  exit=0  timed_out=False  seconds=0.1  limit=165  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  pair 1 dps 60: (u,y) agree with Appendix 4
+PASS  pair 1 dps 60: K3(1,2u) = 120 C(u)
+PASS  pair 1 dps 60: b12 agrees with Appendix 4
+PASS  pair 1 dps 60: (t-y) divides K3(t,2u)
+PASS  pair 1 dps 60: rho = e t (t-u)(t-n)
+PASS  pair 1 dps 60: n agrees with Appendix 4
+PASS  pair 1 dps 60: Remark 54.3: D(r)J(r) equal on the four roots of W
+PASS  pair 1 dps 60: Xi1 vanishes at 0,u,a,y
+PASS  pair 1 dps 60: Xi1 has degree 5
+PASS  pair 1 dps 60: Yhat(c*) and pi(c*) nonzero
+PASS  pair 1 dps 60: Xi2 vanishes at 0,u,a,y,c*
+PASS  pair 1 dps 60: Xi2 has degree 6
+PASS  pair 1 dps 60: Psi vanishes at 0,u,a,y,c*
+PASS  pair 1 dps 60: Psi has degree 6
+PASS  pair 1 dps 100: (u,y) agree with Appendix 4
+PASS  pair 1 dps 100: K3(1,2u) = 120 C(u)
+PASS  pair 1 dps 100: b12 agrees with Appendix 4
+PASS  pair 1 dps 100: (t-y) divides K3(t,2u)
+PASS  pair 1 dps 100: rho = e t (t-u)(t-n)
+PASS  pair 1 dps 100: n agrees with Appendix 4
+PASS  pair 1 dps 100: Remark 54.3: D(r)J(r) equal on the four roots of W
+PASS  pair 1 dps 100: Xi1 vanishes at 0,u,a,y
+PASS  pair 1 dps 100: Xi1 has degree 5
+PASS  pair 1 dps 100: Yhat(c*) and pi(c*) nonzero
+PASS  pair 1 dps 100: Xi2 vanishes at 0,u,a,y,c*
+PASS  pair 1 dps 100: Xi2 has degree 6
+PASS  pair 1 dps 100: Psi vanishes at 0,u,a,y,c*
+PASS  pair 1 dps 100: Psi has degree 6
+PASS  pair 1: roots stable between dps 60 and dps 100
+pair 1: c*   = 3.32317006854381632529836417953
+pair 1: c**  = 3.32317006854381632529836417953
+pair 1: c''' = 3.32317006854381632529836417953
+pair 1: k(c*), k(c**) = 7.99010012541 7.99010012541
+pair 1: min node distance in {0,u,2u,y,1,c*,c**} = 2.23168288148e-98
+RESULT pair 1: |c** - c'''| = 7.6837327379e-98 ; SURVIVES row 9 (go to row 10)
+PASS  pair 2 dps 60: (u,y) agree with Appendix 4
+PASS  pair 2 dps 60: K3(1,2u) = 120 C(u)
+PASS  pair 2 dps 60: b12 agrees with Appendix 4
+PASS  pair 2 dps 60: (t-y) divides K3(t,2u)
+PASS  pair 2 dps 60: rho = e t (t-u)(t-n)
+PASS  pair 2 dps 60: n agrees with Appendix 4
+PASS  pair 2 dps 60: Remark 54.3: D(r)J(r) equal on the four roots of W
+PASS  pair 2 dps 60: Xi1 vanishes at 0,u,a,y
+PASS  pair 2 dps 60: Xi1 has degree 5
+PASS  pair 2 dps 60: Yhat(c*) and pi(c*) nonzero
+PASS  pair 2 dps 60: Xi2 vanishes at 0,u,a,y,c*
+PASS  pair 2 dps 60: Xi2 has degree 6
+PASS  pair 2 dps 60: Psi vanishes at 0,u,a,y,c*
+PASS  pair 2 dps 60: Psi has degree 6
+PASS  pair 2 dps 100: (u,y) agree with Appendix 4
+PASS  pair 2 dps 100: K3(1,2u) = 120 C(u)
+PASS  pair 2 dps 100: b12 agrees with Appendix 4
+PASS  pair 2 dps 100: (t-y) divides K3(t,2u)
+PASS  pair 2 dps 100: rho = e t (t-u)(t-n)
+PASS  pair 2 dps 100: n agrees with Appendix 4
+PASS  pair 2 dps 100: Remark 54.3: D(r)J(r) equal on the four roots of W
+PASS  pair 2 dps 100: Xi1 vanishes at 0,u,a,y
+PASS  pair 2 dps 100: Xi1 has degree 5
+PASS  pair 2 dps 100: Yhat(c*) and pi(c*) nonzero
+PASS  pair 2 dps 100: Xi2 vanishes at 0,u,a,y,c*
+PASS  pair 2 dps 100: Xi2 has degree 6
+PASS  pair 2 dps 100: Psi vanishes at 0,u,a,y,c*
+PASS  pair 2 dps 100: Psi has degree 6
+PASS  pair 2: roots stable between dps 60 and dps 100
+pair 2: c*   = -0.106801668982179199108534739223
+pair 2: c**  = -0.106801668982179199108534739223
+pair 2: c''' = -0.106801668982179199108534739223
+pair 2: k(c*), k(c**) = 0.168943373001 0.168943373001
+pair 2: min node distance in {0,u,2u,y,1,c*,c**} = 2.30713790848e-98
+RESULT pair 2: |c** - c'''| = 5.65501941426e-98 ; SURVIVES row 9 (go to row 10)
+ALL PASS
+
+# ---- stderr

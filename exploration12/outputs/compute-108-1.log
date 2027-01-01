@@ -1,0 +1,18 @@
+# compute-108-1.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 K_3(y,2u) = const * G(u,y) of Appendix 4 section 6 (ratio = 60)
+PASS A2 K = (t-2u)K~; Z0 = t^2(t-2u)^2/4; J3(2u) = 4u^5/15; J3*2u*D(2u) - J3(2u)*t*D = -(u t/30)K; J3^(1) = t^4(t^2-6ut+10u^2)/120
+PASS A3 Case I: 4(t-c7)(t-u) - mu*t(t-2u) == 0 forces u = 0 (solutions: [{c_: 0, m_: 4, u: 0}])
+  factor of degree 4, exponent 3 (u or 126 D(2u))
+  factor of degree 12, exponent 1
+PASS A4 Res_y(G, K~) has a degree-12 factor P_12 besides u and 126 D(2u)
+  u = 0.232705638291241: y = 1.33618959076265, other twins 0.156749024013581, 0.799784829169011 (all real: True)
+     |K~| at twins = 1.49e-62, 0.000245, 0.000985; rel dd j3 = 1.0, 1.0; rel dd j4 = 1.0, 1.0
+  u = 0.441617116131536: y = 0.358927336423818, other twins 0.118164472981991, 0.644170773029414 (all real: True)
+     |K~| at twins = 4.62e-62, 0.00147, 0.0085; rel dd j3 = 0.164166, 1.0; rel dd j4 = 0.584609, 1.0
+PASS B at every real root (2 found): exactly one twin y with K~(u,y) = 0, and the second divided differences j_3[2u,y,n], j_4[2u,y,n] are nonzero for both other twins n
+PASS D no two distinct right-Radau nodes 2u, y satisfy K~(u,y) = 0 (gcd degree 0)
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 6): Parts A and D are exact; Part B is numeric at 60 digits and decides Theorem 108A for b_1 != 0 and the j_4 test of 106A/108B at every real root of the non-trivial factors of Res_y(G, K~). Not tested: Lemma 108.1, Cases I/II and Step 3 of 108A, Lemma 108.2, Remark 108.3 (linear algebra on paper), and the (alpha3) data.
+ALL PASS
+
+# ---- stderr

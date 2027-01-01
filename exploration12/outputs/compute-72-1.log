@@ -1,0 +1,18 @@
+# compute-72-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS A1 G_0 = t^2(t-2u)^2/4; t G_0 - G_1 = t^3(3t^2-15ut+20u^2)/60
+PASS A2 row 5: stage order 4; (d_5)_5 = 4u^5/15 = -G_1(2u)
+PASS A3 det = 2u^3(q5-q4); (E_0) coefficient at row 3
+PASS A4 (E_1) in row 7 is (S1)
+PASS A5 one class above: det = Gm W^2 (2W-3Gm)/6
+PASS A6 Lemma 56.1: det = const W^4 Y^2 (Y-W)^2, const != 0
+PASS A7 (R0): int t(t-1) r^2 < 0 for cubic r
+PASS A8 tD orthogonal to P_3; D(1) = 1/126
+PASS B1 (S2) is linear in y
+gcd of the three minors: 1
+Groebner basis (lex, y > u): [1]
+PASS B2 Groebner basis is [1]: (S1), (S2) have no common root at all
+PASS B3 pattern (iii): no admissible (u, y) solves (S1) and (S2) with distinct nodes 0,u,2u,y,n,1
+ALL PASS
+
+# ---- stderr

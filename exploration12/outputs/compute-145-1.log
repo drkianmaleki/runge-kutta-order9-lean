@@ -1,0 +1,11 @@
+# compute-145-1.py  args=none  exit=0  timed_out=False  seconds=1.4  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A0 rooted trees with 1..6 vertices: 1, 1, 2, 4, 9, 20  [0.0s]
+PASS A1 Lemma 145.1 on 40 random tableaux without copies (stagnations met: 57)  [0.3s]
+PASS A2 Lemma 145.1 on 150 random tableaux with copied rows and repeated nodes (stagnations: 325)  [1.2s]
+PASS A3 the lemma was exercised: 285 stagnations with 1 <= dim D_j < s-1  [1.2s]
+PASS B1 Lemma 145.3(ii): merging two identical rows keeps every expression vector and every b.phi_t (trees up to 6 vertices, 20 tableaux)  [1.3s]
+VERDICT: exact rational arithmetic throughout. A1-A3 test Lemma 145.1 at levels j = 1..4 on random tableaux (steps 3, 5, 6 of its proof and the node count); this is a test on examples, not a proof. B1 tests the merging step of Lemma 145.3. Not tested: Corollary 145.2 at 12 stages (no 12-stage method of order 9 is known), Butcher's bound, Fang's Theorem 2.
+ALL PASS
+
+# ---- stderr

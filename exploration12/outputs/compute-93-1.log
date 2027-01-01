@@ -1,0 +1,20 @@
+# compute-93-1.py  args=none  exit=0  timed_out=False  seconds=1.3  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 Uh_s(1) = 0; int t^(k+1) Uh_s = s^(k+1); int Uh_s (t-s) t^k = 126 s D(1-s) [k = 0], k = 0..3
+PASS A2 Q1 = Uh_a/(t-1) is a cubic in t, orthogonal to t(t-1)(t-2u)P_2
+PASS A3 moment matrix of t(t-1)(t-s) on P_2 x P_3 has rank 3 for every s (gcd of 3x3 minors constant)
+PASS A4 Theta_0 vanishes at 0, u, 2u; H = Theta_0/(t(t-u)(t-2u)) is a quadratic in t
+PASS A5 G_sigma/(t-u) = A_0 + sigma A_1 with A_0, A_1 polynomial, degree <= 2 in t
+PASS A6 (*) - (Y5+Y*)(**) = Delta_2(4)(Y4-Y*)(Y4-Y5)
+PASS A7 row 4: Y_4 = -2u^2, a_43 = 4u; P(u) = u^2/2
+    degrees in u: F_0 11  F_1 10  n_1 28  n_2 18  gcd 10
+    gcd = 28800*u**4*(4704*u**6 - 10584*u**5 + 9212*u**4 - 3990*u**3 + 910*u**2 - 105*u + 5)
+    u = 0 : not admissible (u = 0, 2u = 1, D(2u) = 0 or D(1-2u) = 0)
+    u = 0.29817885012754649292  sigma = 0.29817885012754649292 : not admissible (sigma in {0, u, 2u, 1})
+    u = 0.80903926680401982316  sigma = 0.80903926680401982316 : not admissible (sigma in {0, u, 2u, 1})
+    real roots of the gcd: 3
+PASS B1 node variant of (Z12-sigma): gcd(n_1, n_2) has no admissible real root
+RESULT: node variant (a stage at the root sigma of L) EMPTY [gcd and root isolation exact; admissibility at 60 digits]
+ALL PASS
+
+# ---- stderr

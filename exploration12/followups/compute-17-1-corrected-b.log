@@ -1,0 +1,10 @@
+# compute-17-1-corrected-b.py  args=none  exit=0  timed_out=False  seconds=1.1  python 3.10.12
+# ---- stdout
+Part 1 OK: G_r = (1-x)^2 g_r and I_x(u_r) = -G_r(x)
+17.1(b) OK: det[I_x, ev_x, I_y] = (x - 1)**4*(x - y)**2*(y - 1)**2/24
+17.1(c) OK: det[ev_y, ev_x, I_x] = (x - 1)**4*(x - y)*(y - 1)*(x - 2*y + 1)/12
+Simpson OK: I_x = (1-x)(2/3 ev_{(1+x)/2} + 1/6 ev_x) on cubics vanishing at 1
+17.1(a) OK: I_y((t-1)(t-eta)^2) = -(1-y)^2 * (positive definite form)
+Part 3 OK: (CI) and Lemma 17.2 on 20 random D(1) tableaux (draws breaking the builder precondition skipped)
+
+# ---- stderr

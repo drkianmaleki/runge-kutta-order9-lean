@@ -1,0 +1,8 @@
+# compute-3-2.py  args=none  exit=0  timed_out=False  seconds=0.9  python 3.10.12
+# ---- stdout
+(a) I - x^2 (x-1) D'/24 = 0
+int_0^1 D = 1/630 (expected 1/630)
+x D orthogonal to P_3: [0, 0, 0, 0]
+(b) remainder mod D(xi): 0
+
+# ---- stderr

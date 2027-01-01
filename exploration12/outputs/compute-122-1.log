@@ -1,0 +1,17 @@
+# compute-122-1.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 Z_0 = t^2 (t-2u)^2/4
+PASS A2 J_3 = t^3(3t^2-15ut+20u^2)/60, J_3(2u) = 4u^5/15
+PASS A3 60 D(2u) Omega = -t K(u,t)
+PASS A4 (t-lam) Z_0 - Omega = t (t-2u) T_lam/(60 D(2u))
+PASS B0 ending (E), b_1 = 0, exact: no two distinct right-Radau nodes 2u, y have K~(u,y) = 0
+   kept factor degrees: [12]
+   u = 0.232705638291, y = 1.33618959076: T_y(n) = ['0.0019256052', '-0.005210469']
+   u = 0.441617116132, y = 0.358927336424: T_y(n) = ['-0.0025514686', '-0.0063190618']
+PASS B ending (E), b_1 != 0, 60 digits: T_y(n) != 0 (expected +0.0019256, -0.0052105; -0.0025515, -0.0063191)
+   patterns: 480; open (|H|, branch, type of stage 10, P in 5..9, f): [(2, 'I', 'S', (5, 6), 6), (2, 'I', 'S', (6, 7), 6), (2, 'I', 'S', (6, 8), 6), (3, 'II', 'H', (5, 6), 6), (3, 'II', 'H', (6, 7), 6), (3, 'II', 'H', (6, 8), 6), (3, 'II', 'Z', (5, 6), 6), (3, 'II', 'Z', (6, 7), 6), (3, 'II', 'Z', (6, 8), 6)]
+PASS C open Frame B patterns are exactly (BR1), (BR2) in the three shapes
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 4, dim W_4 = 1, Frame B): A and B0 exact; B at 60 digits after exact elimination; C is an exact enumeration that tests only the coverage of the case tree of Theorem 122A, not its rules ((E2) for |H| = 3 is Script DU A2/A3). With ALL PASS, Frame B with w != 1 is empty off (BR1), (BR2), given Theorem 122A and 121A.
+ALL PASS
+
+# ---- stderr

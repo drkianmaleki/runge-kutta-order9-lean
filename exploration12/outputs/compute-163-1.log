@@ -1,0 +1,18 @@
+# compute-163-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 D(1-t) = D + (4/9)C; N = t^4 - (5/3)t^2 + (20/21)t - 5/42 
+PASS A2 e1 = -(3/2)(E1) and e2 = -(3/2)(E2) 
+PASS A3 root table of 3.1 (five levels, four digits) 
+PASS B0 163.1: four real roots, one in each gap of D(1-t) (grid) 
+PASS B1 163A case 5: (iii) or (iv) fails for T = {rho2, rho3} (grid) 
+PASS B2 163A case 6: e1 > 0 (c < 1) resp. e2 > 0 (c > 1) for T = {rho1, rho4} (grid) 
+PASS B3 163.3: e1 < 0 and e2 > 0 on L_II (grid) max e1 = -0.02847 at s = 2.2191; min e2 = 0.01095 at s = 1.7823
+PASS C0 gcd(N, C) = 1 
+PASS C1 the three resultants are nonzero polynomials degrees 21 15 16
+PASS C2 no common solution of (E0), (E1), (E2) gcd without admissible factor (exact)
+PASS D1 no real solution of (E0)+(E1) is interlaced (L_II = (4,2), L_I = (3,1)), as 163.3 predicts 0 real solutions listed
+VERDICT: EXACT: (E0), (E1), (E2) have no common solution, real or complex, with a not in {0, 1}, C(a) != 0, D(a) != 0: leaf (R-I) with 12 not in T and frame A are empty on the U-side.
+NOT tested: the hand proofs of 163.1, 163A (B0-B2 are grid tests), and the frames of (R-I) and frame A.
+ALL PASS
+
+# ---- stderr

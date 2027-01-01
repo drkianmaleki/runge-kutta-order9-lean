@@ -1,0 +1,29 @@
+# compute-86-1.py  args=none  exit=0  timed_out=False  seconds=1.1  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS K1 (tD)' = 5 D(1-t)  [86.1]
+PASS K2 Q1 = Uhat/(t-1) is a polynomial
+PASS K3 E3 = 5(eps*Q1(0) + Q1(2u))  [86.1(ii)]
+PASS K4 gcd(E3, D(1-2u)) = 1  [exact]
+PASS K5 (2u-1)E3 = 5 K4(2u,2u) mod D(1-2u)
+PASS K6 Theta(0) = Theta(2u) = 0, Theta'(0) = 5nu/126, Theta'(2u) = 5 nu D(1-2u)
+PASS K7 Theta(u) = 0 when lambda(u) = 7u^2/30 + 2 nu D(u)/u^2
+PASS K8 determinant of the row system = 2u^3 (Y5 - Y4)
+PASS K9 node 2u: a_i5 = 0, a_i4 = (Y_i + 2u^2)/(6u), a_i3 = 4u/3 - 4Y_i/(3u)
+PASS K10 (c,Y) = (u, u^2/2) gives row 3 and (0,0) gives the zero row
+PASS K11 Theta(y) with lambda(y) = u y/2 equals y*H1/(60 D(2u))  [(H1) = 38C's equation]
+PASS K12 H1(2u) = 0 and dH1/dy(2u) = 20 u^3 D(1-2u)
+PASS K13 det of the form (Q,h) -> int Q h (t-1)(t-s) on cubics is a nonzero constant times D(1-s)  [86.4]
+PASS K14 D(1-2u) has four real roots
+u = 0.0285520980572588410965606  (2u = 0.0571041961145177, D(2u) = 0.01752171308)  y = 0.05200994794747515907543983  admissible (y not in {0,u,2u}): True
+u = 0.0285520980572588410965606  (2u = 0.0571041961145177, D(2u) = 0.01752171308)  y = -0.02366819825250490738745122  admissible (y not in {0,u,2u}): True
+u = 0.138421506819061913840023  (2u = 0.276843013638124, D(2u) = -0.005687410353)  no real y (disc = -6.8908763e-5)
+u = 0.2917952161844584100283488  (2u = 0.583590432368917, D(2u) = 0.003720907235)  y = 0.1303909502601555749092609  admissible (y not in {0,u,2u}): True
+u = 0.2917952161844584100283488  (2u = 0.583590432368917, D(2u) = 0.003720907235)  y = 1.106567890534230582793807  admissible (y not in {0,u,2u}): True
+u = 0.4301200678281097239239565  (2u = 0.860240135656219, D(2u) = -0.003623230953)  y = 0.1461815833506027694177924  admissible (y not in {0,u,2u}): True
+u = 0.4301200678281097239239565  (2u = 0.860240135656219, D(2u) = -0.003623230953)  y = 0.3528256845264491246171288  admissible (y not in {0,u,2u}): True
+PASS K15 at every root of D(1-2u), y = 2u is a double root of H1  [60 digits]
+RESULT: (Z12-R2) with D(1-2u) = 0 has 6 candidate pairs (u, y) [roots exact, values at 60 digits]; this is a list, not a decision
+VERDICT: algebra of 86.1, 86.2, 86.4 confirmed; no leaf is decided by this script
+ALL PASS
+
+# ---- stderr

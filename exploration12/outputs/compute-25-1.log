@@ -1,0 +1,33 @@
+# compute-25-1.py  args=none  exit=0  timed_out=False  seconds=7.1  python 3.10.12
+# ---- stdout
+PASS A(i) homogeneous, x2 free
+PASS A(i) x3 = x4 = 0
+PASS A(i) then x2 in {0, p}
+PASS A(ii) row 4 solves
+PASS A(ii) rank 3 unless v = 2
+PASS A(ii) rank 2 at v = 2
+PASS A(ii) kernel at v = 2
+PASS A family solves all relations
+PASS A family: D = -2/3 kills D_4 at stage 5
+PASS A family: D_4 alive at stage 5 otherwise
+PASS A(iii) no row for w not in {0, v}
+PASS A(iii) w = 0 gives the zero row
+PASS B(i) homogeneous, row 4 in kernel
+PASS B(i) rank 2 unless u = 1/2
+PASS B(i) on the kernel line: t(t - 1)
+PASS B(i) u = 1/2: rank 1
+PASS B(i) u = 1/2: the linear relation
+PASS B(i) u = 1/2: the conic
+PASS B(iii) the row with D_4 = 0 at u = 1/2, w = 1
+PASS B(ii) row 3 solves
+PASS B(ii) rank 3: row 5 = row 3
+PASS B(iii) a row needs u = 1/2
+PASS B(iii) a row needs w = 1
+PASS B(iii) w = 0 gives the zero row
+PASS C determinant of Lemma 25.1
+PASS C quadratic is a square for c = 2a
+PASS C kernel property of K
+PASS C quartic D: monic, K(0) = 25, K(1) = 5, D(1/2) = 1/336, D(2) != 0, 4 roots in (0,1)
+ALL PASS
+
+# ---- stderr

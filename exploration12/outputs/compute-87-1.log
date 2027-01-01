@@ -1,0 +1,33 @@
+# compute-87-1.py  args=none  exit=0  timed_out=False  seconds=1.0  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS L1 Uhat(1) = 0
+PASS L2 int t*Uhat*t^k = (2u)^(k+1) for k <= 3, and int Uhat = 1 - eps
+PASS L3 quintics vanishing at 0 and orthogonal to P_3 form a line spanned by t*D
+    A: v | U, deg R = 3, L linear : rank 1 (expected <= 1 )
+    B: L, v share the root 3, v/(t-3) | U : rank 1 (expected <= 1 )
+    B2: v = (t-3)^2, L = t-3, U simple zero at 3 : rank 1 (expected <= 1 )
+    C: L constant, v linear, deg R = 4 : rank 1 (expected <= 1 )
+    N1: generic U : rank 2 (expected 2 )
+    N2: v | U but deg R = 4 with L linear : rank 2 (expected 2 )
+    N3: one root of v not in L*U : rank 2 (expected 2 )
+    N4: double root of v, simple zero of U : rank 2 (expected 2 )
+PASS L4 Lemma 87.1: point mass at a exactly when v | L*U and deg R <= n-4-deg L  [exact]
+PASS L5 G(u) = 0 and G/(t-u) is a quadratic in t
+PASS L6 Theta_0(u) = 0 identically
+    raw degree of E_inf in u: 56
+    degree after removing the factors u, D(2u), lc(Gq), Q1(u), D(1-2u): 17
+    number of real roots: 9
+    u = 0.072794964471418744576  c_6, c_7 = 0.099750259241344750139 45.043694027397857568  admissible (real, distinct, not in {0,u,2u}): True
+    u = 0.10617312987833729335  c_6, c_7 = 0.10617312987833729335 -6.9240119973983912607  admissible (real, distinct, not in {0,u,2u}): False
+    u = 0.12305309261042127102  c_6, c_7 = 5.6696692461387914964e-31 -1.3360088326065992476  admissible (real, distinct, not in {0,u,2u}): False
+    u = 0.21692479480566919311 : c_6, c_7 not real and distinct
+    u = 0.28307520519433080689  c_6, c_7 = -7.4706532468670103614e-31 0.89205616989329675473  admissible (real, distinct, not in {0,u,2u}): False
+    u = 0.37694690738957872898  c_6, c_7 = 0.17231488633487943270 0.97245058652255811094  admissible (real, distinct, not in {0,u,2u}): True
+    u = 0.42623161926027879400  c_6, c_7 = 0.42623161926027879400 -0.022064124184937618299  admissible (real, distinct, not in {0,u,2u}): False
+    u = 0.42720503552858125542  c_6, c_7 = 0.44395266271330249284 -1.4197014776988570997e-30  admissible (real, distinct, not in {0,u,2u}): False
+    u = 0.65875501618757457356  c_6, c_7 = 0.65875501618757457356 0.13375338280202366247  admissible (real, distinct, not in {0,u,2u}): False
+RESULT: (Z12-sigma) with sigma = infinity has 2 admissible roots u of E_inf [E_inf and isolation exact; c_6, c_7 at 40 digits]; a list for session 88, not a decision (0 would close this sub-case)
+VERDICT: algebra of 87.1 and of the closing devices confirmed [exact]; no leaf is decided
+ALL PASS
+
+# ---- stderr

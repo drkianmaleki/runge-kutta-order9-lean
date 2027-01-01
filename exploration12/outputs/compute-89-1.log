@@ -1,0 +1,13 @@
+# compute-89-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 Uhat(1) = 0; int t*Uhat*t^k = a^(k+1) for k <= 3; int (t-a)*Uhat = a*eps
+PASS A2 weight at 2u: W(a)/omega'(a) = 1/Uhat(a), i.e. omega'(a) = a*Uhat(a)
+PASS A3 G1(2u) = -4u^5/15, G1(u) = 7u^5/60
+PASS A4 Theta_0 = t(t-u)(t-2u)*Omega_0 with Omega_0 a quadratic in t
+    degrees of the four minors in u: [12, 11, 10, 12]
+    gcd of the minors: u**4
+    after removing u, 2u-1, D(2u), D(1-2u): 1
+RESULT: (Z12-k0-4) EMPTY: the four minors have no common real root outside the excluded set [exact]
+ALL PASS
+
+# ---- stderr

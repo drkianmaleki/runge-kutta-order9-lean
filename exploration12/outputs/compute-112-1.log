@@ -1,0 +1,26 @@
+# compute-112-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+  A1 det/(u^2 c6 (c6-2u)) = -1/16
+PASS A1 Case A: the four functions lie in t(t-2u)P_3 and are independent unless c6 in {0, 2u}
+PASS A2 Case B: rank 3, all with g(2u) = g'(2u) = 0; J3(2u) = 4u^5/15, J3' = Z0; (tD)' = 5D(1-t); D squarefree
+PASS A3 Case C: rank 3, all divisible by t^2 (t-2u); J3 divisible by t^3; D(0) = 5/126
+  A4 constants: -600 120 (expected -600 and 120)
+PASS A4 h_c(0) = j3(2u) D(0)/(2u); h_c(2u) = -5 j3(2u) D(1-2u)/(2u); D(0)K3(2u,2u) + 5D(1-2u)K3(0,2u) = const D(2u) C(u); K3(1,2u) = const C(u), constants nonzero
+PASS A5 second divided difference of Z0/pi is -u^2/(4(a-u)(b-u)(c-u))
+PASS A6 K = (t-2u) K~; J3(t) 2u D(2u) - J3(2u) t D(t) = -(u t/30) K; (t-y) Z0 - J3 + j3(2u) t D = t (t-2u) T_y/(60 D(2u))
+PASS A7 synthetic Case A: no psi on four nodes without 2u; with 2u among them psi sits at 2u alone
+PASS A8 no two distinct right-Radau nodes 2u, y satisfy K~(u,y) = 0 (gcd of degree 0)
+  factor of degree 4, exponent 3 (u or 126 D(2u))
+  factor of degree 12, exponent 1
+PASS P a degree-12 factor besides u and 126 D(2u)
+  u = 0.232705638291241: y = 1.33618959076265
+     T_y(0.156749024) = 0.0019256052 (relative size 1.0)
+     T_y(0.7997848292) = -0.005210469 (relative size 1.0)
+  u = 0.441617116131536: y = 0.358927336423818
+     T_y(0.118164473) = -0.0025514686 (relative size 1.0)
+     T_y(0.644170773) = -0.0063190618 (relative size 0.5913)
+PASS B at every real root (2 found): T_y(n) != 0 at both other twins
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 6, branch (6-C)): Part A is exact; Part B is numeric at 60 digits. A1-A3, A7 PASS: Lemma 112.1, hence (7-III) with c_6 != c_7 (residual (6C-7r)) and order (8,9,10) Case 1 are empty. A4 PASS: order (8,9,10) Case 2 forces C(u) = 0 and is empty. A5, A6, A8 and B PASS: order (8,9,10) Case 3 is empty (b_1 = 0 exactly; b_1 != 0 on numbers). Not tested: the linear algebra of 112A and 112B on paper, 99.1, 108.1, 105.1, 110.1, 111.1 and the (alpha3) data.
+ALL PASS
+
+# ---- stderr

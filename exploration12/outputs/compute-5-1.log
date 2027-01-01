@@ -1,0 +1,24 @@
+# compute-5-1.py  args=none  exit=0  timed_out=False  seconds=2.2  python 3.10.12
+# ---- stdout
+== Part 1: Lemma R by formulas (III), (IV) ==
+S3*T4 - S4*T3 = -9*u*(u - w)*(v - w)**2
+(R3)/(III) = 1/(6*(3*u - 2*v))
+(R4)/(IV)  = -1/(6*u*x*(3*u - 2*v))
+== Part 2: rows 3-6 of (alpha) and (R5) ==
+stage 3 [0, 0, 0, 0, 0]
+stage 4 [0, 0, 0, 0, 0]
+stage 5 [0, 0, 0, 0, 0]
+stage 6 [0, 0, 0, 0, 0]
+== Part 3: row 7 from (R1)-(R5), at x = u = 1 ==
+det = 4*w*(Y + 2)*(s - 2)*(s - w)*(w - 2)*(w - 1)/5
+number of solutions: 1
+a72 = -s**2*(s - 2)/2
+a73 = s**2*(s - 1)/3
+a74 = -s**2*(s - 1)*(-Y + 6*s - 14)/(12*(Y + 2))
+a75 = s**2*(s - 2)*(s - 1)/(2*(Y + 2))
+a76 = 0
+== Part 4: the quartic U ==
+solutions: 1
+U(t; al) = -60*al*(t - 1)*(588*al**3*t**3 - 882*al**3*t**2 + 378*al**3*t - 42*al**3 - 882*al**2*t**3 + 1358*al**2*t**2 - 602*al**2*t + 70*al**2 + 378*al*t**3 - 602*al*t**2 + 280*al*t - 35*al - 42*t**3 + 70*t**2 - 35*t + 5)
+
+# ---- stderr

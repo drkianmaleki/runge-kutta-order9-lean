@@ -1,0 +1,33 @@
+# compute-60-1.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=165  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  1a the system for q is nonsingular
+PASS  1b q(t) = D(1 - t)
+PASS  1c no five-node rule of degree 8 contains both 0 and 1
+PASS  2a 126 D is irreducible over Q
+PASS  2b D has four real roots in (0,1)
+PASS  3a -int_{y1}^1 (t-1) = (1-y1)^2/2
+PASS  3b second-node relation
+PASS  3c (E3) in the form 3h^2 - 4(a+b)h + 6ab
+INFO  Res(D(t), D(3t/2)) = -721971875/3121935421538304
+PASS  4  (R1): no two roots of D in ratio 3:2
+INFO  deg Res_g(G, D(g)) = 8  gcd with D: 1
+PASS  5  (R2): G != 0 on all roots (gcd is constant)
+INFO  roots of D: ['0.139759864343781', '0.416409567631083', '0.723156986361876', '0.942895803885482']
+INFO  min |ratio - 3/2| =  0.1961395359
+INFO  {a,b} = xi1,xi2  h = xi3  G = 0.309260907539   (E4) = 2.69215500824
+INFO  {a,b} = xi1,xi2  h = xi4  G = 0.918702264422   (E4) = 1.64323601631
+INFO  {a,b} = xi1,xi3  h = xi2  G = -0.310706612892   (E4) = 1.17896262066
+INFO  {a,b} = xi1,xi3  h = xi4  G = 0.019004714304   (E4) = -0.203721179042
+INFO  {a,b} = xi1,xi4  h = xi2  G = -0.492447992911   (E4) = -0.491175386332
+INFO  {a,b} = xi1,xi4  h = xi3  G = -0.772178022597   (E4) = -0.824940194107
+INFO  {a,b} = xi2,xi3  h = xi1  G = 1.22831271918   (E4) = 0.782622830829
+INFO  {a,b} = xi2,xi3  h = xi4  G = 0.175964331044   (E4) = 0.228699339881
+INFO  {a,b} = xi2,xi4  h = xi1  G = 1.65447812585   (E4) = -0.27960838948
+INFO  {a,b} = xi2,xi4  h = xi3  G = -0.00731161917105   (E4) = 0.215387111502
+INFO  {a,b} = xi3,xi4  h = xi1  G = 3.21837933917   (E4) = 0.337033178608
+INFO  {a,b} = xi3,xi4  h = xi2  G = 1.83631962384   (E4) = 1.16579348737
+INFO  min |G| = 0.00731161917105
+PASS  6  numeric: min |G| > 1e-6 over the 12 cases
+ALL PASS
+
+# ---- stderr

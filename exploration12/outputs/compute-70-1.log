@@ -1,0 +1,27 @@
+# compute-70-1.py  args=none  exit=0  timed_out=False  seconds=0.7  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+  det(delta_w, I_w, I_y) / (W^4 Y^2 (Y-W)^2) = -1/24
+PASS A: det(delta_w, I_w, I_y) = const * W^4 Y^2 (Y-W)^2, const != 0
+PASS B1: position 9 forces Y = 3W/2
+PASS B2: a_{10,9} = 9 beta_9 W/(8 beta_10)
+PASS B3: theta k_10/beta_10 = -W^3/8
+  det(stage 8 in T_a) = 3*W**7/64
+PASS B4: det(stage 8 in T_a) = 3 W^7/64
+  det(stage 8 off T) = -3*V**2*W**3*(2*V - 3*W)**2/64
+PASS B5: det(stage 8 off T) = -3 V^2 W^3 (2V-3W)^2/64
+PASS C1: sigma_7 = b7 V^2 (2W-V)/(b10 W^3)
+PASS C2: a_{10,7} = b7 V^2 (V-W)/(3 b10 W^2)
+PASS C3: a_{9,7} = b7 V^2 (V-W)/(12 b9 W^2)
+  eliminant in W: -4704*W**6 + 10584*W**5 - 9212*W**4 + 3990*W**3 - 910*W**2 + 105*W - 5
+  INFO: BI's sextic at w = 1 - W divides the eliminant: True
+  W = 0.298178850127546  w4 = 0.919775405975915  w3 = 0.135421855901024  T0..T3 = ['0.36376929', '-0.45024249', '-0.099239659', '-0.014604519']  -> dead
+  W = 0.298178850127546  w4 = 0.135421855901024  w3 = 0.919775405975915  T0..T3 = ['-0.48999724', '-0.10728418', '-0.17373371', '-0.24889906']  -> dead
+  W = 0.80903926680402  w4 = 0.839573123224501  w3 = 0.525365383883211  T0..T3 = ['0.052039666', '-0.68387939', '-0.32910992', '-0.081188454']  -> dead
+  W = 0.80903926680402  w4 = 0.525365383883211  w3 = 0.839573123224501  T0..T3 = ['-0.082037958', '-0.39715902', '-0.57501706', '-0.58059484']  -> dead
+  admissible node sets (with assignment): 4
+PASS D0: every node set is a degree-8 rule with six nonzero weights
+PASS D1: numerical column 7 agrees with the hand formula for sigma_7
+PASS D2: no admissible node set has T0 = T1 = T2 = T3 = 0 ((X5-0) and every five-node leaf empty)
+ALL PASS
+
+# ---- stderr

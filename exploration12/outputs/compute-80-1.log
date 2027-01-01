@@ -1,0 +1,28 @@
+# compute-80-1.py  args=none  exit=0  timed_out=False  seconds=0.7  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS A1 rows 3,4: A c^2 - c^3/3 = x(x-2u/3) q, A c^3 - c^4/4 = (x^3-u^2 x+uxc/2) q
+PASS A2 (E_0): sum_{j>=6} a_ij pi(c_j) = (u/2)(c-2u)(Y-P(c))
+PASS A3 G_1(2u) = -4u^5/15 and P(u) = u^2/2
+PASS A4 case (I): row 6 of (E_1) with lambda(N) = uN/2 equals N*F_I/(60 D(2u))
+PASS A5 Theta(2u) = 0 by the choice of nu
+PASS A6 I_y((t-1)(t-y)) = -W^3/6; I_y((t-1)(t-n1)(t-n2)) = -(W^2/12)(6V1V2-4(V1+V2)W+3W^2)
+PASS B1 the quadrature determinant in u is not identically zero
+determinant: 4704*u**6 - 10584*u**5 + 9212*u**4 - 3990*u**3 + 910*u**2 - 105*u + 5
+exact: gcd(Res_s(F_I, node quadratic), determinant) = 1  (roots of this gcd are the only possible case-(I) survivors)
+real roots u: [0.298178850127546, 0.809039266804020]
+  NODE SET 1 : 0, u, 2u, n1, n2, 1 = ['0.0', '0.298178850127546', '0.596357700255093', '0.864578144098976', '0.0802245940240846', '1.0']
+    weights: ['0.01782607748', '0.2745339254', '0.3025202872', '0.2162087876', '0.1501571217', '0.03875380055']  degree-8 residual: 2.67e-51  D(2u) = 0.003610347422
+    test (I) with N = n1 = -0.000642364840476 
+    test (I) with N = n2 = 0.000668608046058 
+    test (II) = 0.0876167493408 
+  NODE SET 2 : 0, u, 2u, n1, n2, 1 = ['0.0', '0.80903926680402', '1.61807853360804', '0.474634616116789', '0.160426876775499', '1.0']
+    weights: ['0.04601898582', '0.2907059562', '-1.644704348e-5', '0.3502334988', '0.255435606', '0.05762240015']  degree-8 residual: 5.18e-51  D(2u) = 1.073394083
+    test (I) with N = n1 = -1.92835293032 
+    test (I) with N = n2 = -0.317978413432 
+    test (II) = 0.0121978045703 
+PASS B2 no degenerate root or node set needs inspection
+admissible real node sets: 2 ; surviving (set, case) combinations: 0
+PASS B3 no node set passes test (I) or test (II): (Xak4) with b_1 != 0 is empty
+ALL PASS
+
+# ---- stderr

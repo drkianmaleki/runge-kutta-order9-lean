@@ -1,0 +1,13 @@
+# compute-32-1.py  args=none  exit=0  timed_out=False  seconds=1.2  python 3.10.12
+# ---- stdout
+PASS int K t^m = 0^m for m <= 4
+PASS K(0) = 25, K(1) = 5
+PASS K4 reproduces: int K4(x,t) t^m dt = x^m
+PASS K4(0,t) = 630 D(t)
+PASS K4(x,1) = 630 D(1-x)
+gcd = 1 ; resultant = 4/2977309629
+PASS gcd(D(t), D(1-t)) = 1
+PASS t D(t) = (L5 + L4)/252
+ALL PASS
+
+# ---- stderr

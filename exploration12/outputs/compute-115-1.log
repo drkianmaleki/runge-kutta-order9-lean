@@ -1,0 +1,12 @@
+# compute-115-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS C0 expression counts 1, 1, 2, 4, 9, 20 for degrees 0..5
+PASS C1 (U): D(1) holds, c_s = 1, column formula for Delta_2 at every stage, Delta_2(s) = 0, Delta_2(s-1) = b(1-w)^2/2, Delta_3(s-1) = b(1-w)^2(2+w)/3, nu(s) = nu(s-1) = 0, nu(s-2) = Delta_2(s-1) a_{s-1,s-2}
+PASS C2 merge: two equal rows i < j (i = 1 allowed: a zero row) give an (n-1)-stage tableau with the same b.phi for all 37 expressions of degree <= 5
+PASS C3 deletion: an unused zero-weight stage can be removed without changing any b.phi
+PASS C4 swap: stages 10, 11 (here n-2, n-1) with a_{11,10} = 0 can be exchanged: explicit, same b.phi
+PASS C5 114B Case I-a: c (t-2u)^2/4 = (3t^2-15ut+20u^2)/60 needs c = 1/5, 1/4, 1/3 at t^2, t, 1
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 5, piece (5-N), coincident pair with top j <= 9): everything here is exact rational arithmetic. C0-C5 PASS confirms the identities (U) and the merge, deletion and swap steps used in Lemma 115.1, Theorem 115A and Remark 115.3. Not tested: the argument on tops in the 3-dimensional space N_4^0, the statement (W') (E_5-vectors are node functions on the weighted stages), the inputs 13A, 58.1, Theorem S, 31.1, 49C, and the open pieces (5-N'') (pair top 10, 11, 12) and (5-R).
+ALL PASS
+
+# ---- stderr

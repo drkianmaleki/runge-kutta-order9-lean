@@ -1,0 +1,44 @@
+# compute-95-1.py  args=none  exit=0  timed_out=False  seconds=1.3  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS tree counts for degrees 0..4 are 1, 1, 2, 4, 9
+PASS RK4, level (a), p = 4, new stage 3: rho kills E_1, top at the zero-weight stage, column nonzero
+PASS RK4, level (a), p = 4, new stage 3: unfolded 5-stage tableau has order 4
+PASS RK4, level (a), p = 4, new stage 3: A - u rho^T has empty column t and reduces to the base tableau
+INFO RK4, level (a), p = 4, new stage 3: control with rho.c != 0 loses order (as expected)
+PASS Nystrom, level (a), p = 5, new stage 5, seed 1: rho kills E_2, top at the zero-weight stage, column nonzero
+PASS Nystrom, level (a), p = 5, new stage 5, seed 1: unfolded 7-stage tableau has order 5
+PASS Nystrom, level (a), p = 5, new stage 5, seed 1: A - u rho^T has empty column t and reduces to the base tableau
+INFO Nystrom, level (a), p = 5, new stage 5, seed 1: control with rho.c != 0 loses order (as expected)
+PASS Nystrom, level (b), p = 5, new stage 3, seed 1: rho kills E_1, top at the zero-weight stage, column nonzero
+PASS Nystrom, level (b), p = 5, new stage 3, seed 1: unfolded 7-stage tableau has order 5
+PASS Nystrom, level (b), p = 5, new stage 3, seed 1: A - u rho^T has empty column t and reduces to the base tableau
+INFO Nystrom, level (b), p = 5, new stage 3, seed 1: control with rho.c != 0 loses order (as expected)
+PASS Nystrom, level (a), p = 5, new stage 5, seed 2: rho kills E_2, top at the zero-weight stage, column nonzero
+PASS Nystrom, level (a), p = 5, new stage 5, seed 2: unfolded 7-stage tableau has order 5
+PASS Nystrom, level (a), p = 5, new stage 5, seed 2: A - u rho^T has empty column t and reduces to the base tableau
+INFO Nystrom, level (a), p = 5, new stage 5, seed 2: control with rho.c != 0 loses order (as expected)
+PASS Nystrom, level (b), p = 5, new stage 3, seed 2: rho kills E_1, top at the zero-weight stage, column nonzero
+PASS Nystrom, level (b), p = 5, new stage 3, seed 2: unfolded 7-stage tableau has order 5
+PASS Nystrom, level (b), p = 5, new stage 3, seed 2: A - u rho^T has empty column t and reduces to the base tableau
+INFO Nystrom, level (b), p = 5, new stage 3, seed 2: control with rho.c != 0 loses order (as expected)
+PASS Fehlberg, level (a), p = 5, new stage 5, seed 1: rho kills E_2, top at the zero-weight stage, column nonzero
+PASS Fehlberg, level (a), p = 5, new stage 5, seed 1: unfolded 7-stage tableau has order 5
+PASS Fehlberg, level (a), p = 5, new stage 5, seed 1: A - u rho^T has empty column t and reduces to the base tableau
+INFO Fehlberg, level (a), p = 5, new stage 5, seed 1: control with rho.c != 0 loses order (as expected)
+PASS Fehlberg, level (b), p = 5, new stage 3, seed 1: rho kills E_1, top at the zero-weight stage, column nonzero
+PASS Fehlberg, level (b), p = 5, new stage 3, seed 1: unfolded 7-stage tableau has order 5
+PASS Fehlberg, level (b), p = 5, new stage 3, seed 1: A - u rho^T has empty column t and reduces to the base tableau
+INFO Fehlberg, level (b), p = 5, new stage 3, seed 1: control with rho.c != 0 loses order (as expected)
+PASS Fehlberg, level (a), p = 5, new stage 5, seed 2: rho kills E_2, top at the zero-weight stage, column nonzero
+PASS Fehlberg, level (a), p = 5, new stage 5, seed 2: unfolded 7-stage tableau has order 5
+PASS Fehlberg, level (a), p = 5, new stage 5, seed 2: A - u rho^T has empty column t and reduces to the base tableau
+INFO Fehlberg, level (a), p = 5, new stage 5, seed 2: control with rho.c != 0 loses order (as expected)
+PASS Fehlberg, level (b), p = 5, new stage 3, seed 2: rho kills E_1, top at the zero-weight stage, column nonzero
+PASS Fehlberg, level (b), p = 5, new stage 3, seed 2: unfolded 7-stage tableau has order 5
+PASS Fehlberg, level (b), p = 5, new stage 3, seed 2: A - u rho^T has empty column t and reduces to the base tableau
+INFO Fehlberg, level (b), p = 5, new stage 3, seed 2: control with rho.c != 0 loses order (as expected)
+PASS at least the RK4 block and one order-5 block were actually run
+blocks run: 9 (exact rational arithmetic throughout)
+ALL PASS
+
+# ---- stderr

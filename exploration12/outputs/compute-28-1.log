@@ -1,0 +1,20 @@
+# compute-28-1.py  args=none  exit=0  timed_out=False  seconds=1.3  python 3.10.12
+# ---- stdout
+PASS E2 bracket
+PASS E2 rho coefficient
+PASS R5 on the polynomial row
+PASS T6 two forms
+resultant of D(t), D(2t): 709375/26248933872
+PASS Fact Rd: no two Radau nodes in ratio 2:1
+PASS K3 reproduces cubics
+K3(tau/2, tau) numerator: 15*(294*tau**6 - 1323*tau**5 + 2303*tau**4 - 1995*tau**3 + 910*tau**2 - 210*tau + 20)
+real roots tau = 2u: [0.596357700255, 1.61807853361]
+case (A) : gcd = 1
+PASS case (A) has no solution
+case (B2) : gcd = 15
+PASS case (B2) has no solution
+case (B1) Groebner basis: [1]
+PASS case (B1) has no solution
+ALL PASS
+
+# ---- stderr

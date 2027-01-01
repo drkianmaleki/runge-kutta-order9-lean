@@ -1,0 +1,78 @@
+== Part 1: the shared factor
+  S1/(u(y-1)) divided by Sd = -158760
+PASS 1a S1/(u(y-1)) is a constant multiple of Sd: the two equations of CQ and CR are one
+  G(u, y) = 4704*u**3*y**3 - 7056*u**3*y**2 + 3024*u**3*y - 336*u**3 - 3528*u**2*y**3 + 5432*u**2*y**2 - 2408*u**2*y + 280*u**2 + 756*u*y**3 - 1204*u*y**2 + 560*u*y - 70*u - 42*y**3 + 70*y**2 - 35*y + 5
+PASS 1b G is symmetric in (2u, y), up to a constant
+  irreducible over Q: True
+  so Uh(2u, y) = 0 and Uh(y, 2u) = 0 are the same condition away from u = 0, y = 1, y = 2u:
+  y is a node of the twin quartic of 2u exactly when 2u is a node of the twin quartic of y.
+== Part 2: CQ (session 91), (Z12-R2) main case: G = 0 and S2 = 0
+  compute-91-1.py, part before the loop: 7 check lines, all PASS
+PASS 2a CQ's own S1/u and Sd share the factor G (cofactor of Sd constant)
+  Res_y(G, S2/(y-2u)): degree in u 24 ; factored: -375*(2016*u**4 - 2240*u**3 + 840*u**2 - 120*u + 5)**3*(1416167424*u**12 - 3953467392*u**11 + 4960098304*u**10 - 3693906944*u**9 + 1816571904*u**8 - 620832352*u**7 + 151084640*u**6 - 26375720*u**5 + 3281152*u**4 - 284382*u**3 + 16380*u**2 - 567*u + 9)
+    u = 0.069879932171890276076 : excluded (u = 0 or D(2u) = 0)
+    u = 0.20820478381554158997 : excluded (u = 0 or D(2u) = 0)
+    u = 0.23270563829124113558  y = 0.15674902401358078311  |S2| normalised: 0.040307  dead
+    u = 0.23270563829124113558  y = 0.79978482916901081162  |S2| normalised: 0.019507  dead
+    u = 0.23270563829124113558  y = 1.3361895907626458058  |S2| normalised: 1.1504e-69  SURVIVES
+    u = 0.36157849318093808616 : excluded (u = 0 or D(2u) = 0)
+    u = 0.44161711613153593814  y = 0.1181644729819911731  |S2| normalised: 0.039057  dead
+    u = 0.44161711613153593814  y = 0.3589273364238178019  |S2| normalised: 3.8977e-70  SURVIVES
+    u = 0.44161711613153593814  y = 0.64417077302941390493  |S2| normalised: 0.023113  dead
+    u = 0.4714479019427411589 : excluded (u = 0 or D(2u) = 0)
+FAIL 2b (Z12-R2), main case: G = S2 = 0 has no admissible real solution
+RESULT 2: (Z12-R2) main case NOT decided: 2 survivor(s) [resultant and root isolation exact; pairs at 70 digits, by CQ's own code]
+== Part 3: CQ, case D(1-2u) = D(1-y) = 0, exact certificate
+  q(x) = 126 D(1-x) squarefree: True ; 4 real roots: True
+  degree of gcd(Res_y((q(y)-q(a))/(y-a), S2/(y-2u) at u = a/2), q(a)): 0
+PASS 3a no ordered pair of distinct roots (2u, y) of D(1-x) satisfies 38C's equation [exact]
+== Part 4: CR (session 92), (Z12-7) with rho = c_6 or c_7, on the curve G = 0
+  compute-92-1.py, part before the loop: 7 check lines, all PASS
+PASS 4a CR's own S1/(u(y-1)) and Sd are constant multiples of one polynomial G
+PASS 4b the remainders of R_a and R_rho vanish on G = 0 (the divisions are exact there)
+  degrees in u of Res_y(G, minor): ['0 (identically)', '0 (identically)', '0 (identically)']
+  (S4) holds on the whole curve: it adds nothing there, so (S3) is eliminated along the curve in Part 5
+== Part 5: CR, (S4) holds on all of G = 0, so (S3) is eliminated along the curve
+  numerator of (S3): degree in rho 4 , in u 12
+  G divides the numerator of (S3): False
+  leading coefficient of G in rho: -42*(4*u - 1)*(28*u**2 - 14*u + 1)
+  Res_rho(G, (S3)): degree in u 57 ; factor degrees [(1, 3), (1, 6), (2, 6), (3, 3), (4, 3), (15, 1)]
+    u = 0.0698799321718902761  rho = 0.41640956763108318 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.0698799321718902761  rho = 0.723156986361876172 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.0698799321718902761  rho = 0.942895803885482318 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.0727949644714187446  rho = 0.433849589611338386  r = 0.0861780382828957203  |S3| = 3.2327e-71  |S4| = 2.1204e-70  SURVIVES
+    u = 0.0727949644714187446  rho = 0.753893814779157458  r = 0.0928690964751825913  |S3| = 2.9483e-71  |S4| = 1.6668e-70  SURVIVES
+    u = 0.20820478381554159  rho = 0.139759864343780552 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.20820478381554159  rho = 0.723156986361876172 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.20820478381554159  rho = 0.942895803885482318 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.216924794805669193  rho = 0.145589928942837489  r = 0.349781921552608972  |S3| = 1.793e-70  |S4| = 2.0859e-70  SURVIVES
+    u = 0.216924794805669193  rho = 0.753893814779157458  r = -3.58715978736765874  |S3| = 4.8715e-69  |S4| = 1.2138e-69  SURVIVES
+    u = 0.315693222789288517  rho = 0.877678525742824035  r = 0.315693222789288517  |S3| = 1.3357e-69  |S4| = 2.5767e-69  not admissible
+    u = 0.361578493180938086  rho = 0.139759864343780552 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.361578493180938086  rho = 0.41640956763108318 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.361578493180938086  rho = 0.942895803885482318 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.376946907389578729  rho = 0.145589928942837489  r = 0.921122475764050411  |S3| = 7.9627e-70  |S4| = 3.194e-70  SURVIVES
+    u = 0.376946907389578729  rho = 0.433849589611338386  r = -26.6573122926522844  |S3| = 1.6755e-69  |S4| = 8.8965e-70  SURVIVES
+    u = 0.406342517832247241  rho = 1.82945094847342581  r = 0.406342517832247241  |S3| = 1.4583e-69  |S4| = 6.0949e-69  not admissible
+    u = 0.440317310513935348  rho = 0.638348345410814277  r = 0.440317310513935348  |S3| = 2.1604e-69  |S4| = 1.8203e-69  not admissible
+    u = 0.458043387867236924  rho = 0.400964024461251592  r = 0.458043387867236924  |S3| = 1.8696e-70  |S4| = 9.2033e-70  not admissible
+    u = 0.471447901942741159  rho = 0.139759864343780552 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.471447901942741159  rho = 0.41640956763108318 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.471447901942741159  rho = 0.723156986361876172 : D(2u) = 0, excluded only by 80.1 (UNDECIDED here)
+    u = 0.507298434967539948  rho = 0.146587685831852112  r = 0.507298434967539948  |S3| = 1.8031e-70  |S4| = 2.0306e-70  not admissible
+  real points of G = 0 tested where (S3) vanishes: 39
+FAIL 5a (Z12-7) with rho = c_6 or c_7: no admissible point of G = 0 satisfies (S3) and (S4)
+RESULT 4: (Z12-7) with rho = c_6 or c_7 NOT decided: survivors 6, undecided 12 [G, the minors, (S3) and the resultants exact; (S3), (S4) at the points found checked at 70 digits by CR's own test()]
+== Part 6: CQ's main case and DB's E(u) (session 102)
+  compute-102-1.py, part before the loop: 6 check lines, all PASS
+  degree of gcd(DB's E(u), CQ's Res_y(G, S2)): 24
+PASS 6a the degree-12 factor of CQ's main case divides DB's E(u) exactly
+  DB's E(u) is Res_t(Uh_2u/(t-1), K/(t-2u)) with K = CQ's S2 at y = t, and Uh_2u(t)/(t-1) = u G(u, t) times a constant (Part 1),
+  so the two scripts eliminate the same pair of equations; their two admissible points are the same.
+== Part 7: the three values of u where Q1(1) = 0
+  Q1(1) = d/dt Uh(t, 2u) at t = 1, factored: -240*u*(168*u**3 - 112*u**2 + 21*u - 1)
+PASS 7a Q1(1) vanishes exactly at the roots of 168u^3 - 112u^2 + 21u - 1 (with u = 0 aside)
+PASS 7b at each root x of 42x^3 - 56x^2 + 21x - 2 the twin quartic Uh_x has the roots 1 (double) and the other two roots of that cubic [exact, modulo the cubic]
+  the three values of 2u are the roots of 42x^3 - 56x^2 + 21x - 2 (x ~ ['0.145589928943', '0.433849589611', '0.753893814779'] )
+run time 2.1 s
+SOME FAIL

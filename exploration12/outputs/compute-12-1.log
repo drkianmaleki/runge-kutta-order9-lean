@@ -1,0 +1,23 @@
+# compute-12-1.py  args=candidate-A-rk13-order9-rational.float.json  exit=0  timed_out=False  seconds=0.6  python 3.10.12
+# ---- stdout
+L12.1 solutions (expect only s5 = a54 = 0): [{a54: 0, s5: 0}]
+T12C step 2, S = -b_j*(c - 1)**2/(2*(gamma - 1))  (expect b_j (1-c)^2 / (2 (1-gamma)))
+g_r: {2: 1/2, 3: gamma_a/3 + 2/3, 4: gamma_a**2/4 + gamma_a/2 + 3/4}
+T12A step 4, Groebner basis with Xi != 0, gamma_a != 1 (expect [1]): [1]
+stages 13, dim E_4 = 9, dim N_4 = 4
+|Delta_1| = 8.326672684688674e-17
+kappa_4 . E_4 (expect 0): 1.2328495270558424e-14
+Delta_2 . E_4 (expect 0): 8.79e-17, entry at last stage: 0.00e+00
+Delta_3 . E_4 (expect 0): 1.67e-16, entry at last stage: 0.00e+00
+Delta_4 . E_4 (expect 0): 2.19e-16, entry at last stage: 0.00e+00
+(b o d_4) . E_4 (expect 0): 1.922951447942993e-17
+dim N_4^0 = 3
+support of Delta_2 (1-based): [1, 5, 6, 7, 8, 9, 10, 11, 12]
+nodes there: [0.0, 0.7, 0.2865853659, 0.8888888889, 0.1674465921, 0.25, 0.25, 0.6875, 0.6]
+Delta_2 / b there: [0.006174878573715171, -0.2563378357254097, -0.015822576384383124, -0.0015388574036996818, -0.010380963397049643, 0.0013796634258104851, -0.046874999999999986, -0.15625, 0.07999999999999996]
+nodes above p (expect all 1): [1.]
+top identity r=2 (expect 0): -8.67e-18
+top identity r=3 (expect 0): -6.94e-18
+top identity r=4 (expect 0): -1.39e-17
+
+# ---- stderr

@@ -1,0 +1,18 @@
+# compute-39-1.py  args=none  exit=0  timed_out=False  seconds=1.1  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  int_0^1 K t^k = delta_{k0} for k <= 4
+PASS  K(0) = 25 and K(1) = 5
+PASS  int_0^1 t U t^k = tau^(k+1) for k <= 3
+PASS  U(1) = 0 and deg_t U <= 4
+K3(tau,tau) = 35280*tau**6 - 105840*tau**5 + 126840*tau**4 - 77280*tau**3 + 25200*tau**2 - 4200*tau + 300
+PASS  K3(tau,tau) has no real root (so U(tau) != 0 for tau not in {0,1})
+PASS  row 4: Y4 = -2u^2 and a43 = 4u
+PASS  row 5 equals row 4 exactly at Y = -2u^2
+PASS  moments 0..3 on five nodes: 1/Pi' is a null vector (all entries nonzero)
+PASS  every 4x4 minor is a Vandermonde determinant (rank 4 on distinct nodes)
+PASS  Delta_2 = sum b_l (c_l - 1) a_li + b_i (1 - c_i)^2/2 + Delta_1 (generic s = 4)
+PASS  second node: residual = bb (1-ci)^2 (2 ci - 3 lam + 1)/6
+PASS  P(t) = -t^2 (t - 2u)/(2u) vanishes only at 0 and 2u
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,27 @@
+# compute-31-1.py  args=none  exit=0  timed_out=False  seconds=0.7  python 3.10.12
+# ---- stdout
+PASS twin head: tau = -(a^2/2) 1_T
+PASS twin head: d3 = -(a^3/3) 1_T + kappa q
+PASS twin head: d4 = -(a^4/4) 1_T + (beta + gamma c) q
+PASS twin head: A q = (u - c) q
+Lambda(g) on the twin = -a**2*u**4*(Y5 + 2*u**2)/6
+PASS Lambda(g) = -a^2 u^4 (Y5 + 2u^2)/6
+PASS closure determinant = u^4 (2u - w)
+PASS Y = P(w)
+PASS alpha = w^2 (w-u)/(3u^2)
+PASS sigma = w^2 (w-u)/(12u^2)
+stage 5 off T, node w != 2u: residual of (Aq)_5 = -w**2*(u - w)*(2*u - w)/(2*u)
+PASS that residual is w^2 (w-u)(w-2u)/(2u) up to sign
+PASS system for a T-stage at position 5 is homogeneous
+its determinant = a*u**4*(-a + 2*u)
+PASS determinant vanishes iff a = 2u (a, u != 0)
+PASS T-row: tau_5 = -a^2/2
+PASS T-row: d3 = -(a^3/3) 1_T + kappa q
+PASS T-row: d4 = -(a^4/4) 1_T + (beta + gamma c) q
+PASS T-row: A q = (u - c) q
+PASS T-row: g_2 = q_2 = 0
+T-row: f(2u) = -u**2 ; residual at stage 5 = 2*r*u**4
+PASS T-row: residual = 2 r u^4 (nonzero)
+ALL PASS
+
+# ---- stderr

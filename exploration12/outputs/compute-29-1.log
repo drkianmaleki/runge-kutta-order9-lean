@@ -1,0 +1,26 @@
+# compute-29-1.py  args=none  exit=0  timed_out=False  seconds=1.5  python 3.10.12
+# ---- stdout
+PASS row 4: Y4 = -2u^2, a43 = 4u
+PASS row 4: U4, U3, R5
+PASS row 5 (twin): U4, U3, R5
+PASS row 6: Y6 = P(w), G6 = Gamma(w), R5
+PASS row 7 with c7 = c6: R5 holds for every a76
+PASS row 7: (E1) a76 pi(w) = (u/2)(w-2u) rho7
+PASS 29B(b): G7 - G6 = -(w^2/4 + 5uw/4 - 13u^2/6) rho7
+PASS kappa = -3 D(2u)/u^3 and F(2u) = 4u^2 kappa/3
+PASS 29B(d): sixth equation at stage 7 = -rho7 w E(u,w)/(8u^4 P(w))
+PASS E(u,2u) = 0 and E(u,u) = 8u^4 (D(u) - D(2u))
+PASS Pi0 orthogonal to cubics, R to quadratics, weight t(1-t)
+PASS Christoffel-Darboux: K3(t,s)(t-s) = const*(Pi0(t)R(s) - Pi0(s)R(t))
+PASS Pi0 and R coprime
+E_u = -(4704*u**6 - 10584*u**5 + 9212*u**4 - 3990*u**3 + 910*u**2 - 105*u + 5)/168
+real roots of E_u: [0.298178850127546, 0.809039266804020]
+gcd, case x = u : 1
+PASS (P2), repeated node x = u: no real u in (0,1)
+PASS exact divisions
+gcd, case x != u: 1
+PASS (P2), repeated node x != u: no real u in (0,1) (if FAIL inspect the lines above)
+gcd with (T6): 1.00000000000000  real roots in (0,1): []
+ALL PASS
+
+# ---- stderr

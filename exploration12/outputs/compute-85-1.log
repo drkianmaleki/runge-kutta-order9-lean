@@ -1,0 +1,31 @@
+# compute-85-1.py  args=none  exit=0  timed_out=False  seconds=0.4  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS S0 Q1 = Uhat/(t-1) is a cubic in t
+PASS S1 E3 is a nonzero polynomial; E3(1/4) = -225/16
+E3 degree: 8
+real roots of E3: ['0.0', '0.072794964471418744576', '0.21692479480566919311', '0.37694690738957872898', '0.069879932171890276076', '0.20820478381554158997', '0.36157849318093808616', '0.4714479019427411589']
+u = 0.0
+   inadmissible (u = 0, 2u = 1, D(2u) = 0, or Q1 vanishes at 0 or u)
+u = 0.0727949644714187445756645612173
+   Q1(1) = 0: b_12 not fixed; NOT DECIDED here
+u = 0.21692479480566919310722840371
+   Q1(1) = 0: b_12 not fixed; NOT DECIDED here
+u = 0.376946907389578728983773701739
+   Q1(1) = 0: b_12 not fixed; NOT DECIDED here
+u = 0.0698799321718902760760435405624
+   inadmissible (u = 0, 2u = 1, D(2u) = 0, or Q1 vanishes at 0 or u)
+u = 0.208204783815541589971651165669
+   inadmissible (u = 0, 2u = 1, D(2u) = 0, or Q1 vanishes at 0 or u)
+u = 0.361578493180938086159977001157
+   inadmissible (u = 0, 2u = 1, D(2u) = 0, or Q1 vanishes at 0 or u)
+u = 0.471447901942741158903439403723
+   inadmissible (u = 0, 2u = 1, D(2u) = 0, or Q1 vanishes at 0 or u)
+PASS J1 row equations of 85.1 reproduce Theta(u) = Theta(c_6) = Theta(c_7) = 0 and row 8 [80 digits]
+PASS J2 scalars of 85.2: w_0 = B(u), w_1 = w_1*, b_4 + b_5 = w_a [80 digits]
+FAIL J3 no (u, e, assignment) has a consistent 24x18 system [roots exact, test at 80 digits]
+PASS J4 variant (N1): w_0 = B(u) fails at every root [80 digits]
+RESULT: assignments tested: 0  survivors: 0  inconclusive: 3  (N1) survivors: 0
+VERDICT: (Xak7-0B) NOT closed by this script
+SOME FAIL
+
+# ---- stderr

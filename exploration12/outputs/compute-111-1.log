@@ -1,0 +1,24 @@
+# compute-111-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 row 5 off T: (3) = (2u-s)(s^2/2-Y); (4) = 0 at s = 2u; (4) at Y = s^2/2 is -s^2(s-u)(s-2u)/4
+PASS A2 row 5 in T: (3) = (x-2u) Y
+PASS A3 Z0' = pi; J3(v) 2u D(2u) - J3(2u) v D(v) = -(u v/30) K(u,v); K = (t-2u) K~
+PASS A4 tD, Z0, tZ0, J3 satisfy g'(2u) = eps g'(0) and are independent (rank 4 in tP_4)
+PASS A5 Phi(t D(1-t)) = -2u D'(1-2u) = (8u/21) C(u); Phi((t-c6)(t-c7)pi) = 2u^2[(2u-c6)(2u-c7) - eps c6 c7]; D'(1-a) = -(4/21) C(a/2)
+PASS A6 (t-y) Z0 - J3 + j_3(2u) t D = t (t-2u) T_y(t)/(60 D(2u))
+  factor of degree 4, exponent 3 (u or 126 D(2u))
+  factor of degree 12, exponent 1
+PASS P a degree-12 factor besides u and 126 D(2u)
+  u = 0.232705638291241: y = 1.33618959076265, twins 0.156749024014, 0.799784829169
+     T_y(0.156749024) = 0.0019256052 (relative size 1.0)
+     T_y(0.7997848292) = -0.005210469 (relative size 1.0)
+     z = 8 test: left 0.00014407944, right -0.00019585538 (relative gap 1.0)
+  u = 0.441617116131536: y = 0.358927336423818, twins 0.118164472982, 0.644170773029
+     T_y(0.118164473) = -0.0025514686 (relative size 1.0)
+     T_y(0.644170773) = -0.0063190618 (relative size 0.5913)
+     z = 8 test: left 0.00037649035, right 3.5241888e-5 (relative gap 0.8288)
+PASS B at every real root (2 found): T_y(n) != 0 at both other twins and the z = 8 test fails
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 6, branch (6-C), orders with w_1 = 7): Part A is exact; Part B is numeric at 60 digits. A1, A2 PASS: a zero-weight stage 5 sits at node 2u. A3 PASS: the vanishing lemma 111.3. A4, A5 PASS: in (7-III) with c_6 != c_7, C(u) = 0 and (2u-c_6)(2u-c_7) = eps c_6 c_7 (Proposition 111B). B PASS: (7-I) with z = 8, 9 and (7-III) with c_6 = c_7 fail at every real root. NOT decided here: the residual (6C-7r) and the order (8,9,10). Not tested: the linear algebra of 111.2, 111A and 111B Steps 1-3 (on paper), 99.1, 108.1, 31A, the right-Radau gcd of Appendix 4 section 6, and the (alpha3) data.
+ALL PASS
+
+# ---- stderr

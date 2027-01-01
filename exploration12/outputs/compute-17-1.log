@@ -1,0 +1,10 @@
+# compute-17-1.py  args=none  exit=1  timed_out=False  seconds=0.6  python 3.10.12
+# ---- stdout
+Part 1 OK: G_r = (1-x)^2 g_r and I_x(u_r) = -G_r(x)
+17.1(b) OK: det[I_x, ev_x, I_y] = (x - 1)**4*(x - y)**2*(y - 1)**2/24
+
+# ---- stderr
+Traceback (most recent call last):
+  File "/sessions/rcw-013vw786mggj3hfabvnc2whw/mnt/rk-discovery/runs/fable-12stage-2026-12-10/sessions/compute-17-1.py", line 26, in <module>
+    assert sp.expand(d_c - (y - 1)*(y - x)*(1 + x - 2*y)*(1 - x)**4/12) == 0
+AssertionError

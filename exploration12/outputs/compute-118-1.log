@@ -1,0 +1,24 @@
+# compute-118-1.py  args=none  exit=0  timed_out=False  seconds=2.9  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 int_c^1 (t-c10)(t-1) = -(1-c)^2 (3h10 - 2(1-c))/6 = the Delta_3, Delta_2, Delta_1 combination
+PASS A2 A v4 pinned at 2u equals t(t-2u)T_y(t)/(60 D(2u))
+PASS B1 3t^2 - 15ut + 20u^2 has discriminant -15u^2; J_3(2u) = 4u^5/15
+PASS B2 dd3[1/(t-a)] = -1/prod(x_k - a), dd3[1/(t-a)^2] = d/da of it
+   gcd(D(2u) + u D'(2u), D(2u) + 2u D'(2u)) has degree 0
+PASS B3 J_3/Z_0 = N/(15(t-2u)^2) with its Taylor data; the two conditions of Case A have no common root
+PASS B4 Z_0/pi = (t-u)/4 - u^2/(4(t-u))
+   factor of degree 4, multiplicity 3 (excluded)
+   factor of degree 12, multiplicity 1
+PASS E1 Res_y(G, K~) has exactly one non-excluded factor, of degree 12 (P_12)
+ u = 0.2327056383, y = 1.336189591, twins 0.156749024, 0.7997848292; weights there 0.24991828, 0.296409063; degree-8 defect 4.3e-71
+   (c9, c10) = (0.156749024, 0.7997848292): (R9) terms 1.797793284e-5 and -3.314853385e-6, sum 1.466307945e-5
+   (c9, c10) = (0.7997848292, 0.156749024): (R9) terms -3.525403272e-5 and -1.39612465e-5, sum -4.921527922e-5
+ u = 0.4416171161, y = 0.3589273364, twins 0.118164473, 0.644170773; weights there 0.190207509, 0.2769051068; degree-8 defect 1.25e-70
+   (c9, c10) = (0.118164473, 0.644170773): (R9) terms -2.375224509e-5 and 1.21401104e-5, sum -1.161213469e-5
+   (c9, c10) = (0.644170773, 0.118164473): (R9) terms 6.597864365e-5 and 3.008628815e-5, sum 9.60649318e-5
+PASS N0 the six-node rule on 0, 2u, y, n1, n2, 1 has degree 8 at each real configuration (60 digits)
+PASS N1 test (R9) fails in both orders at every real configuration (2 found; 60 digits)
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 5): A1-A2, B1-B4 and E1 are exact; N0-N1 are 60-digit numbers at every real root of P_12. With all PASS: the residual (5N-r) (order P1, g = 8, frame (b0), any i in {1,5,7,9}) is empty, given Lemma 118.1 and the frame of 116.3; the identities used in Theorem 118B (piece (5-R)) hold. Hand values to compare, (R9) terms: +1.798e-5, -3.31e-6 and -3.525e-5, -1.396e-5 at u = 0.232706; -2.375e-5, +1.214e-5 and +6.598e-5, +3.009e-5 at u = 0.441617. Not tested: the frame arguments (116.3, 118.2), the use of 27A, and the proof of 118B itself, which are on paper.
+ALL PASS
+
+# ---- stderr

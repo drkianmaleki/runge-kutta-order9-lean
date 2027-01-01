@@ -1,0 +1,23 @@
+# compute-110-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 K = (t-2u)K~ (polynomial); K~(u,0) = -10u^3/63; K~(u,2u) = 20u^3 D(1-2u)
+PASS A2 K_3 polynomial; K_3(1,2u) = 120 C(u); 126 D(1-a) K_3(0,a) + K_3(a,a) = -15120 D(a) C(a/2)
+PASS A3 (*) K~(u,0)K_3(2u,2u) - K~(u,2u)K_3(0,2u) = 2400 u^3 D(2u) C(u)
+PASS A4 (b_1 != 0) coefficient det of [t(t-2u), t^2(t-2u), K~, K_3(.,2u)] = +-(*)/(2u): dependent on the twins only if C(u) = 0 or D(2u) = 0
+PASS A5 (b_1 = 0) the same det with R = D(1-t)/(t-2u) is coprime to D(1-2u): gcd degree 0
+PASS A6 second divided difference of Z0/pi = t(t-2u)/(4(t-u)) is -u^2/(4 prod(n_i-u))
+PASS A7 det[F1;F2;F3] = -(c6-c7) det[Z0; t Z0; Omega]
+  factor of degree 4, exponent 3 (u or 126 D(2u))
+  factor of degree 12, exponent 1
+PASS P a degree-12 factor besides u and 126 D(2u)
+  u = 0.232705638291241: y = 1.33618959076265, D(2u) = 0.00196388
+     n = 0.156749024013581: T_y(n) = 0.0019256052 (relative size 1.0)
+     n = 0.799784829169011: T_y(n) = -0.005210469 (relative size 1.0)
+  u = 0.441617116131536: y = 0.358927336423818, D(2u) = -0.0033146989
+     n = 0.118164472981991: T_y(n) = -0.0025514686 (relative size 1.0)
+     n = 0.644170773029414: T_y(n) = -0.0063190618 (relative size 0.5913)
+PASS B at every real root (2 found): T_y(n) != 0 at both other twins n
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 6, branch (6-C), stage 5 weighted: configuration (B1) and order (5,7,10)): Part A is exact; Part B is numeric at 60 digits. A4, A5 PASS: (B1) with c_6 != c_7 is empty by Theorem 110A (b_1 != 0 and b_1 = 0). A6 PASS: (B1) with c_6 = c_7 off the nodes lambda, u is empty. B PASS: the remaining sub-case of 110A and Proposition 110B fail at every real root. Not tested: the linear algebra of 110.1 and 110A Steps 1-3 (on paper), 99.1, the frame 108.1, the right-Radau gcd of Appendix 4 section 6, and the (alpha3) data.
+ALL PASS
+
+# ---- stderr

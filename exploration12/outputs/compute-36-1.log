@@ -1,0 +1,32 @@
+# compute-36-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  Christoffel-Darboux: (8/15)(t-T) K3 = pi4(z)pi3(s) - pi3(z)pi4(s)
+lc_t K3 / pi3(2T-1) = 630
+PASS  leading coefficient of K3 in t = const * pi3(2T-1)
+disc_t K3(t,T): degree 12
+PASS  disc_t K3(t,T) has no real root (K3(.,T) squarefree for real T)
+PASS  disc_t K3(t,T) > 0 at T = 0
+PASS  K3(T,T) has no real root
+resultant(K3(0,T), K3(1,T)) = 768144384000000
+PASS  K3(0,T) and K3(1,T) have no common root
+PASS  int t(t-T)(t-1) U3 t^0 = 0
+PASS  int t(t-T)(t-1) U3 t^1 = 0
+PASS  int t(t-T)(t-1) U3 t^2 = 0
+PASS  T = 1/2: K3(t,1/2) is a multiple of 7z^2 - 3
+PASS  s = +1*sqrt(3/7): deg_t K3 = 2 and roots t = 1/2, (1-s)/2
+PASS  s = -1*sqrt(3/7): deg_t K3 = 2 and roots t = 1/2, (1-s)/2
+PASS  int t(1-t) pi3(2t-1) t^0 = 0
+PASS  int t(1-t) pi3(2t-1) t^1 = 0
+PASS  int t(1-t) pi3(2t-1) t^2 = 0
+PASS  int t(1-t) pi3(2t-1) t^3 != 0 (no five-node rule of degree 8)
+PASS  Lobatto(5) exact on z^0
+PASS  Lobatto(5) exact on z^2
+PASS  Lobatto(5) exact on z^4
+PASS  Lobatto(5) exact on z^6
+PASS  Lobatto(5) not exact on z^8
+PASS  X_a divisible by (2T-1)(7T^2-7T+1)
+X_a = 500*(2*T - 1)*(7*T**2 - 7*T + 1)*(42*T**4 - 84*T**3 + 56*T**2 - 14*T + 1)/21
+PASS  sum of f/Pi*' over 8+m points: 0 for deg f = m+6, lc(f) for deg f = m+7 (m = 4, 5)
+ALL PASS
+
+# ---- stderr

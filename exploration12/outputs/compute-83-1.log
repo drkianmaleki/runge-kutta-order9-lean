@@ -1,0 +1,39 @@
+# compute-83-1.py  args=none  exit=1  timed_out=False  seconds=1.2  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 Uhat(1) = 0 and Uhat = 0 at u = 0
+PASS A2 int Uhat t^k = (2u)^k - 126 D(1-2u) [k=0], k = 0..4
+PASS A2b Uhat/u is a polynomial
+PASS A3 N(2u) = 0, W0(0) = -5nu/(252u), W0(2u) = nu (tD)'(2u)/(2u)
+PASS A4 (S3) => lambda linear, Theta = theta' t (t-2u) Xi, Xi(u) = 0
+PASS C0 the resultants in sigma are not identically zero
+degrees of r12, r13, gcd: 33 37 12
+gcd (factored): 1114976936263680000000*(4*u - 1)**4*(28*u**2 - 14*u + 1)**4
+u = 0.25  sigma = 0.1726731646460114281  |E2| = 398.09  |E3| = 497.61  admissible: True
+u = 0.25  sigma = 0.8273268353539885719  |E2| = 83.085  |E3| = 103.86  admissible: True
+u = 0.25  sigma = 1.0  |E2| = 60.0  |E3| = 56.25  admissible: True
+
+# ---- stderr
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/sympy/polys/polytools.py", line 3729, in nroots
+    roots = mpmath.polyroots(coeffs, maxsteps=maxsteps,
+  File "/usr/local/lib/python3.10/dist-packages/mpmath/calculus/polynomials.py", line 196, in polyroots
+    raise ctx.NoConvergence("Didn't converge in maxsteps=%d steps." \
+mpmath.libmp.libhyper.NoConvergence: Didn't converge in maxsteps=500 steps.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/dist-packages/sympy/polys/polytools.py", line 3739, in nroots
+    roots = mpmath.polyroots(coeffs, maxsteps=maxsteps,
+  File "/usr/local/lib/python3.10/dist-packages/mpmath/calculus/polynomials.py", line 196, in polyroots
+    raise ctx.NoConvergence("Didn't converge in maxsteps=%d steps." \
+mpmath.libmp.libhyper.NoConvergence: Didn't converge in maxsteps=500 steps.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/user-data/folders/rk-discovery/runs/fable-12stage-2026-12-16/sessions/compute-83-1.py", line 88, in <module>
+    for sr in p1.nroots(n=45, maxsteps=500):
+  File "/usr/local/lib/python3.10/dist-packages/sympy/polys/polytools.py", line 3744, in nroots
+    raise NoConvergence(
+mpmath.libmp.libhyper.NoConvergence: convergence to root failed; try n < 45 or maxsteps > 500

@@ -1,0 +1,25 @@
+# compute-40-1.py  args=none  exit=0  timed_out=False  seconds=0.7  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  reproducing: int t(1-t) K3(t,s) t^k = s^k, k <= 3
+PASS  (K1) K3(.,s) is orthogonal to quadratics for t(1-t)(t-s)
+PASS  (K1) the four 3x3 minors have constant gcd (rank 3 for every s)
+PASS  (1-s) int t K3 = 1 - 126 D(s)
+PASS  (K2) int t(t-s) K3(t,s) dt = -126 D(s)
+PASS  (K3) K3(1,s) = 120 C(s/2)
+PASS  Step 1: d/ds [s^2 K3(s,0)] = -5 s K3(s,1)
+PASS  (K4) K3(0,s)(tD)'(s) + D(0)K3(s,s) + 5 K3(1,s)D(s) = 0
+PASS  K3(s,s) has no real root
+resultant(C(u), 126 D(2u)) = 1053696
+PASS  (K5) C(u) and D(2u) are coprime
+PASS  D(1) = 1/126 and D(0) = 5/126
+PASS  (T6): the two forms agree up to the factor 5*theta/126
+PASS  the cubic P(u)K3(t,2u) - K3(u,2u)P(t) vanishes at t = u
+PASS  end-to-end: (T6) on its roots c6, c7 equals -300 u C(u) D(2u)
+PASS  seven nodes: moments 0..5 of 1/Pi vanish; cubic values fill the kernel (dim 4 = 7 - 3); lock sum
+INFO  K3(u,2u) = 60*(4704*u**6 - 10584*u**5 + 9212*u**4 - 3990*u**3 + 910*u**2 - 105*u + 5)
+INFO  real roots of K3(u,2u): [0.298178850128, 0.809039266804]
+INFO  resultant(K3(u,2u), 189u^3-196u^2+63u-6) = 11387148826032000
+INFO  resultant(K3(u,2u), 126 D(2u)) = 595426743720345600000000
+ALL PASS
+
+# ---- stderr

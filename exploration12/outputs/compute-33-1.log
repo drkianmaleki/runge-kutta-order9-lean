@@ -1,0 +1,35 @@
+# compute-33-1.py  args=candidate-A-rk13-order9-rational.float.json  exit=0  timed_out=False  seconds=0.1  python 3.10.12
+# ---- stdout
+level 4: dim E = 9, dim D = 4, n = 4
+  node 0.000000000000 stages [1]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.167446592065 stages [8]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.250000000000 stages [9, 10]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.286585365854 stages [6]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.360761243152 stages [4]: dim(E cap R^Gamma) = 1, dim(D cap R^Gamma) = 1
+    sigma = -7.470e-16, v(1) = -1.804e-16, v(s) = +1.318e-16, residual = 2.324e-14
+  node 0.400000000000 stages [2]: dim(E cap R^Gamma) = 1, dim(D cap R^Gamma) = 1
+    sigma = +6.705e-16, v(1) = +6.592e-17, v(s) = -1.440e-16, residual = 4.218e-15
+  node 0.600000000000 stages [12]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.666666666667 stages [3]: dim(E cap R^Gamma) = 1, dim(D cap R^Gamma) = 1
+    sigma = +1.295e-15, v(1) = -1.631e-16, v(s) = +1.145e-16, residual = 1.452e-14
+  node 0.687500000000 stages [11]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.700000000000 stages [5]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.888888888889 stages [7]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 1.000000000000 stages [13]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+level 3: dim E = 6, dim D = 2, n = 7
+  node 0.000000000000 stages [1]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.167446592065 stages [8]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.250000000000 stages [9, 10]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.286585365854 stages [6]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.360761243152 stages [4]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.400000000000 stages [2]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.600000000000 stages [12]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.666666666667 stages [3]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.687500000000 stages [11]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.700000000000 stages [5]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 0.888888888889 stages [7]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+  node 1.000000000000 stages [13]: dim(E cap R^Gamma) = 0, dim(D cap R^Gamma) = 0
+worst residual: 2.324e-14
+PASS
+
+# ---- stderr

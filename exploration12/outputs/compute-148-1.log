@@ -1,0 +1,27 @@
+# compute-148-1.py  args=none  exit=0  timed_out=False  seconds=1.3  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 tD orthogonal to P_3, not to t^4; D(1) = 1/126
+PASS A2 no two roots of D in ratio 3:2 (148.4(d))
+PASS A3 second node: Delta_3 - (x+1) Delta_2 = b (1-y)^2 (1+2y-3x)/6
+PASS A4 X(v) has interpretation 0: I00 + I1 - x I0 = 0
+PASS A5 adjacent rows (138.2): S1 = 3(p+q)/4, S2 = pq/2 solve I0(p) = I0(q) = 0, and (Rb) = pq Upsilon/240
+Delta_L = (7938*lam**6 - 27783*lam**5 + 39438*lam**4 - 28917*lam**3 + 11473*lam**2 - 2310*lam + 181)/3556224000
+PASS B1 Delta_L is not identically zero
+PASS B2 exactly one non-trivial factor, proportional to the sextic of BD/BG
+PASS B3 kernel form: every non-trivial factor divides K_3(lam, (3lam-1)/2)
+PASS B4 e1 = n1/det, e2 = n2/det solve k = 0, 1; the k = 2 equation is -Delta_L/det
+PASS C1 (Ra), (Rb) are linear in eps
+T_L reduced modulo the quadratic; terms: 27 34
+PASS C2 det of the (e1, e2)-system is a unit modulo f (degree 6)
+PASS C3 EXACT DECISION: T_L(lam,p,q) T_L(lam,q,p) is a unit modulo f: (Q)+(R) has no solution at any root of f, real or complex, in either order
+lam = 0.210873912008435  y = -0.183689131987347  p, q = [0.543445721399835, 0.846551476320470]
+   first row at p = 0.543445721400  eps = 0.470651739488  residual of (Rb) = -1.0418563e-5  scale = 7.2585110e-5
+   first row at p = 0.846551476320  eps = 0.676997243125  residual of (Rb) = 8.7418077e-6  scale = 0.00020620892
+lam = 0.429400422120914  y = 0.144100633181371  p, q = [0.746088166138175, 0.981327497527038]
+   first row at p = 0.746088166138  eps = 0.952225114618  residual of (Rb) = -2.2511774e-5  scale = 0.00015661549
+   first row at p = 0.981327497527  eps = 0.892189600490  residual of (Rb) = 2.2025751e-5  scale = 8.9417940e-5
+PASS D1 the four hand values of session 148 are reproduced within 10 per cent (numbers)
+VERDICT: A, B, C exact (C3 is the decision for row 21: leaf L-L2 and case (I) of leaf L-K, given 23C, the frame of 138A and 139A, which are NOT tested here); D is 60-digit numbers.
+ALL PASS
+
+# ---- stderr

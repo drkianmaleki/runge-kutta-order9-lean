@@ -1,0 +1,39 @@
+# compute-164-1.py  args=none  exit=0  timed_out=False  seconds=2.3  limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 twin condition of w and (1+w)/2 equals const*(w-1)*S(w) const = 1/4704
+PASS A2 S has exactly two real roots, one in (-1,0) and one in (0,1) degrees of the factors of S: [6]
+PASS A3 (L5g): I_q(k) = xi7*[(q-w)I_y(k)/xi10 + (y-q)I_w(k)/xi9]/(y-w) 
+PASS A4 xi7 = xi10 at q = y, xi7 = xi9 at q = w; at y = (1+w)/2: xi7 = (1-q)^2(q-w)/(1-w), xi9 = -(1-w)^2/2 
+PASS A5 int_0^p s Q*(s) ds = (p^2/12)*Theta for the interpolant Q* through (w,va),(y,vb),(q,vc) 
+PASS A6 Theta_g at y = (1+w)/2 equals (2/(1-w)) * Theta_hat with D in place of C 
+PASS B0 H = Theta_hat * 2(w-y)(q-w)^2(q-y)(1-q) 
+PASS B1 gcd(S, w(1+w)C(w)) = 1 
+PASS B2 modulo S the numbers w, y, p, q are the four roots of N - sC (coefficients of t^2 and t) 
+PASS B3 the resultant in p of the node quadratic and H is nonzero and coprime to S degree of the resultant: 74
+   w = -0.6180785336  y = 0.1909607332  s = 0.9378207067  nodes p, q = 0.5253653839, 0.8395731232  Theta_hat = 0.3526457949, -0.368448397
+   w = 0.4036422997  y = 0.7018211499  s = 2.160660711  nodes p, q = 0.1354218559, 0.919775406  Theta_hat = -1.738359484, 0.1287177954
+PASS C1 hand table of 164A reproduced within 2e-3; smallest |Theta_hat| >= 0.12 smallest = 0.1287178
+   INFO EN point p = -0.157769 q = 0.847289 w = 0.213600 y = 0.545491: Theta_g / sum|terms| = -3.2681522e-13, 2y - 1 - w = -0.122618
+   INFO EN point p = 0.078624 q = 0.864202 w = 0.296430 y = 0.595265: Theta_g / sum|terms| = -2.0861251e-13, 2y - 1 - w = -0.105899
+   INFO EN point p = 0.188839 q = 0.522981 w = -0.729278 y = 0.838572: Theta_g / sum|terms| = -6.4514395e-13, 2y - 1 - w = 1.40642
+   INFO EN point p = 0.215038 q = -0.145473 w = 0.847664 y = 0.546541: Theta_g / sum|terms| = 1.8843792e-12, 2y - 1 - w = -0.754582
+   INFO EN point p = 0.218317 q = -0.120434 w = 0.548867 y = 0.848489: Theta_g / sum|terms| = -1.2396161e-12, 2y - 1 - w = 0.148112
+   INFO EN point p = 0.276086 q = 0.860094 w = 0.056110 y = 0.583155: Theta_g / sum|terms| = -3.2758021e-12, 2y - 1 - w = 0.1102
+   INFO EN point p = 0.522508 q = 0.188431 w = -0.754208 y = 0.838370: Theta_g / sum|terms| = -3.6102555e-12, 2y - 1 - w = 1.43095
+   INFO EN point p = 0.540995 q = -0.218652 w = 0.207739 y = 0.845657: Theta_g / sum|terms| = 2.0016038e-12, 2y - 1 - w = 0.483574
+   INFO EN point p = 0.574851 q = 0.033526 w = 0.261449 y = 0.857318: Theta_g / sum|terms| = -9.1273156e-12, 2y - 1 - w = 0.453188
+   INFO EN point p = 0.576601 q = 0.038926 w = 0.264555 y = 0.857902: Theta_g / sum|terms| = 1.0134274e-11, 2y - 1 - w = 0.45125
+   INFO EN point p = 0.611057 q = 0.097177 w = 0.869793 y = 0.320096: Theta_g / sum|terms| = 4.929246e-12, 2y - 1 - w = -1.2296
+   INFO EN point p = 0.677090 q = 0.900985 w = 0.129453 y = 0.386892: Theta_g / sum|terms| = 1.584129e-11, 2y - 1 - w = -0.355669
+   INFO EN point p = 0.844753 q = -0.258379 w = 0.538556 y = 0.204762: Theta_g / sum|terms| = 1.3021137e-12, 2y - 1 - w = -1.12903
+   INFO EN point p = 0.854298 q = 0.245528 w = 0.565817 y = -0.001547: Theta_g / sum|terms| = -4.8380018e-11, 2y - 1 - w = -1.56891
+   INFO EN point p = 0.869472 q = 0.318874 w = 0.610180 y = 0.096358: Theta_g / sum|terms| = -3.4768636e-11, 2y - 1 - w = -1.41746
+   INFO EN point p = 0.873046 q = 0.104329 w = 0.331616 y = 0.619747: Theta_g / sum|terms| = -4.3940748e-12, 2y - 1 - w = -0.092123
+   INFO EN point p = 0.879919 q = 0.351286 w = 0.114646 y = 0.636696: Theta_g / sum|terms| = 7.3595944e-12, 2y - 1 - w = 0.158747
+   INFO EN point p = 0.902553 q = 0.679496 w = 0.130099 y = 0.388648: Theta_g / sum|terms| = -2.6385194e-12, 2y - 1 - w = -0.352803
+   INFO: 18 of the 18 EN points pass the pattern-free test (L1),(L3),(L5g) to 1e-6 (inputs have 12 digits)
+VERDICT: EXACT: at no root w of S, real or complex, and in neither ordering of (p, q), does Theta_hat vanish: piece t = 8 of leaf (I5) is empty, given 154B (y = (1+w)/2) and the frame of (I5).
+NOT tested: 154B, the frame of (I5) (139.2, 140.1-140.4), and the functional identity behind 164.1 (only its algebra, A3-A4).
+ALL PASS
+
+# ---- stderr

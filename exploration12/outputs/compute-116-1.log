@@ -1,0 +1,19 @@
+# compute-116-1.py  args=none  exit=0  timed_out=False  seconds=1.4  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS C0 expression counts 1, 1, 2, 4, 9, 20, 48 for degrees 0..6
+PASS M1 merge, d = 1, terminal pair: rho != 0, every b.phi of degree <= 5 unchanged (7 -> 6 stages); control: some b.phi of degree 6 changes
+PASS M2 merge, d = 1, pair used by the last stage in ratio b_j:b_k: rho != 0, every b.phi of degree <= 5 unchanged (8 -> 7 stages); control: some b.phi of degree 6 changes
+PASS M3 merge, d = 2, terminal pair: rho != 0, every b.phi of degree <= 7 unchanged (8 -> 7 stages); control: some b.phi of degree 8 changes
+PASS M4 merge, d = 2, pair used by the last stage in ratio b_j:b_k: rho != 0, every b.phi of degree <= 7 unchanged (9 -> 8 stages); control: some b.phi of degree 8 changes
+PASS C1 (U3): Delta_3(k) = 2 Delta_2(k) - b_k (1-c_k)^3/3 + sum_{l>k} b_l (1-c_l)^2 a_lk under D(1)
+PASS C2 second node: B1 p1 X = B2 p2^2/2 and B1 p1^2 X = B2 p2^3/3 force 3 p1 = 2 p2
+PASS Q1 q(y) = D(1-y) = y^4 - 16y^3/9 + y^2 - 4y/21 + 1/126
+PASS Q2 tD orthogonal to P_3 on [0,1], int D = 1/630, D(1) = 1/126
+   Res_y(126 q(y), 126 q(3y/2)) = -1673172080559/4096
+PASS Q3 (R32) exact: the resultant is nonzero and gcd(q(y), q(3y/2)) = 1, so no two roots of D(1-y) are in ratio 3:2
+   roots y of q: [0.0571041961145, 0.276843013638, 0.583590432369, 0.860240135656]
+   q(3y/2):      [-0.00210541, 0.00371337, 0.00216451, 0.379972]
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 5, piece (5-N), coincident pair with top 12, and pair {10,11} with a_{11,10} = 0): everything above the root table is exact rational arithmetic; the root table is 30-digit numbers for comparison with the hand values -0.0021, +0.0037, +0.0022. M1-M4 PASS confirms the merge Lemma 116.2 in its two uses; C1, C2 PASS the column step of Theorem 116A Case 3(b); Q3 PASS certifies (R32) exactly, which closes Case 3(b). Not tested: Lemma 116.1 (dim N_5 <= 2), the three-row arguments, the statement (W'), the inputs 13A, 58.1, Theorem S, 31.1, 49C, 113.1, 114.1, and the open frames of Proposition 116.3.
+ALL PASS
+
+# ---- stderr

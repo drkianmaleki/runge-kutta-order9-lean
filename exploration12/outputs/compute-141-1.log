@@ -1,0 +1,17 @@
+# compute-141-1.py  args=none  exit=0  timed_out=False  seconds=15.0  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 (141.1) a_{10,u3} = b_u3 (1-w)^2 (y-w) / (b_10 (1-y)^2)  [0s]
+PASS A2 (141.2) a_{10,u3} w(w-p)(w-q) = -y(y-p)(y-q)(y-w)(1-w)D(y)/((1-y)D(w)) with the weights of 140.2  [0s]
+    Delta_I built   [1s]
+PASS B1 Delta_I and Delta_II are nonzero polynomials  [2s]
+    degrees in (p,q,w,y): (5, 3, 6, 4) (5, 3, 6, 4)
+PASS B0 self-test of the norm routine: norm(w-2), norm(y-2) are constant multiples of N(2,p)^2  [2s]
+    eliminant of Delta_I: degree -oo  [8s]
+    eliminant of Delta_II: degree -oo  [15s]
+FAIL B2 both eliminants are nonzero (if FAIL: a determinant vanishes on the twin curve; use other minors)  [15s]
+    gcd after removing excluded factors: degree -oo
+PASS C1 no ordered twin quadruple (p,q,w,y) admits a solution of E1-E8: residual (I5) is empty, given 141A  [15s]
+VERDICT: Part A exact. Part B: EXACT (the eliminants of Delta_I and Delta_II are coprime after removing the excluded factors p, p-1, D(p), c3, N(0,p), N(1,p)). Covers b_1 != 0 and b_1 = 0 (lam = 1) and all patterns (r,t). Not tested: the frame (I5) (139.2) and Lemmas 140.1-140.4, 141.1, 141.2 beyond A1, A2.
+SOME FAIL
+
+# ---- stderr

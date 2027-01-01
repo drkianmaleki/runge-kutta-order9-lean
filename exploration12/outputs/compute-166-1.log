@@ -1,0 +1,31 @@
+# compute-166-1.py  args=none  exit=0  timed_out=False  seconds=1.0  limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 N - sC = E - (s-2)Chat and D = E - (2/9)Chat at t = 1/2 + x 
+PASS A2 E'Chat - E Chat' = x^6 - 13/84 x^4 + x^2/112 + 1/3136, no real root 
+PASS A3 12 int_0^a tW = a^2 F1; 12 int_b^1 (1-t)W = (1-b)^2 F2; e1 = -(3/2)F1; e2 = -(3/2)F2 
+PASS A4 F1 - F2 = 7(a^2-b^2) - 6a + 1 + 2(s-1)(1-2(a-b)) with s = sum of roots 
+PASS A5 shifted: G = [7A^2 - 3A + k(1-4A)] + [-7B^2 - 3B + k(1+4B)] 
+PASS A6 (h+m)Chat = 3x^5 - 2x^4 + (m-1/12)x^3 + 13/84 x^2 - (9m+1)/84 x + 1/336; times 1680 at m = 1/5 is p 
+PASS B1 p > 0 on [0, oo): no root there (Sturm), p(0) = 5 real roots in all: 1
+PASS B2 p(1/3+v) = 5040v^5 + 5040v^4 + 1316v^3 + (248/3)v^2 - 4v + 47/27 
+PASS B3 the three comparisons of 166A(b) 
+PASS C1 sign tables: E at 0.14, 0.15, 0.38, 0.39; D at Fact N points; 0.327^2 < 3/28 < 0.328^2 
+PASS C2 boxes of 166.3: N1 f < 1/2; N2 f < 0.827; N3 min(f, a0) > delta bound; F1 = 2(2a-3g)(f-d) N1/N2 max 0.4200, N3 values [0.6515, 0.702, 0.7685, 0.8532]
+PASS D1 grid: one root in each interval; G = h(A) - h(-B) on L_II (error 6.8e-15) 
+PASS D2 grid signs: G > 0 on L_II, G < 0 on L_I, F1 < 0 on N1 and N2, F1 > 0 on N3 min G(L_II) 0.1609, max G(L_I) -0.1609, max F1(N1) -0.4197, max F1(N2) -0.7085, min F1(N3) 0.1704
+   labelling a=r_1, b=r_2: min over grid of max(|F1|,|F2|) = 2.6377
+   labelling a=r_1, b=r_3: min over grid of max(|F1|,|F2|) = 1.1786
+   labelling a=r_1, b=r_4: min over grid of max(|F1|,|F2|) = 0.9495
+   labelling a=r_2, b=r_1: min over grid of max(|F1|,|F2|) = 1.5958
+   labelling a=r_2, b=r_3: min over grid of max(|F1|,|F2|) = 0.4243
+   labelling a=r_2, b=r_4: min over grid of max(|F1|,|F2|) = 1.1786
+   labelling a=r_3, b=r_1: min over grid of max(|F1|,|F2|) = 0.0807
+   labelling a=r_3, b=r_2: min over grid of max(|F1|,|F2|) = 0.7096
+   labelling a=r_3, b=r_4: min over grid of max(|F1|,|F2|) = 2.6377
+   labelling a=r_4, b=r_1: min over grid of max(|F1|,|F2|) = 0.1844
+   labelling a=r_4, b=r_2: min over grid of max(|F1|,|F2|) = 0.0807
+   labelling a=r_4, b=r_3: min over grid of max(|F1|,|F2|) = 1.5958
+VERDICT: A, B, C exact (identities, Sturm count, rational comparisons); D is a double-precision grid, numbers only. The algebra of Theorem 166B is confirmed; the grid shows no labelling with F1 = F2 = 0. NOT tested: that the frames (R-I) and A satisfy (E0)-(E2).
+ALL PASS
+
+# ---- stderr

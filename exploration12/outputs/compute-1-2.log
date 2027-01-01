@@ -1,0 +1,13 @@
+# compute-1-2.py  args=candidate-A-rk13-order9-rational.float.json  exit=0  timed_out=False  seconds=0.2  python 3.10.12
+# ---- stdout
+|Delta_1| = 1.2349476809612795e-16  b_2 = 0.0  q_s = -0.7455034497852675  Delta_2[stage 1] = 0.0002457891371606784
+K1  b∘q = alpha c Delta_2      rel.resid 0.9698816874592054 alpha [1.34781184]
+K1' b∘q in span(D2, cD2)       rel.resid 0.7670257252156069 coef [  8.66570004 -11.72215084]
+L4  (c-1)b∘q = h(c)Delta_2     rel.resid 0.7681411322676943 h [-5.03253777  1.3203408   8.24961284]
+K2  (b∘q)A = v'(c)Delta_2      rel.resid 0.8574194304211886 v' [  27.62791767 -153.51046442  164.00487799]
+K3  Delta_2 A = lin*Delta_2    rel.resid 2.2219163669732144e-15 root 0.6000000000000001 c_{s-1} 0.6
+K4  Delta_3 = lin*Delta_2      rel.resid 1.2841866388941218e-15
+K4  Delta_4 = quad*Delta_2     rel.resid 1.3621051681970277e-15
+K5  Aq in span(q,cq) on J      rel.resid 0.30349027658561256 (expected NOT small at 13 stages)
+
+# ---- stderr

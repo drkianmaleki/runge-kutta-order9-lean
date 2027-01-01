@@ -1,0 +1,17 @@
+# compute-158-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 Fact F on cubics vanishing at 1: det(ev_x, I_x, I_y) = +-(1-x)^4 (y-x)^2 (1-y)^2/24 -(x - 1)**4*(x - y)**2*(y - 1)**2/24
+PASS A2 four levels: beta_j = kappa/(t_j Pi'(t_j)) has moments 0,0,0 (k=1,2,3), kappa (k=4), sum -kappa/(t1 t2 t3 t4) 
+PASS A3a G_3(y) - (1+x) G_2(y) = (1-y)^2 (1+2y-3x)/6 
+PASS A3b EXACT: no roots g, y of D with 3g = 2y + 1 (resultant nonzero; EW B2 again) 
+PASS A4 K = 630 D: int K t^k = delta_k0 for k <= 4, K(0) = 25, K(1) = 5 
+  (Ex)    1 configurations, e.g. ('R', 1, ((2, 1, 0), (4, 2, 0)), 4, True)
+  (P)     7 configurations, e.g. ('0', 2, ((2, 1, 0), (2, 1, 0)), 5, False)
+  (R-I)   6 configurations, e.g. ('0', 0, ((4, 4, 1), (4, 4, 1)), 3, False)
+  (R-II)  1 configurations, e.g. ('R', 1, ((2, 1, 0), (5, 5, 1)), 3, True)
+  (Tr)    1 configurations, e.g. ('R', 2, ((2, 1, 0), (3, 1, 0)), 4, True)
+PASS B1 count of 158A (coverage only): the survivors are exactly (P), (Tr), (Ex), (R-I), (R-II) labels found: ['(Ex)', '(P)', '(R-I)', '(R-II)', '(Tr)']
+Exact: A1-A4. Enumeration (tests coverage of the count only): B1. NOT tested: Lemmas 158.2, 158.3, Theorem 158B, the frame of (R-I), and the cited m = 2 frame and 13A. (Rp) is a node coincidence inside (P).
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,12 @@
+# compute-21-1.py  args=none  exit=0  timed_out=False  seconds=1.6  python 3.10.12
+# ---- stdout
+Part 1 residual: -c5**2*(c4 - c5)**2/4
+Part 1 OK
+Part 2a OK: pattern (a,b,b,b) forces row 5 = row 3 or row 4
+row 3 in pattern (a,b,a,.): a32 = [b*(a - b)/a]
+Part 2b OK: pattern (a,b,a,a) forces row 5 = row 2 or row 4
+Part 3 OK
+Part 4 quotient: 1/24
+Part 4 OK
+
+# ---- stderr

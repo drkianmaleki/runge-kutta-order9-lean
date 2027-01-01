@@ -1,0 +1,28 @@
+# compute-26-1.py  args=none  exit=0  timed_out=False  seconds=3.1  python 3.10.12
+# ---- stdout
+PASS L26.1 determinant
+PASS L26.1 discriminant
+PASS L26.1 double roots
+PASS L26.1 one node: w = 0
+PASS a1 data: tau_4 = 0, R3 at stage 4
+PASS a1 constants theta, y2, z3
+PASS a1 support factor
+PASS a1 step 1: x3 = 0
+PASS a1 step 1: x4 = 0
+PASS a1 step 1: x2 in {0, p}
+PASS a1 step 2: x4 = 0 unless v = 2
+PASS a1 step 2: x4 = 0 gives row 4
+PASS a1 step 3: no dead stage at w not in {0, v}
+PASS a1 step 3: dead at node 0 is the zero row
+PASS a1 step 4: theta = y3 = 0 at v = 3/2
+PASS a1 step 4: no stage 5 at w not in {0, 3/2}
+PASS a2 data
+PASS a2 step 1: row 5 = row 3
+PASS a2 step 2: no dead stage at w not in {0, u, 1}
+PASS a2 step 2: dead at node 0 is the zero row
+PASS a2 step 3: (3a/4) F1 - F2 = s (2u - 1) x4
+PASS a2 step 3: x4 = 0 unless u = 1/2
+PASS a2 step 3: then row 2 or row 4
+ALL PASS
+
+# ---- stderr

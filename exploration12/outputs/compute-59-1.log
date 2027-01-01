@@ -1,0 +1,63 @@
+# compute-59-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=165  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  tree counts 1, 1, 2, 4, 9, 20
+PASS  p=3, s=5, seed=1: a tableau with Delta_1 != 0 was drawn
+PASS  p=3, s=5, seed=1: c_s = 1, b_s != 0, order p
+PASS  p=3, s=5, seed=1: Delta_1(s) = 0
+PASS  p=3, s=5, seed=1: Delta_1 kills g(t) for |t| <= p-1 (Lemma 8)
+PASS  p=3, s=5, seed=1: normalized tableau is explicit with the same c
+PASS  p=3, s=5, seed=1: g(t) unchanged for |t| <= p
+PASS  p=3, s=5, seed=1: normalized tableau has order p
+PASS  p=3, s=5, seed=1: normalized tableau has D(1)
+INFO  p=3, s=5, seed=1: trees of order p+1 whose g changes: 2 of 4
+PASS  p=3, s=5, seed=2: a tableau with Delta_1 != 0 was drawn
+PASS  p=3, s=5, seed=2: c_s = 1, b_s != 0, order p
+PASS  p=3, s=5, seed=2: Delta_1(s) = 0
+PASS  p=3, s=5, seed=2: Delta_1 kills g(t) for |t| <= p-1 (Lemma 8)
+PASS  p=3, s=5, seed=2: normalized tableau is explicit with the same c
+PASS  p=3, s=5, seed=2: g(t) unchanged for |t| <= p
+PASS  p=3, s=5, seed=2: normalized tableau has order p
+PASS  p=3, s=5, seed=2: normalized tableau has D(1)
+INFO  p=3, s=5, seed=2: trees of order p+1 whose g changes: 2 of 4
+PASS  p=4, s=9, seed=1: a tableau with Delta_1 != 0 was drawn
+PASS  p=4, s=9, seed=1: c_s = 1, b_s != 0, order p
+PASS  p=4, s=9, seed=1: Delta_1(s) = 0
+PASS  p=4, s=9, seed=1: Delta_1 kills g(t) for |t| <= p-1 (Lemma 8)
+PASS  p=4, s=9, seed=1: normalized tableau is explicit with the same c
+PASS  p=4, s=9, seed=1: g(t) unchanged for |t| <= p
+PASS  p=4, s=9, seed=1: normalized tableau has order p
+PASS  p=4, s=9, seed=1: normalized tableau has D(1)
+INFO  p=4, s=9, seed=1: trees of order p+1 whose g changes: 4 of 9
+PASS  p=4, s=9, seed=2: a tableau with Delta_1 != 0 was drawn
+PASS  p=4, s=9, seed=2: c_s = 1, b_s != 0, order p
+PASS  p=4, s=9, seed=2: Delta_1(s) = 0
+PASS  p=4, s=9, seed=2: Delta_1 kills g(t) for |t| <= p-1 (Lemma 8)
+PASS  p=4, s=9, seed=2: normalized tableau is explicit with the same c
+PASS  p=4, s=9, seed=2: g(t) unchanged for |t| <= p
+PASS  p=4, s=9, seed=2: normalized tableau has order p
+PASS  p=4, s=9, seed=2: normalized tableau has D(1)
+INFO  p=4, s=9, seed=2: trees of order p+1 whose g changes: 4 of 9
+PASS  p=5, s=18, seed=1: a tableau with Delta_1 != 0 was drawn
+PASS  p=5, s=18, seed=1: c_s = 1, b_s != 0, order p
+PASS  p=5, s=18, seed=1: Delta_1(s) = 0
+PASS  p=5, s=18, seed=1: Delta_1 kills g(t) for |t| <= p-1 (Lemma 8)
+PASS  p=5, s=18, seed=1: normalized tableau is explicit with the same c
+PASS  p=5, s=18, seed=1: g(t) unchanged for |t| <= p
+PASS  p=5, s=18, seed=1: normalized tableau has order p
+PASS  p=5, s=18, seed=1: normalized tableau has D(1)
+INFO  p=5, s=18, seed=1: trees of order p+1 whose g changes: 9 of 20
+PASS  p=5, s=18, seed=2: a tableau with Delta_1 != 0 was drawn
+PASS  p=5, s=18, seed=2: c_s = 1, b_s != 0, order p
+PASS  p=5, s=18, seed=2: Delta_1(s) = 0
+PASS  p=5, s=18, seed=2: Delta_1 kills g(t) for |t| <= p-1 (Lemma 8)
+PASS  p=5, s=18, seed=2: normalized tableau is explicit with the same c
+PASS  p=5, s=18, seed=2: g(t) unchanged for |t| <= p
+PASS  p=5, s=18, seed=2: normalized tableau has order p
+PASS  p=5, s=18, seed=2: normalized tableau has D(1)
+INFO  p=5, s=18, seed=2: trees of order p+1 whose g changes: 9 of 20
+INFO  Nystrom: order 5 confirmed, c = [0, 1/3, 2/5, 1, 2/3, 4/5]
+INFO  Nystrom: Delta_1 = [1/192, 0, -25/576, 1/36, 9/64, -25/192]
+INFO  Nystrom: c_6 != 1 and Delta_1(6) != 0: True
+ALL PASS
+
+# ---- stderr

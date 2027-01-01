@@ -1,0 +1,47 @@
+# compute-53-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+126 D = 126*t**4 - 280*t**3 + 210*t**2 - 60*t + 5
+PASS  E1 Eisenstein at p = 5
+PASS  E2 sympy: 126 D irreducible over Q
+PASS  E3a L5 + L4 = 252 t D(t)
+PASS  E3b L5 - L4 = 252 (t-1) D(1-t)
+E4 determinant / D(1-2u) = -1/423360000
+PASS  E4 determinant of (*) is a nonzero constant times D(1-2u)
+E5 determinant / D(1-2u) = 1/423360000
+PASS  E5 lock determinant is a nonzero constant times D(1-2u)
+Phi = -15*xi**4 + 380*xi**3/9 - 125*xi**2/3 + 50*xi/3 - 275/126
+PASS  E6a leading coefficient of Phi is -15
+PASS  E6b Phi(1) = 5/126
+resultant(D, Phi) = 312500/2977309629
+PASS  E6c D and Phi coprime
+resultant(D(xi), D(2xi-1)) = -313111/183742537104
+PASS  E7 D(xi) and D(2xi-1) coprime
+PASS  E8 (T6): formA * 126 c6 c7 / (5 tau) = formB
+PASS  E9-0 D has four real roots
+PASS  E9 divisibility by (t-u)(t-2u) at xi = 0.139759864344  2u = 0.860240135656
+PASS  E9 H(0) = 1, G2(0) = 1/(2u^2) at xi = 0.139759864344  2u = 0.860240135656
+   c6+c7 = 0.494518871033555  c6*c7 = 0.0241080521446904  disc = 0.14811671
+   (T6) residual, form A = 0.557536439539625 ; form B = 0.393746058102336 ; -Phi(xi) = 0.557536439539625
+PASS  E9 residual equals -Phi(xi) at xi = 0.139759864344  2u = 0.860240135656
+PASS  E9 residual is nonzero at xi = 0.139759864344  2u = 0.860240135656
+PASS  E9 divisibility by (t-u)(t-2u) at xi = 0.416409567631  2u = 0.583590432369
+PASS  E9 H(0) = 1, G2(0) = 1/(2u^2) at xi = 0.416409567631  2u = 0.583590432369
+   c6+c7 = 0.955695995266634  c6*c7 = 0.0506747597024134  disc = 0.7106558
+   (T6) residual, form A = -0.130369594669516 ; form B = -0.285272817033955 ; -Phi(xi) = -0.130369594669516
+PASS  E9 residual equals -Phi(xi) at xi = 0.416409567631  2u = 0.583590432369
+PASS  E9 residual is nonzero at xi = 0.416409567631  2u = 0.583590432369
+PASS  E9 divisibility by (t-u)(t-2u) at xi = 0.723156986362  2u = 0.276843013638
+PASS  E9 H(0) = 1, G2(0) = 1/(2u^2) at xi = 0.723156986362  2u = 0.276843013638
+   c6+c7 = 0.251220038628697  c6*c7 = 0.0190845441052044  disc = -0.013226669
+   (T6) residual, form A = 0.054432158288729 ; form B = 0.0945593149748299 ; -Phi(xi) = 0.054432158288729
+PASS  E9 residual equals -Phi(xi) at xi = 0.723156986362  2u = 0.276843013638
+PASS  E9 residual is nonzero at xi = 0.723156986362  2u = 0.276843013638
+PASS  E9 divisibility by (t-u)(t-2u) at xi = 0.942895803885  2u = 0.0571041961145
+PASS  E9 H(0) = 1, G2(0) = 1/(2u^2) at xi = 0.942895803885  2u = 0.0571041961145
+   c6+c7 = 0.0282141896939312  c6*c7 = -0.000988738459824361  disc = 0.0047509943
+   (T6) residual, form A = -0.0265290007637333 ; form B = 0.0115753688440146 ; -Phi(xi) = -0.0265290007637333
+PASS  E9 residual equals -Phi(xi) at xi = 0.942895803885  2u = 0.0571041961145
+PASS  E9 residual is nonzero at xi = 0.942895803885  2u = 0.0571041961145
+ALL PASS
+
+# ---- stderr

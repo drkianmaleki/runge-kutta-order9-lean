@@ -1,0 +1,33 @@
+# compute-47-1.py  args=none  exit=0  timed_out=False  seconds=1.4  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  A1 (delta') Phi'(c) in the basis A, B, E
+PASS  A2 column 8 at r = 2p: (p/12)Phi'(w) - (2p/3)Phi'(v) = Phi(v) - p^4 Phi_4
+PASS  A3 column 7: k(7) b10/a = b7 q^2 (2p-q)/p^3, a_97 as stated
+PASS  S1 the node condition is a sextic in p
+   sextic: -32*(4704*p**6 - 10584*p**5 + 9212*p**4 - 3990*p**3 + 910*p**2 - 105*p + 5)
+   p = 0.298178850128, c_7 = 0.91977541, c_f' = 0.13542186: (T1) = -0.0743864613376  relative 0.489997  quadrature residual 5.01e-51
+PASS  B1 (T1) is not zero at p = 0.298178850128, c_7 = 0.91977541, c_f' = 0.13542186
+PASS  B2 Lemma 47.3: raw Q-values proportional to the pi_3 formula
+PASS  B3 hand value -0.0744 reproduced
+   p = 0.298178850128, c_7 = 0.13542186, c_f' = 0.91977541: (T1) = 0.254084962906  relative -0.363769  quadrature residual 5.01e-51
+PASS  B1 (T1) is not zero at p = 0.298178850128, c_7 = 0.13542186, c_f' = 0.91977541
+PASS  B2 Lemma 47.3: raw Q-values proportional to the pi_3 formula
+PASS  B3 hand value 0.2541 reproduced
+   p = 0.809039266804, c_7 = 0.83957312, c_f' = 0.52536538: (T1) = 0.227111121891  relative -0.082038  quadrature residual 1.34e-51
+PASS  B1 (T1) is not zero at p = 0.809039266804, c_7 = 0.83957312, c_f' = 0.52536538
+PASS  B2 Lemma 47.3: raw Q-values proportional to the pi_3 formula
+PASS  B3 hand value 0.2271 reproduced
+   p = 0.809039266804, c_7 = 0.52536538, c_f' = 0.83957312: (T1) = -0.605997051851  relative 0.0520397  quadrature residual 1.34e-51
+PASS  B1 (T1) is not zero at p = 0.809039266804, c_7 = 0.52536538, c_f' = 0.83957312
+PASS  B2 Lemma 47.3: raw Q-values proportional to the pi_3 formula
+PASS  B3 hand value -0.6059 reproduced
+PASS  B4 at least one admissible case was tested
+PASS  C1 companions: quartic = (q-p)(q-2p) m2 modulo the sextic
+PASS  C2 nondegenerate at every root: pi_3 != 0, companions not in {0, 1, p, 2p}
+   numerator of (T1): degree 6 in q, 20 in p
+PASS  C3 (T1) is not identically zero on the node variety
+   gcd with the sextic: 1
+PASS  C4 (T1) fails at every root of the sextic, both assignments: gcd has degree 0
+ALL PASS
+
+# ---- stderr

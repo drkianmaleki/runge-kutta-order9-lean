@@ -1,0 +1,16 @@
+# compute-104-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 126 D(1-a) K3(0,a) + K3(a,a) = -15120 D(a) C(a/2)  [Lemma 104.2]
+PASS A2 quartics orthogonal to P_2 for t(1-t): exactly span(D(t), D(1-t))
+PASS A3 cubics orthogonal to P_2 for t(1-t)(t-a): K3(t,a) is one, and the rank is 3 for every a (gcd of minors = 1)
+PASS A4 Theta(0) = Theta(u) = Theta(2u) = 0, Theta'(0) = 5 nu/126, Theta'(2u) = 126 D(1-2u) Theta'(0), any slope
+PASS A5 CD's sextic = K3(u,2u)/60, and gcd(sextic, C) = 1
+PASS A6 CP's F_0 = (5u^4/63)(eps Q1(0) + Q1(2u)) with Q1 = -2u K3(t,2u), eps = 126 D(1-2u)
+  m=7, deg G=2: m = 7, class of a: ['0.081845266', '0.59750578', '0.8649752'], quadrature defect 2.07e-50, two smallest singular values / largest: 8.37e-53, 1.9e-7
+PASS B m=7, deg G=2: class real, rule exact to degree 8, and (Lambda, G) has nullity exactly 1 (Lambda ~ K3(.,a))
+  m=6, deg G=1: m = 6, class of a: ['0.13415705', '0.69610581', '0.91483518'], quadrature defect 1.6e-49, two smallest singular values / largest: 2.31e-52, 2.47e-6
+PASS B m=6, deg G=1: class real, rule exact to degree 8, and (Lambda, G) has nullity exactly 1 (Lambda ~ K3(.,a))
+VERDICT: Part A exact, Part B at 50 digits. A1, A4, A6 are the identities behind Lemmas 104.2 and 104.3; A2, A3 and B support Lemma 104.1(i); A5 is the independent certificate for (Z12-7) with rho = u. The script decides no leaf: Theorem 104A is a hand proof resting on the frames 86B, 90A, 92A, 84A, 92.1, 102.1, 80.1. Not tested here: the conjecture F_1 = -F_0/u for session 88's F (needs CM's F_1).
+ALL PASS
+
+# ---- stderr

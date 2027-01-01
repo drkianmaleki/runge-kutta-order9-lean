@@ -1,0 +1,35 @@
+# diag_157.py  args=none  exit=0  seconds=0.9  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+Part 1: the control A6 (tolerance of the script: 1e-45)
+  roots of m_2 as mpmath returns them: ['0.11747233803526765357', '0.35738424175967745184', '0.64261575824032254816', '0.88252766196473234643']
+  twin polynomial at (xa, ya), by Poly.eval as in the script     3.2e-20      NOT below 1e-45
+  twin polynomial at (xa, ya), mpmath arithmetic at 60 digits    1.22e-63     below 1e-45
+  twin polynomial at (xa, ya), from its definition, 60 digits    3.32e-63     below 1e-45
+  |s - 2|                                                        1.24e-60     below 1e-45
+  |ra^2 - e1 ra + e0|                                            1.4e-60      below 1e-45
+  |rb^2 - e1 rb + e0|                                            1.09e-60     below 1e-45
+  type of the value Poly.eval returns: Rational
+PASS 1a the script's first component is the only one above the tolerance 
+PASS 1b the same polynomial at the same point vanishes to 1e-45 in 60-digit arithmetic (two ways) 
+Part 2: the exact test D2
+  degrees (x,y): twin (3, 3), (i) (5, 2), (ii) (8, 6); deg R12 = 21, deg R13 = 42, deg gcd = 9
+  factor of the gcd (multiplicity 2, excluded by the script): 2*x - 1
+  factor of the gcd (multiplicity 2, excluded by the script): 7*x**2 - 7*x + 1
+  factor of the gcd (multiplicity 1, ADMISSIBLE for the script): 42*x**3 - 70*x**2 + 35*x - 5
+PASS 2a the script's count is reproduced: one admissible common factor, of degree 3 
+  x for which y = 0 is a twin of x (s = 5/3): 126*x**3 - 210*x**2 + 105*x - 15 = 0
+  x for which y = 1 is a twin of x (s = 7/3): 126*x**3 - 168*x**2 + 63*x - 6 = 0
+  admissible factor f = 42*x**3 - 70*x**2 + 35*x - 5; irreducible over Q: True; real roots: [0.246106185220843, 0.566150410388662, 0.854410071057162]
+    at y = 0: twin, (i), (ii) vanish at every root of f: [True, True, True]
+    at y = 1: twin, (i), (ii) vanish at every root of f: [False, False, False]
+    at y = x: twin, (i), (ii) vanish at every root of f: [False, False, False]
+    Groebner basis of (f, twin, (i), (ii)), lex with y > x: ['y', 'x**3 - 5*x**2/3 + 5*x/6 - 5/42']
+    with 1 - z y (y-1)(y-x) added: the unit ideal
+    f is a constant multiple of the cubic for y = 0: True; for y = 1: False
+PASS 2b EXACT: at the roots of every admissible factor, each common zero of twin, (i), (ii) has y in {0, 1, x} 
+PASS 2c EXACT, with 2b: twin, (i), (ii) have no common zero, real or complex, with x, y outside {0, 1}, y != x, C(x) != 0 
+Exact: 2a, 2b, 2c (resultants, factorisation, Groebner bases over Q). Numbers: part 1 (60 digits).
+NOT tested: the hand frame of session 157 and that twin, (i), (ii) are the equations of frame A.
+ALL PASS t=1s
+
+# ---- stderr

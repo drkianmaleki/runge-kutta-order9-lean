@@ -1,0 +1,27 @@
+# compute-64-1.py  args=none  exit=0  timed_out=False  seconds=1.1  limit=75  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS delta_w = (X, X^2, X^3), I_w = (X^2/2, X^3/3, X^4/4), ell = (0, 0, -1)
+PASS det(delta_W, I_W, ell) = W^4/6
+  det(delta_W, I_W, I_Y) = -W**4*Y**2*(W - Y)**2/24
+PASS det(delta_W, I_W, I_Y) = const * W^4 Y^2 (Y-W)^2, const != 0
+PASS ell = a delta_W + b I_W + c I_Y with the stated a, b, c
+PASS p = Y^2 (Y-W)/W^2
+PASS q = -Y^2 (2Y-3W)/W^3
+PASS alpha = W/(2Y-3W)
+PASS thetatilde = (Y-W) W^3/(4(2Y-3W))
+  det(u1, u2, I_V) = V**2*W**2*Y*(V - W)*(V - Y)**2*(W - Y)/(4*(3*W - 2*Y))
+PASS det(u1, u2, I_V) = W^2 Y (Y-W) V^2 (V-W) (Y-V)^2 / (4 (2Y-3W))
+PASS that determinant is a nonzero constant times the stated product (sign-independent check)
+PASS R in span(delta_W, delta_Y) has the single solution V = V*
+PASS A = W(3Y-2W)/(6(Y-W)), B = -W^3/(6Y(Y-W)), third coordinate consistent
+  A + qB - alpha (V* - W) = Y*(2*W - Y)/(3*(W - Y))
+PASS eigen-row at a T-stage 8: A + qB - alpha(V*-W) = Y(Y-2W)/(3(Y-W))
+PASS at Y = 2W: V* = 2W, alpha = 1, q = -4, thetatilde = W^3/4
+  Res(D(t), D(2t)) = 709375/26248933872
+PASS Res(D(t), D(2t)) = 709375/26248933872 != 0
+PASS D has four real roots in (0, 1)
+  roots: [0.139759864344, 0.416409567631, 0.723156986362, 0.942895803885]   min |xi_i - 2 xi_j| = 0.10966215
+PASS no two roots of D are in ratio 2:1 (numerical margin > 1e-3)
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,9 @@
+# followup-33Be-and-T.py  args=none  exit=0  timed_out=False  seconds=0.7  python 3.10.12
+# ---- stdout
+PASS T(u) = -126 u C(u) D(2u), C = 168u^3 - 112u^2 + 21u - 1
+PASS C irreducible over Q, discriminant 39200, real roots [0.0727949644714187, 0.216924794805669, 0.376946907389579]
+PASS 25(int U - 1) - U(0) = -630 D(2u) at tau = 2u: b_1 = 1/25 exactly where D(2u) = 0, and nowhere else
+PASS b_1 = 1/24 on every root of C, so 33B(e) (b_1 != 1/25) holds there
+ALL PASS
+
+# ---- stderr

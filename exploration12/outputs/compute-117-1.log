@@ -1,0 +1,28 @@
+# compute-117-1.py  args=none  exit=0  timed_out=False  seconds=0.7  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS I1 Z_0' = pi, J_3' = Z_0, (t - 2u) divides K(u,t)
+PASS I2 Omega = J_3 - j_3(2u) t D = -t K(u,t)/(60 D(2u))
+PASS I3 (t-lam) Z_0 - Omega = t (t-2u) T_lam(t)/(60 D(2u))
+   det/(u^2 c6 (c6-2u)) = -1/16
+PASS I4 Z_0, tZ_0, (t-c6)pi, t(t-c6)pi span t(t-2u)P_3 exactly when c6 is not 0 or 2u
+   normalised divided differences: 1 -1/4
+PASS I5 dd[(t-c6)(t-u)/(t-2u)] = u(2u-c6)/prod(x_k-2u) and dd[Z_0/pi] = -u^2/(4 prod(x_k-u))
+PASS E1 exact: no two distinct right-Radau nodes 2u, y (D(1-2u) = D(1-y) = 0) satisfy K~(u,y) = 0
+   K_3(y,2u)/G = 60
+PASS E2 the twin equation K_3(y,2u) = 0 is G(u,y) = 0
+   factor of degree 4, multiplicity 3 (D(2u) = 0 or u = 0: excluded)
+   factor of degree 12, multiplicity 1
+PASS E3 Res_y(G, K~) has exactly one non-excluded factor, of degree 12 (P_12)
+ u = 0.232705638291: common root y = 1.33618959076, |K~| at the three roots of G: ['2.8639e-70', '0.00024459', '0.00098472']
+   twins n1 = 0.156749024014, n2 = 0.799784829169, D(2u) = 0.001963879969
+   T_y(n1) = 0.00192560518864, T_y(n2) = -0.00521046902732; (N1) left = 0.0213487034797, right = 0.0229798822255
+ u = 0.441617116132: common root y = 0.358927336424, |K~| at the three roots of G: ['4.8816e-70', '0.0014693', '0.0085031']
+   twins n1 = 0.118164472982, n2 = 0.644170773029, D(2u) = -0.00331469892505
+   T_y(n1) = -0.00255146855151, T_y(n2) = -0.00631906181475; (N1) left = 0.00805040856106, right = -0.00987933899405
+PASS N0 at each real root of P_12 exactly one root of G(u,.) is a root of K~(u,.) (60 digits)
+PASS N1 T_y(n) != 0 at both other twins, at every real configuration (2 found; 60 digits)
+PASS N2 test (N1) fails at every real configuration (60 digits)
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 5, piece (5-N), pair top 10 or 11): I1-I5 and E1-E3 are exact; N0-N2 are 60-digit numbers at every real root of P_12. With all PASS: orders P4, P2 and P1 with g = 9, 10 are empty in every frame of 116.3, and P1 with g = 8 is empty off frame (b0); E1 covers class weight zero at node 0, N1 and N2 cover the two node sets. Hand values to compare: T = +0.0019256, -0.0052105 and (N1) 0.02135 vs 0.02298 at u = 0.232706; T = -0.0025515, -0.0063191 and (N1) 0.00805 vs -0.00988 at u = 0.441617. Not tested: order P3 (proof only), the frames of 116.3, (W'), the stage orders of 114.2, the residual (5N-r) (P1, g = 8, frame (b0)), which stays open, and the piece (5-R).
+ALL PASS
+
+# ---- stderr

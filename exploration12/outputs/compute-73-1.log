@@ -1,0 +1,21 @@
+# compute-73-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS A1 l-lemma: int phi P = int Phi p (deg phi <= 2, deg p <= 5; cubic phi, deg p <= 4)
+PASS A2 delta_g, I_g independent on (t-1)P_1: det = -Gm^4/6
+PASS A3 Lemma 56.1: det(delta_w, I_w, I_y) = const W^4 Y^2 (Y-W)^2, const != 0
+PASS A4 rows 4/5 at equal q: det [[u,2u],[u^2,4u^2]] = 2u^3
+PASS A5 triple: w orthogonal to (1,q) has w.q^2 = +-(q1-q2)(q2-q3)(q3-q1)
+PASS A6 Delta_2(h) = b_h (1-c_h)^2/2 under D(1)
+PASS A7 virtual row: top coefficient 0, lower ones b_t(1 - q_t/q_3)
+PASS A8 pair: b q orthogonal to (1,q) with q != 0 forces q_h = q_g, b_h = -b_g
+PASS B1 pattern (5, (2, 2)): rows on U killing P_4(c), q, cq are 2-dim and live on the q-groups
+PASS B1 pattern (4, (2, 3)): rows on U killing P_4(c), q, cq are 2-dim and live on the q-groups
+PASS B1 pattern (4, (3, 2)): rows on U killing P_4(c), q, cq are 2-dim and live on the q-groups
+PASS B1 pattern (3, (3, 3)): rows on U killing P_4(c), q, cq are 2-dim and live on the q-groups
+PASS B2 control: two U_0 stages at one node give a row alive on U_0
+PASS B3 control: a group of four q-values gives dimension 3
+PASS B4 control: a pair with unequal q gives a row alive on U_0
+PASS B5 control: six stages with q = 0 give a row alive on U_0
+ALL PASS
+
+# ---- stderr

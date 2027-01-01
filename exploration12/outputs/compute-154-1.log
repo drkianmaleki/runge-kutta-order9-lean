@@ -1,0 +1,38 @@
+# compute-154-1.py  args=none  exit=0  timed_out=False  seconds=3.1  limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 beta3 
+PASS A2 141.1 
+PASS A3 140.4(b) 
+PASS A4 beta 
+PASS A5 theta theta free of gamma, b's
+PASS A6 154B residual RA at column 8 <=> (1-w)(1+w-2y)=0
+PASS A7 154C residual forces y=1
+  point  1: 1+w-2y =  0.122618143
+  point  2: 1+w-2y =  0.105898988
+  point  3: 1+w-2y = -1.406421525
+  point  4: 1+w-2y =  0.754582311
+  point  5: 1+w-2y = -0.148111713
+  point  6: 1+w-2y = -0.110200033
+  point  7: 1+w-2y = -1.430948308
+  point  8: 1+w-2y = -0.483574215
+  point  9: 1+w-2y = -0.453187862
+  point 10: 1+w-2y = -0.451249906
+  point 11: 1+w-2y =  1.229600454
+  point 12: 1+w-2y =  0.355669414
+  point 13: 1+w-2y =  1.129031365
+  point 14: 1+w-2y =  1.568911685
+  point 15: 1+w-2y =  1.417463757
+  point 16: 1+w-2y =  0.092123044
+  point 17: 1+w-2y = -0.158746676
+  point 18: 1+w-2y =  0.352803151
+PASS B1 1+w-2y != 0 at 18 points (numbers) min |.| = 0.092123
+PASS C0 k(w) nonzero degree 7
+  excluded (w or y in {0,1}): w - 1
+PASS C1 factor deg 6: m_lambda = (t-w)(t-y)(t^2-s1 t+s2) mod f 
+  disc(p,q) mod f is nonzero
+PASS C2 factor deg 6: norm of Det_A nonzero mod f (exact) t=3s
+PASS C3 at least one admissible factor examined count 1
+VERDICT: 154B and 154C algebra exact (part A); y=(1+w)/2 admits no U-block solution, exact by reduction modulo each irreducible factor (part C); part B is 12-digit numbers only. Patterns (5,8),(6,8),(5,9),(6,9) of (I5) are empty.
+ALL PASS
+
+# ---- stderr

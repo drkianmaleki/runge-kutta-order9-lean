@@ -26,7 +26,9 @@ This repository has two parts.
 - **Part 1, 13 stages.** 18 explicit Runge–Kutta methods with 13 stages and exact rational coefficients, and a Lean 4 project in which Lean's kernel has checked that each of them has order exactly 9 and carries two embedded pairs: a 9(7) pair on the same 13 stages, and a 9(8) pair with one more stage. It has also checked two general statements about such methods. This Lean project needs Lean 4.37.1 and nothing else: no Mathlib.
 - **Part 2, 12 stages.** A second Lean 4 project, which uses Mathlib. It proves steps towards a known result: that 12 stages are not enough for order 9. Three other groups proved that result before this part was finished. The dates are in the next section.
 
-A person set the method of this work and directed it, and AI models carried out a large part of it. The section "Who did what" has the details. Apart from the personal note at the top, which the author of the repository wrote himself, this README was written by Claude, an AI model made by Anthropic (Fable 5.2 on 31 December 2026; on 1 January 2027 Opus 5.6 added Part 2 and the dates, and Fable 5.2 made the corrections that followed from a check by a second AI model), from the records of the project, and the author of the repository read it before it was published. Please read the sections "Who found what, and when" and "What this does not say" before quoting anything from here.
+The project also worked through the case that Part 2 leaves, with an AI model, and found no method of order 9 with 12 stages. That work is an exploration and not a proof. Its material is in the folder `exploration12/`, and the section "The remaining case with 12 stages" says what it is.
+
+A person set the method of this work and directed it, and AI models carried out a large part of it. The section "Who did what" has the details. Apart from the personal note at the top, which the author of the repository wrote himself, this README was written by Claude, an AI model made by Anthropic (Fable 5.2 on 31 December 2026; on 1 January 2027 Opus 5.6 added Part 2 and the dates, and Fable 5.2 made the corrections that followed from a check by a second AI model and then added the section on the remaining case with 12 stages and the folder `exploration12/`), from the records of the project, and the author of the repository read it before it was published. Please read the sections "Who found what, and when" and "What this does not say" before quoting anything from here.
 
 ## Who found what, and when
 
@@ -48,6 +50,7 @@ Several groups worked on these questions in the same weeks. This is the order of
 | 6 and [7 December 2026](https://github.com/doubleMcyber/rk9-lean/commit/3fa25b29bf8c7fee64e64b390f364808d522df51) | M. Moenius | 12 stages are not enough, so that 13 is the least number of stages for order 9: in a [preprint](https://doi.org/10.5281/zenodo.24888681) and with a proof in Lean ([repository](https://github.com/doubleMcyber/rk9-lean)) |
 | [7 December 2026](https://github.com/ketch/high-order-RK-AI/commit/2b98ef3d0e098291d5a8f773c672575d6ba22a21) | D. I. Ketcheson | A short written proof of the same. One of its steps, that 12 stages would force $c_{12}=1$ and the condition $D(1)$, is also a theorem of Part 2 here ([proof](https://github.com/ketch/high-order-RK-AI/blob/main/realization/order9/PROOF.md)) |
 | [8 December 2026](https://github.com/ketch/high-order-RK-AI/commit/bf2aa28fe9d836924099f24ea13aec9ceea88b6a) | D. I. Ketcheson | A written proof that a construction with 13 stages and $b_2 = b_3 = b_4 = 0$ has order 9 if eight equations hold; it is the starting point of his method of order 20 ([proof](https://github.com/ketch/high-order-RK-AI/blob/main/realization/checks/orders20_23_exact/PROOF.md)). Whether it covers the family here has not been checked |
+| 28 December 2026 | this project | The case that Part 2 leaves worked through by an AI model, with no method of order 9 with 12 stages found. This is an exploration and not a proof (see "The remaining case with 12 stages"; its material is in `exploration12/`) |
 | 30 December 2026 | this project | A written proof of steps towards the result that 12 stages are not enough: what a method with 12 stages would have to satisfy |
 | 31 December 2026 | this project | Lean proofs that 18 rational methods with 13 stages have order 9, and carry a 9(7) pair on 13 stages and a 9(8) pair on 14 stages (Part 1 here) |
 | 1 January 2027 | this project | Lean proofs of the steps of 30 December about 12 stages (Part 2 here) |
@@ -66,6 +69,7 @@ What this repository documents are the 18 methods with their exact rational coef
 - `rk12/`: the Lean project of Part 2. It uses some files of `rk13/`.
 - `coefficients/`: the numbers of each method of Part 1 as plain JSON, for use outside Lean.
 - `tools/export_coefficients.py`: writes those JSON files from the Lean files, and compares them.
+- `exploration12/`: the material of the exploration of the remaining case with 12 stages: the model's written account, its 171 programs with their stored outputs, and a program that runs them again. It is not a proof, and it is not part of the Lean projects. It has a `README.md` and a `MANIFEST.sha256` of its own.
 - `MANIFEST.sha256`: the SHA-256 value of every file in `rk12/`, `rk13/`, `coefficients/` and `tools/`.
 - `LICENSE`: the MIT license.
 
@@ -125,6 +129,22 @@ The second statement is a step towards the result of the three groups, by which 
 
 The other 35 theorems are 33 steps of the proofs, and two links between the two parts. The first link says that the two Lean projects mean the same by "order" and by "explicit", for every tableau with rational entries. The second says that an explicit method with 13 stages that satisfies the order conditions up to order 9 exists in the sense of Part 2. Its proof uses the method `S1` of Part 1.
 
+## The remaining case with 12 stages: explored by an AI model, not proved
+
+Part 2 proves that a method of order 9 with 12 stages would have to satisfy $c_{12} = 1$ and $D(1)$. One case remains: the methods that satisfy both. The project worked through this case too, before the written proof behind Part 2. Lean has checked none of that work. Its material is in the folder `exploration12/`: the model's written account, its programs, and what they gave. This section says what was done and what kind of evidence it is.
+
+- **What was done.** Claude Fable 5.2 worked in nine unattended runs between 9 and 28 December 2026, with 169 sessions in all. It split the methods that satisfy $D(1)$ into a table of cases, and wrote an argument for each case. It also wrote 171 programs that check steps of these arguments, by exact computer algebra or by numerical computation. All 171 were run in December 2026, and 169 of them finished.
+- **What came out.** The model's final account says that every case ends without a method: "No leaf is open and no leaf is a candidate." No method of order 9 with 12 stages was found.
+- **What kind of evidence this is.** It is the account of one AI model. It is not a proof, and it has not been verified independently.
+  - By the model's own list, the last step is a numerical computation and not an exact one in eight rows and sub-rows of the table. In one more row the list does not say whether four of the programs are exact, and for one pattern of one row the last run could not see the earlier texts that the argument rests on.
+  - Not every program passed. Of the 171, 129 ended with their own line `ALL PASS`, 27 printed values without such a line, 8 ended with `FAIL` lines, 5 stopped with an error, and 2 did not finish. `exploration12/PROGRAMS.md` lists every program with its result, and `exploration12/README.md` says what the project's records tell about the fifteen that did not pass.
+  - ChatGPT, as a second reader, read three texts with the statements on which the later work rests, on 11 December 2026. It gave sixteen verdicts: eight "CORRECT AS WRITTEN" and eight "CORRECT, WITH GAPS I COULD FILL". Nothing that was written after session 59 of the 169 has been read by a second AI model.
+  - No person has read it.
+  - It is not formalized in Lean, and it is not written up in one piece.
+  - The computations can be run again: `exploration12/run_all.py` runs the programs and compares each result with the stored one. On 1 January 2027 this was done for the 169 programs that had finished, on the computer and in the environment of December. 159 gave the stored result again; the other 10 read a tableau and were given another one than in December. It has not been done on a second computer.
+  - This section and the folder `exploration12/` were added on 1 January 2027, after the check of this repository by a second AI model. No second AI model has read them.
+- **What is known without it.** The three groups in the table above proved in Lean that no method of order 9 with 12 stages exists, between 24 November and 7 December 2026. This exploration ended on 28 December 2026.
+
 ## How it was checked
 
 The first three points are the project's own records of its builds and checks. The fourth is a build during the check by a second AI model. The commands to repeat them are in the section "How to check it yourself".
@@ -159,7 +179,7 @@ A proof in Lean shows that a statement follows from the definitions as they are 
 
 ### Part 2
 
-- **Methods with 12 stages are not excluded here.** Part 2 proves that a method of order 9 with 12 stages would have to satisfy $c_{12} = 1$ and $D(1)$. It does not prove that there is no such method. The three groups have proved that.
+- **Methods with 12 stages are not excluded here.** Part 2 proves that a method of order 9 with 12 stages would have to satisfy $c_{12} = 1$ and $D(1)$. It does not prove that there is no such method. The three groups have proved that. The project's own exploration of the case that remains is not a proof of it either (see "The remaining case with 12 stages").
 - **One part of the written theorem is in no Lean statement.** The write-up also says that $E_7$ is the whole space $\mathbb{R}^{12}$ when there are 12 stages. `Spec12.TwelveStages` leaves this out, and a comment in `Spec12/Main.lean` says that it is stated in another file. It is not. It appears only as a step inside the proof, in `Proofs12/T12_1_2.lean`, where Lean checks it on the way to $D(1)$.
 - **Ten statements in `Blueprint12/` differ from the write-up.** Of the 36 statements there, 34 come from the write-up. Nine of these say more than it does, and one, Lemma 7.2, says less: only that a smaller method exists. Lean proved all of them as they are typed. The other two are the links between the two parts, which the write-up does not have.
 
@@ -215,7 +235,18 @@ Compare the files with the manifest, from the top folder (Linux; on macOS `shasu
 sha256sum -c MANIFEST.sha256
 ```
 
-`.gitattributes` keeps git from changing line ends, so the values hold on every system.
+`.gitattributes` keeps git from changing line ends, so the values hold on every system. The folder `exploration12/` has a manifest of its own, which is checked in the same way from inside that folder.
+
+### The exploration of the remaining case
+
+With Python 3 and the libraries sympy, mpmath and numpy, from the top folder of the repository:
+
+```
+cd exploration12
+python run_all.py
+```
+
+This runs the programs of the exploration again and compares each result with the stored one. `exploration12/README.md` says what is compared and what to expect.
 
 ## The coefficients as plain text
 
@@ -274,6 +305,7 @@ One thing no person has done yet: referee the Lean definitions, the statements a
 - wrote the Lean project of Part 1. Claude Fable 5.2 wrote the definitions, the checker with the proof that it is sound, the two general statements, and the script that generates the files of numbers and certificates (19 December 2026). Claude Opus 5.6 wrote the 19 statements about the entries and the short proofs that join the certificates to them (30 December 2026);
 - found the proofs of the two general statements. Claude Fable 5.2 wrote them in the night of 30 to 31 December 2026, in unattended sessions of the checking harness, which hands each proposed proof to Lean and keeps only what Lean accepts. Claude wrote the programs of that harness;
 - found the written proof behind Part 2. Claude Fable 5.2 worked it out in unattended sessions in December 2026 and wrote it up on 30 December;
+- worked through the case that Part 2 leaves. Claude Fable 5.2 did this in nine unattended runs between 9 and 28 December 2026. It is the exploration of the section "The remaining case with 12 stages", which is not a proof. On 1 January 2027 Claude Fable 5.2 put its material together in `exploration12/`, with a program, and wrote the README of that folder;
 - wrote the Lean project of Part 2. Claude Fable 5.2 typed its definitions and statements in the night of 30 to 31 December 2026, and found the 38 Lean proofs in three unattended runs of the harness between 30 December 2026 and 1 January 2027;
 - compared the typed definitions and statements with the texts they were typed from, checked each finding of ChatGPT against the Lean files, searched for the work of others, and wrote this README, the JSON files and the script that makes them.
 
@@ -282,6 +314,7 @@ One thing no person has done yet: referee the Lean definitions, the statements a
 - for Part 1, it read the basic definitions of `RK/Defs.lean` against the textbook definitions, and 15 definitions and statements of `RK/Pairs.lean`, `RK/Formulas.lean`, `RK/Targets.lean` and `Spec13/Members.lean` against the text of the project's report. It found that the basic definitions say what is meant for tableaux of the right shape, that 12 of the 15 items say what is meant, and that three need a qualification. The first five points under "What this does not say", Part 1, follow from its findings;
 - for Part 2, it read all definitions and all 38 statements against the write-up (31 December 2026). It found that the definitions and the two main statements say what is meant. Of the other 36 statements, 26 are the same as in the write-up, nine say more and one says less;
 - it also read the written proof behind Part 2, in the form in which Claude had found it (30 December 2026), and asked for eleven corrections, which went into the write-up;
+- on 11 December 2026 it read three texts of the exploration of the remaining case with 12 stages (see that section). It has not read the rest of that exploration, and it has not read the folder `exploration12/`;
 - on 1 January 2027, before Part 2 was published, it checked this repository in three separate sessions: this README against the files; the numbers, in exact arithmetic with a program of its own, and the build of both Lean projects; and the dates and the credits, on the web. It reported no error in the numbers or in the Lean files. For this README it asked for ten corrections that it called necessary, and suggested more. They were compared with the sources and made. Among them: Ketcheson's proof in Lean is of 5 December and not of 6 December; his methods of 3 December are numerical methods with the structure of the family here, and whether they lie on such a family is left open in his own notes; and several sentences said more than the Lean statements do;
 - it wrote no file of this repository, and it was not asked to judge the Lean proofs. Lean does that.
 

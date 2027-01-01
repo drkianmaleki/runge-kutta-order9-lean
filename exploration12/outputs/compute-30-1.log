@@ -1,0 +1,23 @@
+# compute-30-1.py  args=none  exit=0  timed_out=False  seconds=0.6  python 3.10.12
+# ---- stdout
+PASS 42(Pi0(u)R~(2u) - Pi0(2u)R~(u)) = -u Q6
+PASS D(u) - D(2u) = -(5u/63) C3
+PASS E(u,u) = 8u^4 (D(u) - D(2u))
+PASS C3 irreducible over Q
+PASS gcd(Q6, C3) = 1  (case x = u empty)
+Q6 irreducible: True ; number of roots in (0,1): 2
+PASS Q6 has exactly two roots in (0,1)
+PASS exact divisions
+gcd(Q6, Res_x(Pi_gamma/(x-u), E/(x-2u))) = 1
+PASS that gcd is 1  (case x != u empty)
+u = 0.298178850128  gamma = 0.045903060  2u = 0.596357700255
+    x = 0.0802245940241   E(u,x) = 0.00066860805
+    x = 0.596357700255   E(u,x) = -1.0453999e-33
+    x = 0.864578144099   E(u,x) = -0.00064236484
+u = 0.809039266804  gamma = -0.30347980  2u = 1.61807853361
+    x = 0.160426876775   E(u,x) = -0.31797841
+    x = 0.474634616117   E(u,x) = -1.9283529
+    x = 1.61807853361   E(u,x) = -2.3062790e-31
+ALL PASS
+
+# ---- stderr

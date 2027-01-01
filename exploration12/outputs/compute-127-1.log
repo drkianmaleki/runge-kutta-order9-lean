@@ -1,0 +1,22 @@
+# compute-127-1.py  args=none  exit=0  timed_out=False  seconds=0.7  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 (t-2u) | K; Omega = J_3 - nu tD = -t(t-2u)K~/(60 D(2u)); J_3(2u) = 4u^5/15
+PASS A2 (t-lam) Z_0 - Omega = t(t-2u) T_lam/(60 D(2u)); T_lam(lam) = K~(u,lam)
+PASS A3 X(v3) has interpretation 0; Z_0 = t^2 (t-2u)^2/4
+PASS A4 rows 3, 4: stage order, d_3 with kappa_3 = x^2 - 2ux/3, A eta = (u-c) eta, alpha_1 = ux/2
+   configurations found: [(6, 'HZSZ', 'u', 'lam'), (6, 'HZZZ', 'u', '2u'), (6, 'ZHHZ', '2u', 'lam'), (6, 'ZHHZ', '2u', 'u'), (6, 'ZZSH', 'lam', 'u'), (6, 'ZZZH', 'lam', '2u')]
+   outcomes: {'CONTRA': 34, 'E': 14, 'UNDECIDED': 0} ; first undecided: []
+PASS B1 the surviving patterns are exactly the six configurations of Lemma 127.3 (all f = 6)
+PASS B2 every surviving pattern ends in a contradiction or in (E)
+   Res_y(G, K~): factor degrees [(4, 3), (12, 1)]
+PASS C0 126 D(2u) = quartic, and the eliminant is not identically zero
+   u = 0.232705638291, y = 1.33618959076, n = 0.156749024014 : T_y(n) = 0.0019256052
+   u = 0.232705638291, y = 1.33618959076, n = 0.799784829169 : T_y(n) = -0.005210469
+   u = 0.441617116132, y = 0.358927336424, n = 0.118164472982 : T_y(n) = -0.0025514686
+   u = 0.441617116132, y = 0.358927336424, n = 0.644170773029 : T_y(n) = -0.0063190618
+PASS C1 (60 digits) both known node sets appear among the real common points of G and K~
+PASS C2 (60 digits) T_y(n) != 0 at every other twin n, at every real common point (expected +0.0019256, -0.0052105; -0.0025515, -0.0063191)
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 4, dim W_4 = 1, Frame B, branch (B-II), |H| = 3, 10 in S): Part A exact; Part B a mechanical enumeration of the combinatorial rules of Lemmas 127.1-127.3 and of rules (i)-(iii) of Theorem 127A (it checks the case tree, not the lemmas); Part C exact elimination, then 60-digit numbers. With ALL PASS the sub-case is empty for b_1 != 0 on numbers (C2); for b_1 = 0 it rests on the exact gcd of Appendix 4 section 6, not recomputed here.
+ALL PASS
+
+# ---- stderr

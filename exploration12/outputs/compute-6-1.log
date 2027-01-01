@@ -1,0 +1,10 @@
+# compute-6-1.py  args=none  exit=0  timed_out=False  seconds=1.8  python 3.10.12
+# ---- stdout
+U - tau(1-t)K3 = 0
+leading coeff of U: -2520*tau*(2*tau - 1)*(7*tau**2 - 7*tau + 1) | pi_3: (2*t - 1)*(7*t**2 - 7*t + 1)/14
+orthogonality: [0, 0, 0]
+det H = (2*tau - 1)*(7*tau**2 - 7*tau + 1)/21168000
+int U - 1 = -126*tau**4 + 224*tau**3 - 126*tau**2 + 24*tau - 1
+U(0) = -60*tau*(42*tau**3 - 70*tau**2 + 35*tau - 5) | U(tau) = -60*tau*(tau - 1)*(588*tau**6 - 1764*tau**5 + 2114*tau**4 - 1288*tau**3 + 420*tau**2 - 70*tau + 5)
+
+# ---- stderr

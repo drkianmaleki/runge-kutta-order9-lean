@@ -1,0 +1,13 @@
+# compute-81-1.py  args=none  exit=0  timed_out=False  seconds=1.2  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS F1 G_1' = t*pi(t)
+PASS F2 Theta(0) = Theta(2u) = 0, Theta'(0) = 5 nu/126, deg Theta <= 5
+PASS F3 Theta = (t-2u) P (lambda - R)
+PASS F4 with lambda through (u,R(u)),(c6,R(c6)): (c6-u)(lambda(c7)-R(c7)) = -collinearity
+PASS F5 row 8: a_86 pi(c6) = zeta_8 (c7-c8)/(c7-c6), a_87 pi(c7) = zeta_8 (c8-c6)/(c7-c6)
+PASS F6 row 8 of (E_1): residual = (c8-2u)(u c8/2 - lambda(c8)) rho_8 - Theta(c8)
+PASS F7 tD orthogonal to P_3, D(1) = 1/126, D(0) = 5/126
+PASS F8 P(u) = u^2/2 (row 3 has Y = P(c)) and P(0) = P(2u) = 0
+ALL PASS
+
+# ---- stderr

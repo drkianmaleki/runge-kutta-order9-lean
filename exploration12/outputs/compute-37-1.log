@@ -1,0 +1,26 @@
+# compute-37-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  (KR) k=1: int U3 t^k - T^k/(T-1) = 126 T D(T)/(1-T)
+PASS  (KR) k=2: int U3 t^k - T^k/(T-1) = 126 T D(T)/(1-T)
+PASS  (KR) k=3: int U3 t^k - T^k/(T-1) = 126 T D(T)/(1-T)
+PASS  (KR) k=4: int U3 t^k - T^k/(T-1) = 126 T D(T)/(1-T)
+PASS  (KR) k=5: int U3 t^k - T^k/(T-1) = 126 T D(T)/(1-T)
+PASS  (KZ): K3(0,T)(tD)'(T) + D(0)K3(T,T) = -5 K3(1,T) D(T)
+PASS  K3(1,T) = 120 C(T/2)
+PASS  (Zkappa) residual = -(k w6 w7/(2xE)) * (T6) residual
+PASS  the two forms of (T6) agree up to a nonzero factor
+deg U3 = 2, deg(vp) = 2: residues sum to 0 up to deg phi = 8
+deg U3 = 2, deg(vp) = 3: residues sum to 0 up to deg phi = 7
+deg U3 = 3, deg(vp) = 2: residues sum to 0 up to deg phi = 9
+deg U3 = 3, deg(vp) = 3: residues sum to 0 up to deg phi = 8
+PASS  degree range is 8 + deg U3 - deg(vp) (sum 0 there, leading coeff one above)
+PASS  Lambda*_j = 0: U3(1) b_j + (1/E) p_mu(1) p(1)/Pi'(1) = 0
+PASS  q = c kappa(c)/p0 with kappa = -(p0/(2ux)) t(t-2u) gives x q = P(c)
+PASS  K3(T,T) has no real root (so U3(tau) != 0 for tau != 0)
+K3(u,2u) = 60*(4704*u**6 - 10584*u**5 + 9212*u**4 - 3990*u**3 + 910*u**2 - 105*u + 5)
+real roots of K3(u,2u): [0.298178850128, 0.809039266804]
+gcd with C(u): Poly(1, u, domain='ZZ')
+gcd with D(2u): Poly(1, u, domain='QQ')
+ALL PASS
+
+# ---- stderr

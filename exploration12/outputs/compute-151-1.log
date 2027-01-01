@@ -1,0 +1,19 @@
+# compute-151-1.py  args=none  exit=0  timed_out=False  seconds=0.9  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS K reproduces p(0) on P_4
+PASS K(0)=25, K(1)=5
+PASS int K^2 = 25 (isotropy identity with b_1 = 1/25)
+PASS tD orthogonal to P_3, not to t^4
+PASS quintic orthogonal to P_3 with p(0)=0 is k*tD
+PASS Z_0 = t^2 (t-2u)^2 / 4
+PASS Z_0(2u)=0, Z_0(u)=u^4/4
+PASS gamma = u^3/(4 eta_3) = a u / 2
+PASS stage-4 equation holds with beta = -2u*gamma
+PASS eta_f = -lam^2 (lam-2u)/(2 a u), nonzero off {0,2u}
+PASS J_3 = t^3 (3t^2 - 15ut + 20u^2)/60
+PASS J_3(u) = 2u^5/15, J_3(2u) = 4u^5/15
+PASS sum_{J'} b c^k K(c) = int t^k K - 25 b_1 [k=0] = 0, k <= 4
+ALL PASS
+Verdict: identities only (exact). Theorem 151A is a hand proof and is not tested here.
+
+# ---- stderr

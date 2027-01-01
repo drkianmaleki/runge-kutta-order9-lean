@@ -1,0 +1,12 @@
+# compute-10-1.py  args=candidate-A-rk13-order9-rational.float.json  exit=0  timed_out=False  seconds=0.7  python 3.10.12
+# ---- stdout
+r=2 residual (expect 0): 0
+r=3 residual (expect 0): 0
+r=4 residual (expect 0): 0
+zero weights at stages: [2, 3, 4]
+max defect of degree <= 3 on weighted stages (0 means W_3 = 0): 3.89e-16
+Delta_2 carried by stages: [1, 5, 6, 7, 8, 9, 10, 11, 12]
+level(Delta_2) = 6, level(Delta_2 A) = 5
+stages 9,10 share node 0.250000: level(e_i-e_j) = 3, level((e_i-e_j)A) = 2
+
+# ---- stderr

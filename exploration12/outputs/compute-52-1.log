@@ -1,0 +1,29 @@
+# compute-52-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  A1 first-row determinant
+PASS  A2 R(y) closed form
+PASS  A3 S(y) closed form
+PASS  A4 int_{y3}^1 (t-1)(t-g)(t-e) = -(1-y3)^2 (1-g)^2/16 for every e
+--- Part B: (d1)
+PASS  B0 P(g) is not identically zero
+P(g) has degree 6
+  factor of degree 6 multiplicity 1 : 7938*g**6 - 27783*g**5 + 39438*g**4 - 28917*g**3 + 11473*g**2 - 2310*g + 181
+PASS  B-chk Delta_4(w_3) = -B_3 S(y_3) at g = 0.210873912008  y1 = 0.84655147632  y2 = 0.5434457214  y3 = -0.183689131987
+g = 0.210873912008  y1 = 0.84655147632  y2 = 0.5434457214  y3 = -0.183689131987  h = 0.676997243125  quad.res = 1.83e-49  T1 = -0.895472  T2 = 4.7074976e-48  weights = ['0.0722681', '0.244838', '0.340829', '-0.00179049', '0.299919', '0.043936']  fails
+PASS  B-chk Delta_4(w_3) = -B_3 S(y_3) at g = 0.210873912008  y1 = 0.5434457214  y2 = 0.84655147632  y3 = -0.183689131987
+g = 0.210873912008  y1 = 0.5434457214  y2 = 0.84655147632  y3 = -0.183689131987  h = 0.470651739488  quad.res = 1.83e-49  T1 = -0.95006962  T2 = -6.9383565e-49  weights = ['0.0722681', '0.340829', '0.244838', '-0.00179049', '0.299919', '0.043936']  fails
+PASS  B-chk Delta_4(w_3) = -B_3 S(y_3) at g = 0.429400422121  y1 = 0.981327497527  y2 = 0.746088166138  y3 = 0.144100633181
+g = 0.429400422121  y1 = 0.981327497527  y2 = 0.746088166138  y3 = 0.144100633181  h = 0.89218960049  quad.res = 7.72e-49  T1 = 0.61180981  T2 = 2.2784626e-49  weights = ['0.0412407', '0.237407', '0.291036', '0.230044', '0.321652', '-0.12138']  fails
+PASS  B-chk Delta_4(w_3) = -B_3 S(y_3) at g = 0.429400422121  y1 = 0.746088166138  y2 = 0.981327497527  y3 = 0.144100633181
+g = 0.429400422121  y1 = 0.746088166138  y2 = 0.981327497527  y3 = 0.144100633181  h = 0.952225114618  quad.res = 7.72e-49  T1 = 0.99789538  T2 = -1.3669326e-49  weights = ['0.0412407', '0.291036', '0.237407', '0.230044', '0.321652', '-0.12138']  fails
+RESULT (d1): 0 survivors
+--- Part C: (d2)
+PASS  C0 resultants not identically zero
+degrees of the resultants: 15 15  degree of their gcd: 1
+  factor of degree 1 multiplicity 1 : 4*y1 - 3
+y1 = 0.75  y2 = 0.25  (degenerate denominator; see the last check)
+degenerate point (3/4, 1/4): no solution
+RESULT (d2): 0 survivors
+ALL PASS
+
+# ---- stderr

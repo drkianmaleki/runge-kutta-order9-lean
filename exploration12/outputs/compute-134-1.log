@@ -1,0 +1,21 @@
+# compute-134-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 tD is orthogonal to P_3 on [0,1] and D(1) = 1/126
+PASS A2 top column: Delta_2(k_1) = b (1-c)^2/2
+PASS A3 column k_2: Q (1-th) = b (1-c)^2/2 and Delta_3(k_2) = b (1-c)^2 (1 + 2c - 3 th)/6
+    Res_t(126 D(t), 126*81 D((1+2t)/3)) = -26770753288944
+PASS A4 exact: no root xi of D has (1 + 2 xi)/3 a root of D
+    roots of D: [0.139759864344, 0.416409567631, 0.723156986362, 0.942895803885]  smallest |(1+2 xi)/3 - xi'| = 0.010097009
+PASS A5 D has four real roots and the smallest distance is 0.0101 (hand value of 134A)
+PASS C0 (y - 2u) divides K, quotient K~ is a polynomial
+    Res_y(G, K~): (degree, multiplicity) of the factors: [(4, 3), (12, 1)]
+PASS C1 Res_y(G, K~) has exactly one factor of degree 12 (P_12)
+PASS C2 G(u,u) = 4704u^6 - 10584u^5 + 9212u^4 - 3990u^3 + 910u^2 - 105u + 5 (CD's sextic)
+PASS C3 EXACT: gcd(P_12, G(u,u)) = 1, so u is a twin of 2u at no root of P_12, real or complex
+    real root u = 0.232705638291241   distance from u to the nearest root of G(u,.): 0.075956614
+    real root u = 0.441617116131536   distance from u to the nearest root of G(u,.): 0.08268978
+PASS C4 at the two node sets the distance is 0.0760 and 0.0827 (session 121's hand values, from DA's table)
+VERDICT: A1-A4 and C0-C3 are exact; A5 and C4 are numbers (30 and 50 digits). C3 decides ending (E2) and, by 105B as quoted in sessions 121 and 132, (Z12-R2) main with kappa = 0. Not tested: the hand proof of 134A (frame, count, identical rows) and the cited 130.3, 131.1(b).
+ALL PASS
+
+# ---- stderr

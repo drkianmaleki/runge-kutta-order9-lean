@@ -1,0 +1,21 @@
+# compute-161-1.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 int_0^x t p2 = 0 and int_0^x t^2 p2 = 0 
+PASS A2 the two conditions on Q have rank 2 for x != 0 (a 2x2 minor is a monomial in x) minor = -x**6/72
+PASS A3 int_0^y t (t-x) p2 = y^2 (y-x)^2 (4y-3x)/20 
+PASS A4 no roots xi, xi' of D (real or complex) with xi' = 3 xi/4: resultant nonzero Res = -12262721875/204599159785934290944
+PASS A5 D has four real roots, all in (0,1) 
+   xi = 0.139759864343781   3xi/4 = 0.104819898257835   distance to the nearest root of D: 0.0349400
+   xi = 0.416409567631083   3xi/4 = 0.312307175723312   distance to the nearest root of D: 0.104102
+   xi = 0.723156986361876   3xi/4 = 0.542367739771407   distance to the nearest root of D: 0.125958
+   xi = 0.942895803885482   3xi/4 = 0.707171852914112   distance to the nearest root of D: 0.0159851
+PASS B1 det[u(x), G(x), G(y)] = +-(1-x)^4 (y-x)^2 (1-y)^2/24 det = -(x - 1)**4*(x - y)**2*(y - 1)**2/24
+PASS C1 the monic quartic h with t*h orthogonal to P_3 on [0,1] is D 
+PASS C2 int_0^1 D = 1/630 and D(1) = 1/126 
+PASS C3 D - D(1-t) = -(4/9) C, N = D + (20/9) C, C = (t - 1/2)(t^2 - t + 1/7) 
+PASS C4 gcd(D, C) = 1 and gcd(D, D(1-t)) = 1 
+VERDICT: every computation in Theorem 161A (Steps 2, 5, 7) and Remark 161.0 is confirmed, EXACT; A4 and C4 hold at every root, real or complex. The printed distances are numbers, for illustration only.
+NOT tested: the hand arguments of Steps 1 to 7 and the cited inputs 13A, 20.1, 42B, 8E, 69A'.
+ALL PASS
+
+# ---- stderr

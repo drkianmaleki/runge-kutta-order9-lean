@@ -1,0 +1,24 @@
+# compute-82-1.py  args=none  exit=0  timed_out=False  seconds=0.9  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS A1 K4(t,0) = 630 D(t), K(0) = 25, K(1) = 5
+PASS A2 K4(1,a) = K(1-a)
+PASS A3 U(1) = 0
+PASS A4 int U t^k = a^k - eps[k=0], k = 0..4
+PASS A5 U(0) = K(a) - 5K(1-a) and B*U(0) = -eps
+PASS A6 gcd(D(t), D(1-t)) = 1
+PASS B1 the seven values n*Pi7'(n)*mass_n lie on one quadratic p
+PASS B2 p(0) = Pi7(0)*(eps + beta_0 U(0))
+PASS C0 eliminant in u is not identically zero
+eliminant: 4704*u**6 - 10584*u**5 + 9212*u**4 - 3990*u**3 + 910*u**2 - 105*u + 5
+node set: u = 0.2981788501275464929162156  N, n_4 = 0.8645781440989760023355398 0.0802245940240845627484653
+   weights: ['0.0178260774847', '0.274533925397', '0.302520287243', '0.216208787629', '0.150157121697', '0.0387538005494']  exactness residual: 9.2225e-55
+   (I) N=N1: -0.000642364840476  (I) N=N2: 0.000668608046058  (II): 0.0876167493408  (B1) beta_0 - B(u): 3.61547284912e-51
+node set: u = 0.809039266804019823158848  N, n_4 = 0.474634616116788626713423 0.1604268767754988786888845
+   weights: ['0.0460189858196', '0.29070595625', '-1.64470434848e-5', '0.350233498835', '0.255435605988', '0.0576224001513']  exactness residual: 4.808e-54
+   (I) N=N1: -1.92835293032  (I) N=N2: -0.317978413432  (II): 0.0121978045703  (B1) beta_0 - B(u): -7.82981035152e-52
+RESULT: admissible node sets: 2 ; passing (I) or (II) alone: 0 ; passing (I) or (II) and (B1): 0
+PASS C1 every listed node set is a rule exact to degree 8 (no degenerate case)
+PASS C2 no admissible node set passes [(I) or (II)] together with (B1)
+ALL PASS
+
+# ---- stderr

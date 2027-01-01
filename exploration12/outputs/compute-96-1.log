@@ -1,0 +1,50 @@
+# compute-96-1.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS expression counts for degrees 0..6 are 1, 1, 2, 4, 9, 20, 48
+PASS k=1 j=1 t=3 s=6 seed=1: rho has top t and kills E_k; B explicit, B1 = c, column t of B zero
+PASS k=1 j=1 t=3 s=6 seed=1: b_t = 0, tail nonzero, r.u = 0 for all 1 context rows of degree <= 0
+PASS k=1 j=1 t=3 s=6 seed=1: b.phi^B = b.phi for all expressions of degree <= 3 (2 change as vectors)
+PASS k=1 j=1 t=3 s=6 seed=1: deleting stage t leaves every b.phi of degree <= 3 unchanged
+INFO k=1 j=1 t=3 s=6 seed=1: at degree 4, 4 pairings differ (bound sharp if > 0)
+INFO k=1 j=1 t=3 s=6 seed=1: control with a random tail, 2 pairings differ (conditions needed if > 0)
+PASS k=1 j=2 t=3 s=8 seed=1: rho has top t and kills E_k; B explicit, B1 = c, column t of B zero
+PASS k=1 j=2 t=3 s=8 seed=1: b_t = 0, tail nonzero, r.u = 0 for all 3 context rows of degree <= 1
+PASS k=1 j=2 t=3 s=8 seed=1: b.phi^B = b.phi for all expressions of degree <= 4 (8 change as vectors)
+PASS k=1 j=2 t=3 s=8 seed=1: deleting stage t leaves every b.phi of degree <= 4 unchanged
+INFO k=1 j=2 t=3 s=8 seed=1: at degree 5, 10 pairings differ (bound sharp if > 0)
+INFO k=1 j=2 t=3 s=8 seed=1: control with a random tail, 8 pairings differ (conditions needed if > 0)
+PASS k=2 j=2 t=5 s=10 seed=1: rho has top t and kills E_k; B explicit, B1 = c, column t of B zero
+PASS k=2 j=2 t=5 s=10 seed=1: b_t = 0, tail nonzero, r.u = 0 for all 3 context rows of degree <= 1
+PASS k=2 j=2 t=5 s=10 seed=1: b.phi^B = b.phi for all expressions of degree <= 5 (17 change as vectors)
+PASS k=2 j=2 t=5 s=10 seed=1: deleting stage t leaves every b.phi of degree <= 5 unchanged
+INFO k=2 j=2 t=5 s=10 seed=1: at degree 6, 20 pairings differ (bound sharp if > 0)
+INFO k=2 j=2 t=5 s=10 seed=1: control with a random tail, 17 pairings differ (conditions needed if > 0)
+PASS k=1 j=3 t=3 s=13 seed=1: rho has top t and kills E_k; B explicit, B1 = c, column t of B zero
+PASS k=1 j=3 t=3 s=13 seed=1: b_t = 0, tail nonzero, r.u = 0 for all 8 context rows of degree <= 2
+PASS k=1 j=3 t=3 s=13 seed=1: b.phi^B = b.phi for all expressions of degree <= 5 (25 change as vectors)
+PASS k=1 j=3 t=3 s=13 seed=1: deleting stage t leaves every b.phi of degree <= 5 unchanged
+INFO k=1 j=3 t=3 s=13 seed=1: at degree 6, 25 pairings differ (bound sharp if > 0)
+INFO k=1 j=3 t=3 s=13 seed=1: control with a random tail, 25 pairings differ (conditions needed if > 0)
+PASS k=1 j=3 t=3 s=13 seed=2: rho has top t and kills E_k; B explicit, B1 = c, column t of B zero
+PASS k=1 j=3 t=3 s=13 seed=2: b_t = 0, tail nonzero, r.u = 0 for all 8 context rows of degree <= 2
+PASS k=1 j=3 t=3 s=13 seed=2: b.phi^B = b.phi for all expressions of degree <= 5 (25 change as vectors)
+PASS k=1 j=3 t=3 s=13 seed=2: deleting stage t leaves every b.phi of degree <= 5 unchanged
+INFO k=1 j=3 t=3 s=13 seed=2: at degree 6, 25 pairings differ (bound sharp if > 0)
+INFO k=1 j=3 t=3 s=13 seed=2: control with a random tail, 25 pairings differ (conditions needed if > 0)
+PASS k=2 j=3 t=5 s=15 seed=1: rho has top t and kills E_k; B explicit, B1 = c, column t of B zero
+PASS k=2 j=3 t=5 s=15 seed=1: b_t = 0, tail nonzero, r.u = 0 for all 8 context rows of degree <= 2
+PASS k=2 j=3 t=5 s=15 seed=1: b.phi^B = b.phi for all expressions of degree <= 6 (54 change as vectors)
+PASS k=2 j=3 t=5 s=15 seed=1: deleting stage t leaves every b.phi of degree <= 6 unchanged
+INFO k=2 j=3 t=5 s=15 seed=1: at degree 7, 52 pairings differ (bound sharp if > 0)
+INFO k=2 j=3 t=5 s=15 seed=1: control with a random tail, 54 pairings differ (conditions needed if > 0)
+PASS k=2 j=3 t=5 s=15 seed=2: rho has top t and kills E_k; B explicit, B1 = c, column t of B zero
+PASS k=2 j=3 t=5 s=15 seed=2: b_t = 0, tail nonzero, r.u = 0 for all 8 context rows of degree <= 2
+PASS k=2 j=3 t=5 s=15 seed=2: b.phi^B = b.phi for all expressions of degree <= 6 (54 change as vectors)
+PASS k=2 j=3 t=5 s=15 seed=2: deleting stage t leaves every b.phi of degree <= 6 unchanged
+INFO k=2 j=3 t=5 s=15 seed=2: at degree 7, 52 pairings differ (bound sharp if > 0)
+INFO k=2 j=3 t=5 s=15 seed=2: control with a random tail, 54 pairings differ (conditions needed if > 0)
+PASS all seven blocks were actually run
+blocks run: 7 (exact rational arithmetic throughout)
+ALL PASS
+
+# ---- stderr

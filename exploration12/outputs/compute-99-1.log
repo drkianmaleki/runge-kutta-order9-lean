@@ -1,0 +1,12 @@
+# compute-99-1.py  args=none  exit=0  timed_out=False  seconds=0.4  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS Y1 int_v^1 phi_1 = (1-v)^2 (w-v)/3
+PASS Y2 Delta_2(9) = b11 a119 (w-1) + b9 (1-v)^2/2; nu_1(9) = b11 a119 (1-w)^2/3 - b9 (1-v)^2 (w-v)/3
+PASS Y3 (R9) and (R9') are the stage-9 entries of (c-w)Delta_2 = theta' nu_1 and Delta_2 A = (3/2) nu_1
+PASS Y4 Delta_2(9) = 0 and nu_1(9) = 0 force b9 (1-v)^2 (1+2v-3w)/6 = 0
+PASS Y5 five distinct nodes: rows killing P_3 are the line 1/Pi'; sum Q/Pi' = 0 for cubics, = 1 for t^4
+PASS Y6 five stages on four node values: rows killing P_3 are the pair difference (all node sums zero)
+VERDICT: all checks exact; this script checks algebra only and decides no leaf.
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,45 @@
+# compute-57-1.py  args=none  exit=0  timed_out=False  seconds=4.0  limit=165  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  (R_9): p*delta_w1 + q*I_w1 - I_w2 - r*lead = 0 on Q
+PASS  alpha = p/(q (w2-w1)) and theta = r/(q (w2-w1))
+det(stage 8 off T) = -(v - 1)**2*(v - w1)*(v - w2)**2*(w1 - 1)**2*(w1 - w2)*(w2 - 1)/(4*(3*w1 - 2*w2 - 1))
+PASS  det = (v-w1)(v-w2)^2 * (factors nonzero for distinct nodes, 2Y != 3W)
+PASS  the omega-equation fixes one node v*
+PASS  v* - w1 = (W-2Y)(2Y-3W)/(3(Y-W))
+K-minor at v* = -(w1 - 1)*(w2 - 1)**2*(2*w1 - w2 - 1)/3
+PASS  K-minor = (2 w1 - w2 - 1) * nonvanishing factors, i.e. Y = 2W
+PASS  at Y = 2W: v* = w2
+PASS  at Y = 2W: alpha = 1, q = -4, p = 4W, theta = W^3/4
+PASS  (Qd) family: the member s = 2 is symmetric (Lobatto)
+eliminant in w1: (w1 - 1)*(4704*w1**6 - 17640*w1**5 + 26852*w1**4 - 21098*w1**3 + 8932*w1**2 - 1897*w1 + 152)/588
+PASS  eliminant is not identically zero
+real roots w1 (other than 1): [0.190960733195980, 0.701821149872453]
+PASS  w1 = 0.190960733196: 0.190960733196 is a root of Pi_4
+PASS  w1 = 0.190960733196: -0.618078533608 is a root of Pi_4
+PASS  nodes ['0.1909607332', '-0.6180785336', '0.8395731232', '0.5253653839']: rule exact to degree 8
+PASS     sigma*k_7 = beta_3 V^2 (2W - V)/W^3
+   nodes w1..w4 = ['0.19096073319598', '-0.61807853360804', '0.839573123224501', '0.525365383883211']
+   weights b1, beta1..4, b12 = ['0.05762240015', '0.2907059562', '-1.644704348e-5', '0.255435606', '0.3502334988', '0.04601898582']
+   tests T0..T3 = ['-0.00732934975002', '0.0250007960754', '0.0131345528275', '0.00690043938838']
+PASS  nodes ['0.1909607332', '-0.6180785336', '0.5253653839', '0.8395731232']: rule exact to degree 8
+PASS     sigma*k_7 = beta_3 V^2 (2W - V)/W^3
+   nodes w1..w4 = ['0.19096073319598', '-0.61807853360804', '0.525365383883211', '0.839573123224501']
+   weights b1, beta1..4, b12 = ['0.05762240015', '0.2907059562', '-1.644704348e-5', '0.3502334988', '0.255435606', '0.04601898582']
+   tests T0..T3 = ['0.0161782737595', '0.00417140973631', '0.00350220350057', '0.00294035593114']
+PASS  w1 = 0.701821149872: 0.701821149872 is a root of Pi_4
+PASS  w1 = 0.701821149872: 0.403642299745 is a root of Pi_4
+PASS  nodes ['0.7018211499', '0.4036422997', '0.919775406', '0.1354218559']: rule exact to degree 8
+PASS     sigma*k_7 = beta_3 V^2 (2W - V)/W^3
+   nodes w1..w4 = ['0.701821149872454', '0.403642299744907', '0.919775405975915', '0.135421855901024']
+   weights b1, beta1..4, b12 = ['0.03875380055', '0.2745339254', '0.3025202872', '0.1501571217', '0.2162087876', '0.01782607748']
+   tests T0..T3 = ['0.00159072878236', '0.0161045194903', '0.00218090391777', '0.000295342056086']
+PASS  nodes ['0.7018211499', '0.4036422997', '0.1354218559', '0.919775406']: rule exact to degree 8
+PASS     sigma*k_7 = beta_3 V^2 (2W - V)/W^3
+   nodes w1..w4 = ['0.701821149872454', '0.403642299744907', '0.135421855901024', '0.919775405975915']
+   weights b1, beta1..4, b12 = ['0.03875380055', '0.2745339254', '0.3025202872', '0.2162087876', '0.1501571217', '0.01782607748']
+   tests T0..T3 = ['-0.138369140083', '0.00306588764018', '0.00281992804893', '0.00259370046602']
+admissible node sets: 4, survivors: 0
+PASS  no admissible node set passes T0..T3 (sub-leaf |T| = 5, m = 5 empty)
+ALL PASS
+
+# ---- stderr

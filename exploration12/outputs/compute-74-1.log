@@ -1,0 +1,21 @@
+# compute-74-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS C1 case I: remaining equation is (1-rho) b2 G^3/6 = 0
+PASS C2 column P: residual = bP W^2 (3G - 2W)/6, hence G = 2W/3
+PASS C3 sigma = 3 bP W/4
+PASS C4 A3 = (5/6)(1-rho) b2 G and AP = -(2/9)(1-rho) b2 G
+PASS C5 N'_P = -(3/32) bP W G^3 (nonzero)
+PASS C6 omega = -8 theta_3 / G^3
+PASS C7 alpha' = -2G at lam = 0
+PASS C8 eigen relation at t2: right side = (4/3)(1-rho) b2 G theta_3, independent of lam
+PASS C9 case II: gap = -(1/2)(1-rho) b2 G theta_3 (5/6 against 4/3)
+PASS P1 G~(s) = G(s) - bh H k has mu-coefficient a1 with a1 q3 = -G^2/2
+PASS P2 G~(s^2) = G(s^2) - bh H^2 k has mu-coefficient a2 with a2 q3 = -G^3/3
+PASS P3 x is nonzero exactly when G is nonzero: x = G^2/(2 bh q3 H)
+PASS T1 difference system: residual = const * thh (1-rho) G^2 (2G-3H)^2 / H^3, const != 0
+PASS T2 collinearity determinant = const * g^2 (2g-3)^2, const != 0
+PASS T3 (2a): N'_{p1} = -(3/32) b W1 H^3 and omega = -8 thh/H^3
+PASS I1 delta_W, J_W, J_Y independent on s*P_2: det = const W^4 Y^2 (Y-W)^2, const != 0
+ALL PASS
+
+# ---- stderr

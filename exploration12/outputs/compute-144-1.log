@@ -1,0 +1,13 @@
+# compute-144-1.py  args=none  exit=0  timed_out=False  seconds=0.7  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 H_0 = int s pi; H_0 - t Z_0 = -J_3; H_0(2u) = -4u^5/15; J_3(2u) = 4u^5/15; (t-2u) | K  [0s]
+PASS A2 (144.2c) 60 D(2u) Omega = -t K;  (t-lam) Z_0 - Omega = t (t-2u) T_lam(t)/(60 D(2u))  [0s]
+PASS A3 off T: A v3 = Z_0(c) + alpha_1 (c-2u) eta, alpha_1 = ux/2; (G1): Z_0(u)/(alpha_1 u) = eta_3  [0s]
+PASS B1 Res_y(G, K~) = const * (126 D(2u))^k * P_12, P_12 irreducible of degree 12  [0s]
+PASS B2 ending (E), b_1 != 0: at no root of P_12 (real or complex) is there y, n with G(u,y) = 0, K~(u,y) = 0, n another twin, T_y(n) = 0  [0s]
+PASS B3 ending (E), b_1 = 0: no two distinct right-Radau nodes 2u, y have K~(u,y) = 0  [0s]
+PASS B4 (r2): gcd(G(u,u), G(u,(3u-1)/2)) = 1; Res(D(t), D(3t/2)) != 0  [0s]
+VERDICT: every part is exact. A1-A3: identities of Lemma 144.2 and of pattern (G1). B1-B3: ending (E) at every root of P_12 (b_1 != 0) and on right-Radau nodes (b_1 = 0); B2 tests a stronger statement than EF B2, so a FAIL of B2 alone is inconclusive and EF B1, B2 remain the certificate. B4: (r2). Not tested: the frame (Fr) (Theorem 131A), Lemma 144.1, the hand arguments of 144.2, 144.3 and the pattern list of 131B.
+ALL PASS
+
+# ---- stderr

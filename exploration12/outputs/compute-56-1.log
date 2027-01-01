@@ -1,0 +1,42 @@
+# compute-56-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=165  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+det(delta_w, I_w, I_y) on Q = -(-w + y)**2*(w - 1)**4*(y - 1)**2/24
+PASS  det = const*(1-w)^4 (1-y)^2 (y-w)^2, const != 0
+PASS  det(delta_w, I_w, lead) = const*(1-w)^4, const != 0
+PASS  I_w((t-1)(t-w)) = -(1-w)^3/6
+PASS  I_y(t-1) = -(1-y)^2/2
+PASS  column 9 is solvable when y2 = (3 y1 - 1)/2
+PASS  columns 8+10+11 are solvable
+PASS  a_{11,9} = 9 b9 (1-y1)/(8 b11)
+PASS  theta_9 vartheta_0 = 9 b9 (1-y1)^4/64
+PASS  a_{11,8}+a_{11,10} = 5(1-y1)/6 from the columns
+PASS  theta_11 vartheta_0 = b11 (1-y1)^4/6
+columns minus rows = y1/2 - 1/2
+PASS  row value is 4(1-y1)/3, gap = -(1-y1)/2 != 0
+PASS  (S-b) seed 1: synthetic tableau is strictly lower triangular
+PASS  (S-b) seed 1: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+PASS  (S-c) seed 1: synthetic tableau is strictly lower triangular
+PASS  (S-c) seed 1: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+PASS  (S-a) seed 1: synthetic tableau is strictly lower triangular
+PASS  (S-a) seed 1: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+PASS  z=4-like seed 1: synthetic tableau is strictly lower triangular
+PASS  z=4-like seed 1: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+PASS  (S-b) seed 2: synthetic tableau is strictly lower triangular
+PASS  (S-b) seed 2: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+PASS  (S-c) seed 2: synthetic tableau is strictly lower triangular
+PASS  (S-c) seed 2: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+PASS  (S-a) seed 2: synthetic tableau is strictly lower triangular
+PASS  (S-a) seed 2: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+PASS  z=4-like seed 2: synthetic tableau is strictly lower triangular
+PASS  z=4-like seed 2: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+PASS  (S-b) seed 3: synthetic tableau is strictly lower triangular
+PASS  (S-b) seed 3: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+PASS  (S-c) seed 3: synthetic tableau is strictly lower triangular
+PASS  (S-c) seed 3: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+PASS  (S-a) seed 3: synthetic tableau is strictly lower triangular
+PASS  (S-a) seed 3: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+PASS  z=4-like seed 3: synthetic tableau is strictly lower triangular
+PASS  z=4-like seed 3: fold(Delta_phi)(K) equals the folded column formula, all classes, 3 cubics
+ALL PASS
+
+# ---- stderr

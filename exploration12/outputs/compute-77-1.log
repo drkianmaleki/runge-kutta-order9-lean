@@ -1,0 +1,18 @@
+# compute-77-1.py  args=none  exit=0  timed_out=False  seconds=0.7  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS A1 row 5: (2u-w)(2Y-w^2) = 0
+PASS A2 branch Y = w^2/2: level 4 gives -(w^2/4)(w-u)(w-2u)
+PASS A3 at w = 2u level 4 holds for every Y; a_54 = u/3 + Y/(6u)
+PASS A4 row 6: Y_6 = P(y) = -y^2(y-2u)/(2u)
+PASS A5 c_6 = u copies row 3; c_6 = 0 is a zero row
+PASS B1 case 1: UW Pi'(u) - uN Pi'(N) = -u(1-N)(N-u) * wf1
+PASS B2 case 2: y(y-2u)(U-W) - U(U-2W)(y-u) = -(y-u) * wf2
+  C1 case 1 (u{3,7}, 2u{4,5}, N{6,10}, 2N-1{8,9}): degrees of the resultants [8, 8, 8] ; degree of their gcd 0
+  C1 case 1 (u{3,7}, 2u{4,5}, N{6,10}, 2N-1{8,9}): admissible solutions of (Qd) + weight-free test: 0 ; survivors of the weighted test: 0
+PASS C1 case 1 (u{3,7}, 2u{4,5}, N{6,10}, 2N-1{8,9}): no admissible node set satisfies (Qd), the weight-free test and the weighted test
+  C2 case 2 (u{3,10}, 2u{4,5}, y{6,7}, 2u-1{8,9}): degrees of the resultants [7, 7, 7] ; degree of their gcd 0
+  C2 case 2 (u{3,10}, 2u{4,5}, y{6,7}, 2u-1{8,9}): admissible solutions of (Qd) + weight-free test: 0 ; survivors of the weighted test: 0
+PASS C2 case 2 (u{3,10}, 2u{4,5}, y{6,7}, 2u-1{8,9}): no admissible node set satisfies (Qd), the weight-free test and the weighted test
+ALL PASS
+
+# ---- stderr

@@ -1,0 +1,42 @@
+# compute-63-1.py  args=none  exit=0  timed_out=False  seconds=0.9  limit=75  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS K_3(1,2u) = 120 C(u) (K_3 = reproducing kernel, weight t(1-t))
+PASS (t-tau) K_3(t,tau) is orthogonal to P_2 for the weight t(1-t)
+PASS interpretation of X(v) = A(Av + c v) - c Av is zero (monomials to degree 6)
+PASS Lemma 63.1(b) on a random explicit 12-stage tableau (m = 8, 5, 3)
+PASS pair equation: G(a) y D(y) - G(y) a D(a) = -(u y/30) * (38C's equation)
+--- pair 1 ---
+PASS pair 1: (u, y) reproduces Appendix 4 to 1e-12
+PASS pair 1: D(2u) != 0 and D(y) != 0
+PASS pair 1: (t - y) divides K_3(t, 2u)
+PASS pair 1: t(1-t)W orthogonal to P_2
+PASS pair 1: Xi_1 has degree <= 5 and vanishes at 0, u, a, y
+  e_1 = -0.057609052721416156027   c* = 3.32317006854381632529836417953
+PASS pair 1: e_1 != 0 (Xi_1 is not identically zero)
+PASS pair 1: c* agrees with Script BF to 1e-25
+  y - I_1/I_0 = 0.717274215244172
+PASS pair 1: int_0^1 (1-t) Xi_1 = I_1 - y I_0
+PASS pair 1: hand certificate, y != I_1/I_0
+PASS pair 1: Xi_2 has degree <= 6 and vanishes at 0, u, a, y, c*
+PASS pair 1: Xi_2 = r (t - c*) Xi_1, so c** = c* (BF's double root)
+  r = 1.0611307365459932845   r (1 + e_1) = 1.0
+  INFO pair 1: frame constant r = 1/(1+e_1) HOLDS
+--- pair 2 ---
+PASS pair 2: (u, y) reproduces Appendix 4 to 1e-12
+PASS pair 2: D(2u) != 0 and D(y) != 0
+PASS pair 2: (t - y) divides K_3(t, 2u)
+PASS pair 2: t(1-t)W orthogonal to P_2
+PASS pair 2: Xi_1 has degree <= 5 and vanishes at 0, u, a, y
+  e_1 = 0.7322805805505236946   c* = -0.106801668982179199108534739223
+PASS pair 2: e_1 != 0 (Xi_1 is not identically zero)
+PASS pair 2: c* agrees with Script BF to 1e-25
+  y - I_1/I_0 = 0.270158178983407
+PASS pair 2: int_0^1 (1-t) Xi_1 = I_1 - y I_0
+PASS pair 2: hand certificate, y != I_1/I_0
+PASS pair 2: Xi_2 has degree <= 6 and vanishes at 0, u, a, y, c*
+PASS pair 2: Xi_2 = r (t - c*) Xi_1, so c** = c* (BF's double root)
+  r = 0.57727368835491832177   r (1 + e_1) = 1.0
+  INFO pair 2: frame constant r = 1/(1+e_1) HOLDS
+ALL PASS
+
+# ---- stderr

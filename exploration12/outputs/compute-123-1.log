@@ -1,0 +1,33 @@
+# compute-123-1.py  args=none  exit=0  timed_out=False  seconds=1.2  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 K~(u,0) = -10u^3/63, K~(u,2u) = 20u^3 D(1-2u)
+PASS A2 t(t-2u)P_1 + (t-u)(t-lam)P_1 = P_3: det = const u^2 lam (lam-2u), const = -1
+PASS A3 residues: sum N(n_i)/(n_i(n_i-2u)Pi'(n_i)) = (N(0)/Pi(0) - N(2u)/Pi(2u))/(2u)
+PASS A4 second divided difference of Z_0/pi = -u^2/(4 prod(n_i-u))
+PASS A5 integrals of Lemma 123.1
+PASS A6 K_3(y,2u) = 60 G; K_3(1,2u) = 120 C(u); 104.2
+PASS A7 int P_4 (t-w)(t-1) = -(1/12) int t(1-t)^3 (t-u)(t-2u)(t-y)(t+1-2w)
+PASS B0 exact: no two distinct right-Radau nodes 2u, y with K~(u,y) = 0
+   kept factor degrees: [12]
+   u = 0.232705638291, y = 1.33618959076, twins ['0.156749024', '0.799784829'], weights ['0.04491', '0.345916', '-0.000231348', '0.249918', '0.296409', '0.063078'], degree-8 defect 1.04e-60
+      T_y(0.156749024) = 0.0019256052
+      T_y(0.799784829) = -0.005210469
+      (R9) c_9 = 0.156749024: terms 1.7978e-5, -3.3149e-6, sum 1.4663e-5
+      (R9) c_9 = 0.799784829: terms -3.5254e-5, -1.3961e-5, sum -4.9215e-5
+      (TM) w = 0.156749024: -0.000835341
+      (TM) w = 0.799784829: 0.000248879
+   u = 0.441617116132, y = 0.358927336424, twins ['0.118164473', '0.644170773'], weights ['0.0335552', '0.188254', '0.277972', '0.190208', '0.276905', '0.0331054'], degree-8 defect 2.72e-61
+      T_y(0.118164473) = -0.0025514686
+      T_y(0.644170773) = -0.0063190618
+      (R9) c_9 = 0.118164473: terms -2.3752e-5, 1.214e-5, sum -1.1612e-5
+      (R9) c_9 = 0.644170773: terms 6.5979e-5, 3.0086e-5, sum 9.6065e-5
+      (TM) w = 0.118164473: -0.00096605
+      (TM) w = 0.644170773: 0.000116774
+PASS B1 node sets found, each a six-node rule exact to degree 8
+PASS B2 ending (E): T_y(n) != 0 (expected +0.0019256, -0.0052105; -0.0025515, -0.0063191)
+PASS B3 (R9) fails in both orders (expected sums 1.47e-5, -4.92e-5; -1.16e-5, 9.61e-5)
+PASS B4 (TM) fails (expected -8.35e-4, 2.49e-4; -9.66e-4, 1.17e-4)
+VERDICT (leaf L-alpha3Z, M = 0, |Z'| = 4, dim W_4 = 1, Frame B): A and B0 exact; B1-B4 at 60 digits after an exact elimination. With ALL PASS, residual (BR1) is empty (Theorem 123A) and residual (BR2) is empty in shape {6,8} (Proposition 123B), given the hand proofs. Not decided here: (BR2) in shapes {5,6}, {6,7}; Frame C.
+ALL PASS
+
+# ---- stderr

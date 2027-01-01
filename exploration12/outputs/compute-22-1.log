@@ -1,0 +1,11 @@
+# compute-22-1.py  args=none  exit=0  timed_out=False  seconds=1.8  python 3.10.12
+# ---- stdout
+Part 1 OK: tau_4 = tau_r forces row 4 = row r
+Part 2 OK: 4 outside T and 5 in T force row 5 = row r
+Part 3 quotient: -1/24
+Part 3 OK
+Part 4 OK
+Part 5: (sum of weights) * (product of tau) = 1
+Part 5 OK
+
+# ---- stderr

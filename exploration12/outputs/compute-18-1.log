@@ -1,0 +1,25 @@
+# compute-18-1.py  args=none  exit=0  timed_out=False  seconds=1.2  python 3.10.12
+# ---- stdout
+Part 1 OK: t*D(t) orthogonal to cubics; D irreducible over Q: True
+Part 2 OK: -s**2*(s - 1)**2/4
+factor(H) = (-w + y)**2*(w - 1)*(x - y)*(y - 1)**2*(-3*w*x + w*y + 2*w + 4*x**2 - 2*x*y - 3*x + y)/24
+18.1(b): H / [(x-y)(w-y)^2(1-y)^2(1-w) h] = -1/24
+18.1(a) OK
+roots of D: ['0.1397598643', '0.4164095676', '0.7231569864', '0.9428958039']
+x = xi_1, y = xi_2: w* = 0.020596274, gap = 0.702561
+x = xi_1, y = xi_3: w* = -0.078073611, gap = 0.494483
+x = xi_1, y = xi_4: w* = -0.13400988, gap = 0.550419
+x = xi_2, y = xi_1: w* = 0.597706, gap = 0.125451
+x = xi_2, y = xi_3: w* = 0.29495531, gap = 0.155195
+x = xi_2, y = xi_4: w* = 0.2349971, gap = 0.0952372
+x = xi_3, y = xi_1: w* = -4.7128399, gap = 5.12925
+x = xi_3, y = xi_2: w* = 1.0670517, gap = 0.124156
+x = xi_3, y = xi_4: w* = 0.64450273, gap = 0.228093
+x = xi_4, y = xi_1: w* = 0.87632504, gap = 0.153168
+x = xi_4, y = xi_2: w* = 0.86997272, gap = 0.146816
+x = xi_4, y = xi_3: w* = 0.82399163, gap = 0.407582
+minimal gap: 0.095237234
+exact: degree of gcd(R2, D) = 0
+Part 4 OK: h != 0 at all 24 ordered triples of distinct Radau nodes
+
+# ---- stderr

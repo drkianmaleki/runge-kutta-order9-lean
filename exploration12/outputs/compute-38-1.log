@@ -1,0 +1,41 @@
+# compute-38-1.py  args=none  exit=0  timed_out=False  seconds=0.7  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  row 3 satisfies (S0)-(S4)
+PASS  row 4 satisfies (S0)-(S4)
+PASS  row 5 satisfies (S0)-(S4)
+PASS  (E1) = S3 - 3u S1 + 2u^2 S0
+PASS  (E2) = (5/4)S4 - u^2 S2 - (4u+c)S3 + (3u^2+3uc)S1 - 2u^2 c S0
+det (stage 6 at node 0): 2*u**5*(Y + 2*u**2)
+PASS  stage 6 at node 0: homogeneous system, det has only factors u, Y+2u^2
+det (stage 7 at node 0): -8*u**5*w6**2*(Y + 2*u**2)*(u - w6)*(2*u - w6)/5
+PASS  stage 7 at node 0: det has only factors u, Y+2u^2, w6, w6-u, w6-2u
+PASS  K3(1,2u) = 120 C(u)
+PASS  gcd(C(u), D(2u)) = 1
+PASS  C irreducible over Q
+PASS  R(y)P(y) - Gamma(y) = y^3 (3y^2 - 15uy + 20u^2)/(24u)
+PASS  x g formula at stage 5: Gamma(2u) + (-4u^2/3) Y = -2u^4/3 - 4u^2 Y/3
+PASS  R(2u) = -4u^2/3 (twin consistency)
+PASS  resultant in y of K3(y,2u) and (c) is not identically zero
+degree of the resultant in u: 30
+factor of degree 4, multiplicity 3, real roots 4
+factor of degree 6, multiplicity 1, real roots 0
+factor of degree 12, multiplicity 1, real roots 2
+candidates (u, y), with D(2u), K3(1,2u), third root n of F, admissible flag:
+  u = 0.069879932171890  y = 0.41640956763108  D(2u) = -1.43493e-42  K3(1,2u) = -2.65349  n = 0.0828374140398  admissible = False
+  u = 0.069879932171890  y = 0.72315698636188  D(2u) = -1.43493e-42  K3(1,2u) = -2.65349  n = 0.0892524591162  admissible = False
+  u = 0.069879932171890  y = 0.94289580388548  D(2u) = -1.43493e-42  K3(1,2u) = -2.65349  n = 0.0909912192672  admissible = False
+  u = 0.20820478381554  y = 0.13975986434378  D(2u) = -7.17465e-42  K3(1,2u) = 4.01681  n = 0.336669674581  admissible = False
+  u = 0.20820478381554  y = 0.72315698636188  D(2u) = -7.17465e-42  K3(1,2u) = 4.01681  n = -3.95537797138  admissible = False
+  u = 0.20820478381554  y = 0.94289580388548  D(2u) = -7.17465e-42  K3(1,2u) = 4.01681  n = 2.59680951004  admissible = False
+  u = 0.36157849318094  y = 0.13975986434378  D(2u) = -1.00445e-41  K3(1,2u) = -12.9426  n = 0.873033759978  admissible = False
+  u = 0.36157849318094  y = 0.41640956763108  D(2u) = -1.00445e-41  K3(1,2u) = -12.9426  n = 26.5895663972  admissible = False
+  u = 0.36157849318094  y = 0.94289580388548  D(2u) = -1.00445e-41  K3(1,2u) = -12.9426  n = 0.177462790202  admissible = False
+  u = 0.47144790194274  y = 0.13975986434378  D(2u) = -1.57842e-41  K3(1,2u) = 193.308  n = 0.681191989922  admissible = False
+  u = 0.47144790194274  y = 0.41640956763108  D(2u) = -1.57842e-41  K3(1,2u) = 193.308  n = 0.343352276747  admissible = False
+  u = 0.47144790194274  y = 0.72315698636188  D(2u) = -1.57842e-41  K3(1,2u) = 193.308  n = 0.114074365850  admissible = False
+  u = 0.23270563829124  y = 1.3361895907626  D(2u) = 0.00196388  K3(1,2u) = -7.33817  n = 2.63332220506  admissible = True
+  u = 0.44161711613154  y = 0.35892733642382  D(2u) = -0.00331470  K3(1,2u) = 108.044  n = 0.259557357653  admissible = True
+number of candidates: 14
+ALL PASS
+
+# ---- stderr

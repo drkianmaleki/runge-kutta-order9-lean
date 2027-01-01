@@ -1,0 +1,23 @@
+# compute-138-1.py  args=none  exit=0  timed_out=False  seconds=9.4  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 Z, Z1, ZZ are the integrals of W, tW, Z, and ZZ + Z1 = tZ
+PASS A2 link 138.1(e): Delta_3(k2) = b(1-y')^2 (1+2y'-3y1)/6 once Delta_2(k2) = 0
+PASS A3 control: e1(x) and e2(x, 3x/4) vanish at sigma = 6x/5, pi = 3x^2/10 (137.1(c))
+    Det3 / (q D(p) (p-q)^2 Upsilon) = 1/1440  (hand value 1/1440)
+PASS A4 Det3 is a nonzero constant times q D(p) (p-q)^2 Upsilon(p,q); DetI not identically zero
+    Delta_L factors: [(7938*g**6 - 27783*g**5 + 39438*g**4 - 28917*g**3 + 11473*g**2 - 2310*g + 181, 1)]
+    core of Delta_L: 7938*g**6 - 27783*g**5 + 39438*g**4 - 28917*g**3 + 11473*g**2 - 2310*g + 181
+    INFO core equals the sextic of BD/BG up to a constant: True
+PASS B1 core has positive degree; minor and discriminant of the node quadratic are coprime to it
+PASS D1 EXACT: DetI(xa,xb)*DetI(xb,xa) != 0 at every root of core (case (I) of L-K; L-L2)
+PASS D2 EXACT: Det3 != 0 on (xa,xb) in both orders ((II), i = 8, 9)
+PASS D3 EXACT: Det3(x,y1) != 0 and Det3(y1,x) != 0 for x = xa, xb ((II), i = 6, 7)
+    cubic m: t**3 - 469*t**2/300 + 71*t/100 - 181/2100
+PASS E1 the cubic m is unique and has three roots in (0,1)
+PASS E2 EXACT: no ordered pair of distinct roots of m has Det3 = 0 ((II), i = 1)
+    y1 = 0.210873912008, y' = -0.183689131987, extra nodes [0.543445721399835, 0.846551476320470]
+    y1 = 0.429400422121, y' = 0.144100633181, extra nodes [0.746088166138175, 0.981327497527038]
+VERDICT: A exact identities; D1-D3 exact gcd certificates at every root of the core of Delta_L, real or complex; E2 exact at every root of m. Not tested: Lemmas 138.1, 138.2, Theorem 138A and the frames they use (136A, 136B, 137.1, 130.0, the m = 2 frame of sessions 21, 22A).
+ALL PASS
+
+# ---- stderr

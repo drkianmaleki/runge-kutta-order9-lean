@@ -1,0 +1,17 @@
+# compute-92-1.py  args=none  exit=0  timed_out=False  seconds=0.8  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)
+# ---- stdout
+PASS A1 Uh_s(1) = 0, Uh_0 = 0, int t^(k+1) Uh_s = s^(k+1) for k = 0..3
+PASS A2 Theta_0 vanishes at 0, u, 2u
+PASS A3 H = Theta_0/(t(t-u)(t-2u)) is a quadratic in t
+PASS A4 (6) holds at stage 3 and on stages 4, 5 for every Y and every lambda_1
+PASS A5 (6) - 3u(4) + 2u^2(2) has right side G_1 + nu t D + (t-2u) lambda Y
+PASS A6 N(t) = rho(rho-2u)H(t) - H(rho)t(t-2u) = rho(rho-2u) theta (t-rho)(t-r)
+PASS B0 trivial factors u, (y-1) of (S1) and (y-2u) of (Sd) removed exactly
+    degree in u of Res_y(S1, Sd): -oo
+    Res_y(S1, Sd) vanishes identically: common component, inspect by hand
+    real pairs (u, rho) with S1 = Sd = 0, rho not in {0, u, 2u, 1}: 0
+FAIL B1 (Z12-7) with rho = c_6 or c_7: no admissible real pair satisfies (S3) and (S4)
+RESULT: (Z12-7) with rho = c_6 or c_7 NOT decided: survivors 0 ; undecided 1
+SOME FAIL
+
+# ---- stderr

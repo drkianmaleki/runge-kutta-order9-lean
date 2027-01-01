@@ -1,0 +1,30 @@
+# compute-55-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=165  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  int_{y2}^1 (t-1)(t-y1) = (1-y2)^2 (2(1-y2) - 3(1-y1))/6
+PASS  int_{y1}^1 (t-1)(t-y1) = -(1-y1)^3/6
+PASS  Delta_2(11)/b_11 = (1-y1)^2/2
+PASS  Delta_3(11)/b_11 = (1-y1)^2 (2+y1)/3
+PASS  kappa_4: int K t^k = delta_{k0} (k <= 4), K(1) = 5
+PASS  int K t^5 != 0
+PASS  (Qd) leaves a one-parameter family of quartics
+PASS  the family is linear in e1
+PASS  (y1 - 1) divides the eliminant
+eliminant/(y1-1) = (7938*y1**6 - 27783*y1**5 + 39438*y1**4 - 28917*y1**3 + 11473*y1**2 - 2310*y1 + 181)/4704
+degree: 6
+number of real roots y1: 2
+PASS  y1 = 0.210873912008: y1 and (3y1-1)/2 are roots of Pi_4
+  interior nodes: ['-0.18368913198734749083', '0.21087391200843500612', '0.54344572139983524605', '0.84655147632046973816']
+PASS    rule on these six nodes is exact to degree 8
+  nodes  : ['0.0', '-0.183689131987347', '0.210873912008435', '0.543445721399835', '0.84655147632047', '1.0']
+  weights: ['0.0722681222622826', '-0.00179048971120239', '0.299919282971372', '0.34082948610162', '0.244837613368261', '0.0439359850076672']
+  ADMISSIBLE: y1 = 0.21087391200843500612, y2 = -0.18368913198734749083
+PASS  y1 = 0.429400422121: y1 and (3y1-1)/2 are roots of Pi_4
+  interior nodes: ['0.1441006331813707706', '0.42940042212091384707', '0.7460881661381746969', '0.98132749752703825746']
+PASS    rule on these six nodes is exact to degree 8
+  nodes  : ['0.0', '0.144100633181371', '0.429400422120914', '0.746088166138175', '0.981327497527038', '1.0']
+  weights: ['0.0412407487624132', '0.230043665004568', '0.321651996405336', '0.29103623191664', '0.237407240241094', '-0.12137988233005']
+  ADMISSIBLE: y1 = 0.42940042212091384707, y2 = 0.1441006331813707706
+RESULT: 2 admissible node sets with y2 = (3 y1 - 1)/2
+ALL PASS
+
+# ---- stderr

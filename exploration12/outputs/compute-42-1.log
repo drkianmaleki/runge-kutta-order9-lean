@@ -1,0 +1,39 @@
+# compute-42-1.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  G2 = (1-x)^2/2
+PASS  G3 = (1-x)^2(2+x)/3
+PASS  G4 = (1-x)^2(3+2x+x^2)/4
+PASS  alpha = G3(lam)/G2(lam)
+PASS  u3 - alpha*u2 = (lam-1)^2/3
+PASS  41B(c): Delta_3(k1)/b = (1-y)^2(1+2y-3lam)/6
+PASS  41B(c): Delta_4(k1)/b = (1-y)^2(1-lam)^2/16 at y = (3lam-1)/2
+PASS  (T): Delta_r - Delta_1 = b(C^(r-1)-I)A - b*G_r(c), r = 2,3,4
+PASS  RK4: D(1) holds and Delta_2 = (0,-1/24,1/24,0)
+PASS  RK4: Delta_2 A = (-1/48,1/48,0,0), not dead
+PASS  Lemma 42.1, pattern k-L-O, seed 1: full system has no solution
+PASS  control, pattern k-L-O, seed 1: solvable without (Delta_2 A)_k = 0
+PASS  Lemma 42.1, pattern k-L-O, seed 2: full system has no solution
+PASS  control, pattern k-L-O, seed 2: solvable without (Delta_2 A)_k = 0
+PASS  Lemma 42.1, pattern k-L-L-O, seed 1: full system has no solution
+PASS  control, pattern k-L-L-O, seed 1: solvable without (Delta_2 A)_k = 0
+PASS  Lemma 42.1, pattern k-L-L-O, seed 2: full system has no solution
+PASS  control, pattern k-L-L-O, seed 2: solvable without (Delta_2 A)_k = 0
+PASS  Lemma 42.1, pattern k-L-G-L-O, seed 1: full system has no solution
+PASS  control, pattern k-L-G-L-O, seed 1: solvable without (Delta_2 A)_k = 0
+PASS  Lemma 42.1, pattern k-L-G-L-O, seed 2: full system has no solution
+PASS  control, pattern k-L-G-L-O, seed 2: solvable without (Delta_2 A)_k = 0
+PASS  Lemma 42.1, pattern k-L-O-L-O, seed 1: full system has no solution
+PASS  control, pattern k-L-O-L-O, seed 1: solvable without (Delta_2 A)_k = 0
+PASS  Lemma 42.1, pattern k-L-O-L-O, seed 2: full system has no solution
+PASS  control, pattern k-L-O-L-O, seed 2: solvable without (Delta_2 A)_k = 0
+PASS  Lemma 42.1, pattern k-L-L-L-O-O, seed 1: full system has no solution
+PASS  control, pattern k-L-L-L-O-O, seed 1: solvable without (Delta_2 A)_k = 0
+PASS  Lemma 42.1, pattern k-L-L-L-O-O, seed 2: full system has no solution
+PASS  control, pattern k-L-L-L-O-O, seed 2: solvable without (Delta_2 A)_k = 0
+PASS  Lemma 42.1, pattern k-L0-L-G-L-O, seed 1: full system has no solution
+PASS  control, pattern k-L0-L-G-L-O, seed 1: solvable without (Delta_2 A)_k = 0
+PASS  Lemma 42.1, pattern k-L0-L-G-L-O, seed 2: full system has no solution
+PASS  control, pattern k-L0-L-G-L-O, seed 2: solvable without (Delta_2 A)_k = 0
+ALL PASS
+
+# ---- stderr

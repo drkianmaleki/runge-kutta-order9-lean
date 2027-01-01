@@ -1,0 +1,5037 @@
+{
+ "programs": [
+  {
+   "program": "compute-1-1",
+   "session": 1,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 10:41",
+   "lines": 20,
+   "bytes": 1001,
+   "sha256": "f8c86604c462def8a74fe5608f469fc1a26075f78ee7d7d1f48e0e2a4ee5ffbf",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 6,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "all exact checks passed",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-1-2",
+   "session": 1,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 10:41",
+   "lines": 25,
+   "bytes": 1788,
+   "sha256": "8a7048b59dfff88b91b249481619a2304b5f1ebac7780aaa829b8bce814de1ae",
+   "libraries": [
+    "numpy"
+   ],
+   "input": "tableau-file",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.2,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 9,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "K5  Aq in span(q,cq) on J      rel.resid 0.30349027658561256 (expected NOT small at 13 stages)",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-2-1",
+   "session": 2,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 10:55",
+   "lines": 60,
+   "bytes": 3245,
+   "sha256": "ed774b4f25269438cadef0d62858af5f4bf37fe5a539019d29e45b9eb3693e4d",
+   "libraries": [
+    "mpmath"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.1,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 3,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "d2 scale 2.17e+11 ['9.2e-46', '1.4e-48', '2.6e-45', '6.0e-48', '8.9e-46', '9.1e-42', '1.5e-40']",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-2-2",
+   "session": 2,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 10:55",
+   "lines": 31,
+   "bytes": 1848,
+   "sha256": "dda5010f18391ba992a109be5dc68480a5585c08f8c05b61730e42e19bdd4336",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": null,
+    "timed_out": true,
+    "seconds": null,
+    "where": "",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 3,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "eq1 - (2 c3/3) eq0 == 0: True",
+    "error": "",
+    "partial": true,
+    "verdict": "not finished",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-3-1",
+   "session": 3,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 11:14",
+   "lines": 41,
+   "bytes": 2236,
+   "sha256": "19f7ed22c917d186eca3cea902c872c7a17599961a169873415d49a1d7d45101",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.0,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 11,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "ranks (coefficients, augmented): 3 4 (expected 3 4)",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-3-2",
+   "session": 3,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 11:14",
+   "lines": 13,
+   "bytes": 920,
+   "sha256": "97c56d609ffb7f3e6ecd5c7e06b8d426809b8b2cb9f9218b6527b32697665a56",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 4,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "(b) remainder mod D(xi): 0",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-4-1",
+   "session": 4,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 11:24",
+   "lines": 77,
+   "bytes": 4443,
+   "sha256": "9617df42bf332545bda3cbbfed4657abfecbc20bf4168fa0175f6b38e605c490",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.4,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 30,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "c6 = 2u: {a63: -4*(a62*x - u**2)/(3*u), a64: (a62*x + 2*u**2)/(6*u), a65: 0}",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-5-1",
+   "session": 5,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 11:38",
+   "lines": 70,
+   "bytes": 3181,
+   "sha256": "a578267c4a2d7d130815e5095aa7272cddb3c747af8c4ab088664d9e5e50cdbe",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 2.2,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 20,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "U(t; al) = -60*al*(t - 1)*(588*al**3*t**3 - 882*al**3*t**2 + 378*al**3*t - 42*al**3 - 882*al**2*t**3 + 1358*al**2*t**2 - 602*al**2*t + 70*al**2 + 378*al*t**3 - 602*al*t**2 + 280*al*t - 35*al - 42*t**3 + 70*t**2 - 35*t + 5)",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-5-2",
+   "session": 5,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 11:38",
+   "lines": 10,
+   "bytes": 533,
+   "sha256": "648e4fa84d1192361ff3e7e795f67e0132c986ee2804e3390782975d74ad5418",
+   "libraries": [
+    "numpy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.1,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 0,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-6-1",
+   "session": 6,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 11:54",
+   "lines": 26,
+   "bytes": 1266,
+   "sha256": "f6dd89a4256498492b2f010d165ccd7a633ff16b0fc778b44d89451a043878f4",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.8,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 6,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "U(0) = -60*tau*(42*tau**3 - 70*tau**2 + 35*tau - 5) | U(tau) = -60*tau*(tau - 1)*(588*tau**6 - 1764*tau**5 + 2114*tau**4 - 1288*tau**3 + 420*tau**2 - 70*tau + 5)",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-6-2",
+   "session": 6,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 11:54",
+   "lines": 69,
+   "bytes": 3366,
+   "sha256": "4e911aa34103695ed8ec707678b3f337db75cac0d93e61402741b03cc3fd8f56",
+   "libraries": [
+    "mpmath"
+   ],
+   "input": "none",
+   "december": {
+    "exit": null,
+    "timed_out": true,
+    "seconds": null,
+    "where": "",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 38,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "S0 seed 3 : no root found in 300 tries",
+    "error": "",
+    "partial": true,
+    "verdict": "not finished",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-7-1",
+   "session": 7,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 12:05",
+   "lines": 89,
+   "bytes": 4860,
+   "sha256": "4451c2d6c291bff0ce531546d630e7055a807ab1d4e920f9af402968281d83fa",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 4.8,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 26,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "u = 3/5 roots: [0.147455101827, 0.666823100431]",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-8-1",
+   "session": 8,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 12:19",
+   "lines": 93,
+   "bytes": 5063,
+   "sha256": "11d037c159156b9fa96fd297f1590332af25b00b4eb32c7f74e4e06e3b50cecd",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 12.6,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 37,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "D(2u) = 1.972152263052529513529321e-31 | k = -23.12428966773303007912466 | c8 = 0.1606059832825741624725126",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-9-1",
+   "session": 9,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 12:33",
+   "lines": 53,
+   "bytes": 2342,
+   "sha256": "e209148eafed67719e1980b3bd9424c95f2c81b4c2ad6db3426e4f957946d93d",
+   "libraries": [
+    "numpy",
+    "sympy"
+   ],
+   "input": "tableau-file",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.0,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 12,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "j=8  dimE=13  dimD=11  pi=7  n=0",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-10-1",
+   "session": 10,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 12:45",
+   "lines": 61,
+   "bytes": 2602,
+   "sha256": "4eb9c9606eaaa5916ccf6f4f5a47ece2234ab5de256e7363e2475af83e7de04f",
+   "libraries": [
+    "numpy",
+    "sympy"
+   ],
+   "input": "tableau-file",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 8,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "stages 9,10 share node 0.250000: level(e_i-e_j) = 3, level((e_i-e_j)A) = 2",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-11-1",
+   "session": 11,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 13:02",
+   "lines": 50,
+   "bytes": 2694,
+   "sha256": "fd0acaa7d16ec8ffa2b9f274907db371f6d5f5c50a8d7f758f030a55680e12b4",
+   "libraries": [
+    "numpy",
+    "sympy"
+   ],
+   "input": "tableau-file",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 13,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "[(np.float64(0.0), np.float64(-0.004882710540504043)), (np.float64(0.7), np.float64(-0.10151311998761314)), (np.float64(0.286585), np.float64(-4.211151193621572)), (np.float64(0.888889), np.float64(-0.3619736862443687)), (np.float64(0.167447), np.float64(-0.9585102308186083)), (np.float64(0.25), np.float64(4.888405526574467)), (np.float64(0.6875), np.float64(0.2987211487970299)), (np.float64(0.6), np.float64(0.29552322104856843)), (np.float64(1.0), np.float64(0.1553810447926338))]",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-12-1",
+   "session": 12,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 13:17",
+   "lines": 61,
+   "bytes": 3249,
+   "sha256": "1565882ad342a8e13bc6fcf34df76074b84064dec89e6be946b5cbf7c96f02e9",
+   "libraries": [
+    "numpy",
+    "sympy"
+   ],
+   "input": "tableau-file",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 19,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "top identity r=4 (expect 0): -1.39e-17",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-13-1",
+   "session": 13,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 13:30",
+   "lines": 75,
+   "bytes": 3781,
+   "sha256": "d2f036e80cae1ca7a1ef8d2160c51aff6acd3a70534f2defa0894457dc9e4037",
+   "libraries": [
+    "numpy",
+    "sympy"
+   ],
+   "input": "tableau-file",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 18,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "support of Delta_2: [1, 5, 6, 7, 8, 9, 10, 11, 12]  node values there: [0.0, 0.167446592, 0.25, 0.286585366, 0.6, 0.6875, 0.7, 0.888888889]",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-14-1",
+   "session": 14,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 13:49",
+   "lines": 79,
+   "bytes": 3859,
+   "sha256": "336a58ceb8579753f0f067665d1678bb84cd8a5114db90ad9296abfc842e5720",
+   "libraries": [
+    "numpy",
+    "sympy"
+   ],
+   "input": "tableau-file",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 8.0,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 7,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "supp tau: [2, 3, 4]  node values there: [0.360761243, 0.4, 0.666666667]",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-15-1",
+   "session": 15,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 14:04",
+   "lines": 63,
+   "bytes": 3367,
+   "sha256": "06966f255698e07d7014fa9f8a608833cc9300f432154f8e82cba03a9ef86e46",
+   "libraries": [
+    "numpy",
+    "sympy"
+   ],
+   "input": "tableau-file",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 17.0,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 13,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "Delta_4 on E_4 (expect ~0): 2.19e-16   at stage s: 0.00e+00   max entry: 9.94e-02",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-16-1",
+   "session": 16,
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-09 14:18",
+   "lines": 71,
+   "bytes": 2891,
+   "sha256": "1fa3a220363d185154503205ba665a117f608b24977c4511061055cbaf04640a",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 4.0,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 18,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "k=4  vertices=10  trees= 719  changed weights=40",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-17-1",
+   "session": 17,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 08:27",
+   "lines": 62,
+   "bytes": 3304,
+   "sha256": "41b10d538226f1d5520e85dda8c4ab90ac4725a4d253dc04ccebe88ede936f5f",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 1,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 2,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "17.1(b) OK: det[I_x, ev_x, I_y] = (x - 1)**4*(x - y)**2*(y - 1)**2/24",
+    "error": "AssertionError",
+    "verdict": "stopped with an error",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-18-1",
+   "session": 18,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 08:50",
+   "lines": 50,
+   "bytes": 2623,
+   "sha256": "d4f849b895ddcb4bf63b05f986ff4c7d24668de15e9dc38a3d74fb0f09e7e4e8",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.2,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 21,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "Part 4 OK: h != 0 at all 24 ordered triples of distinct Radau nodes",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-19-1",
+   "session": 19,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 09:05",
+   "lines": 79,
+   "bytes": 3562,
+   "sha256": "1b7f48d66d33b255bfc1601a7ef04075b2dcbe6c23e8c301efc241bb0ac2b4d4",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 13.5,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 54,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "Part 4: number of real candidate triples = 18",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-20-1",
+   "session": 20,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 09:23",
+   "lines": 65,
+   "bytes": 3136,
+   "sha256": "fde687b1b5cb4d5592ab6ab9350245c249cfe4af30af00df505705dd0270035b",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.3,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 13,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "Part 5 OK: with c3 = 0 the kernel is e_3, and a_53*tau_3 = 0 then kills it",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-21-1",
+   "session": 21,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 09:41",
+   "lines": 82,
+   "bytes": 3596,
+   "sha256": "b91cc6a209d30bc46c2742c7ac6587df1b11e9d29fae8c1c19c10a6af2bb8718",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.6,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 8,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "Part 4 OK",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-22-1",
+   "session": 22,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 09:56",
+   "lines": 59,
+   "bytes": 2739,
+   "sha256": "ed40bad1b4655d504af1400e7a390b0716d0fafc24088c074f32fd2b763ae9a7",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.8,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 7,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "Part 5 OK",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-23-1",
+   "session": 23,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 10:08",
+   "lines": 46,
+   "bytes": 2045,
+   "sha256": "9e805b5eda5daf8761033dea4e0f1d9db7ce4a89f0044f520c8482c027b6cd45",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 9,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "Part 3 OK",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-24-1",
+   "session": 24,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 10:23",
+   "lines": 105,
+   "bytes": 5455,
+   "sha256": "eb9e10d17d83f198b74fd5f827ec633f24bc0ac5ced7b405ba471e829aae7081",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 6.3,
+    "where": "python 3.10.12",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 41,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "Part 3 done",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-25-1",
+   "session": 25,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 10:50",
+   "lines": 143,
+   "bytes": 7412,
+   "sha256": "870bde7019afd32804ed015b1509cbfd6b78050bf10acbf191bffae647552a69",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 7.1,
+    "where": "python 3.10.12",
+    "pass_lines": 28,
+    "fail_lines": 0,
+    "output_lines": 29,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-26-1",
+   "session": 26,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 11:03",
+   "lines": 116,
+   "bytes": 6093,
+   "sha256": "7028bf159a66c328bccf51540d2ed5fa5065457d9ab24578f24cdf161f387c47",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 3.1,
+    "where": "python 3.10.12",
+    "pass_lines": 23,
+    "fail_lines": 0,
+    "output_lines": 24,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-27-1",
+   "session": 27,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 11:18",
+   "lines": 104,
+   "bytes": 4917,
+   "sha256": "c84b05ee3992049f8ef14d635454e78aea007905f77777eeb941650d36e34789",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 2.1,
+    "where": "python 3.10.12",
+    "pass_lines": 20,
+    "fail_lines": 0,
+    "output_lines": 21,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-28-1",
+   "session": 28,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 11:32",
+   "lines": 76,
+   "bytes": 3654,
+   "sha256": "6a59a53ca965b282b714a3ef00aace56d46f9818e95d6e3e30f73e0fac1c5265",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.3,
+    "where": "python 3.10.12",
+    "pass_lines": 9,
+    "fail_lines": 0,
+    "output_lines": 16,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-29-1",
+   "session": 29,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 11:44",
+   "lines": 126,
+   "bytes": 6250,
+   "sha256": "ee4d967f8186a0d8c3152cd566b63f022e3a760e75ce9c40649709c7dfa7b61f",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.5,
+    "where": "python 3.10.12",
+    "pass_lines": 16,
+    "fail_lines": 0,
+    "output_lines": 22,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-30-1",
+   "session": 30,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 11:53",
+   "lines": 49,
+   "bytes": 2394,
+   "sha256": "2f7a89a76e4b23c3745be493874bf55e3e54838183537607fa269fead5b84ace",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "python 3.10.12",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 19,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-31-1",
+   "session": 31,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 12:07",
+   "lines": 95,
+   "bytes": 4779,
+   "sha256": "bdd588c140ee009bc175a38030913b38d4bdcb81fd37d239235303f636992b0d",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "python 3.10.12",
+    "pass_lines": 18,
+    "fail_lines": 0,
+    "output_lines": 23,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-32-1",
+   "session": 32,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 12:15",
+   "lines": 35,
+   "bytes": 1754,
+   "sha256": "a88c8510c5bbbbb412b308b6440ee1bc915e4a79fc5445f83ff7e2207f949e71",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.2,
+    "where": "python 3.10.12",
+    "pass_lines": 7,
+    "fail_lines": 0,
+    "output_lines": 9,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-33-1",
+   "session": 33,
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 12:24",
+   "lines": 91,
+   "bytes": 3799,
+   "sha256": "53c7a528e350d0f186e326c010a7fbb582a4b6165ec6b8a06c08cf4eee1f26de",
+   "libraries": [
+    "numpy"
+   ],
+   "input": "tableau-file",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.1,
+    "where": "python 3.10.12",
+    "pass_lines": 1,
+    "fail_lines": 0,
+    "output_lines": 31,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "PASS",
+    "error": "",
+    "verdict": "ran to the end",
+    "checked_in": "checks-2026-12-10"
+   }
+  },
+  {
+   "program": "compute-34-1",
+   "session": 34,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 14:43",
+   "lines": 76,
+   "bytes": 3722,
+   "sha256": "b59e7eecc2b379b47ab244a8961a1072a6571ba64b5ecd6528f069db820f793b",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 21,
+    "fail_lines": 0,
+    "output_lines": 28,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-35-1",
+   "session": 35,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 14:57",
+   "lines": 111,
+   "bytes": 5386,
+   "sha256": "ea233a48bf8133ec831374004f0407d5c5c28bb08225ad2c815e6e1091dc73a5",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.2,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 25,
+    "fail_lines": 0,
+    "output_lines": 45,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-36-1",
+   "session": 36,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 15:11",
+   "lines": 108,
+   "bytes": 4483,
+   "sha256": "16372faabdafa15980e83f4b5ee8414ab797d88906b4bbaad83a8c99b55b9d52",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 23,
+    "fail_lines": 0,
+    "output_lines": 28,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-37-1",
+   "session": 37,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 15:22",
+   "lines": 98,
+   "bytes": 4449,
+   "sha256": "fc4c7094c6f1acd712eeaeb9f41a9140823c2093609a073dad2895a15d62123d",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 13,
+    "fail_lines": 0,
+    "output_lines": 22,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-38-1",
+   "session": 38,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 15:35",
+   "lines": 137,
+   "bytes": 6616,
+   "sha256": "d8bc582711583b185e6a9c4ff46c623b8f7d9b7de62e896e8e2e8d5e53e52dd6",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 14,
+    "fail_lines": 0,
+    "output_lines": 37,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-39-1",
+   "session": 39,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 15:46",
+   "lines": 86,
+   "bytes": 4050,
+   "sha256": "a926ba35c07dcfbfc20817fc60672715f99033c12d4bd8aec2e7c2362c936e76",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.1,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 12,
+    "fail_lines": 0,
+    "output_lines": 14,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-40-1",
+   "session": 40,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 16:02",
+   "lines": 97,
+   "bytes": 4852,
+   "sha256": "62bb88e1d9be33f2e5a717dc048fe9221aeaa707359892eef2c023e208a28dc6",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 15,
+    "fail_lines": 0,
+    "output_lines": 21,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-41-1",
+   "session": 41,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 16:17",
+   "lines": 122,
+   "bytes": 6319,
+   "sha256": "2d14d939e314866c1cb56ba72e35165beab3e8bbadb370be91ff535dfb57fd71",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.0,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 23,
+    "fail_lines": 0,
+    "output_lines": 34,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-42-1",
+   "session": 42,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 16:29",
+   "lines": 117,
+   "bytes": 5451,
+   "sha256": "5dc29080a77d467299fc0995de21313c633bcb3498f9b7a57585b9c17db84b6f",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 34,
+    "fail_lines": 0,
+    "output_lines": 35,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-43-1",
+   "session": 43,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 16:43",
+   "lines": 107,
+   "bytes": 4992,
+   "sha256": "076f9b96e8a1b90e897f88d0cbdc75c8c5345d87da84882b338b9b0fe0b3991c",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 20,
+    "fail_lines": 0,
+    "output_lines": 22,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-44-1",
+   "session": 44,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 17:00",
+   "lines": 81,
+   "bytes": 3942,
+   "sha256": "0f1c701bd8054a3e0726517e6306f106f884751ceca2058754d62c0b5eda5e7e",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 25,
+    "fail_lines": 0,
+    "output_lines": 26,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-45-1",
+   "session": 45,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 17:10",
+   "lines": 55,
+   "bytes": 2759,
+   "sha256": "4994001bebe226aca6606de29d77bef2112c1a613a9228c548d9accc4a446f60",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 18,
+    "fail_lines": 0,
+    "output_lines": 19,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-46-1",
+   "session": 46,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 17:36",
+   "lines": 168,
+   "bytes": 8036,
+   "sha256": "c66b136ccc7b950ce2afe1d0516e24191c552b11134f2fe49dc46943e8c2c2b9",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.5,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 21,
+    "fail_lines": 0,
+    "output_lines": 30,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-47-1",
+   "session": 47,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 17:50",
+   "lines": 134,
+   "bytes": 6993,
+   "sha256": "cc520763f0e1474a2c5ab4812361292af82107ee799f51e018a0970216b283b1",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.4,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 21,
+    "fail_lines": 0,
+    "output_lines": 29,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-48-1",
+   "session": 48,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 18:03",
+   "lines": 128,
+   "bytes": 6223,
+   "sha256": "3c099f596ae86f44f4397841aec5523c117f0222b3ef1fc9ffcd0792b1bf637e",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 12,
+    "fail_lines": 0,
+    "output_lines": 21,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-49-1",
+   "session": 49,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 18:16",
+   "lines": 97,
+   "bytes": 4112,
+   "sha256": "841f288de90568ffc312b182c28e076bb194ba677f892f5895829e54672ec512",
+   "libraries": [
+    "numpy",
+    "sympy"
+   ],
+   "input": "tableau-folder",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 146,
+    "fail_lines": 0,
+    "output_lines": 195,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-50-1",
+   "session": 50,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 18:29",
+   "lines": 95,
+   "bytes": 4671,
+   "sha256": "b83907869eed76ae775ce9a510c602bac502c0d8dbf31fba7f357ad13bbd57c9",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 15,
+    "fail_lines": 0,
+    "output_lines": 17,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-51-1",
+   "session": 51,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 18:35",
+   "lines": 95,
+   "bytes": 4488,
+   "sha256": "f42fcf42efbc3684ff50f0bb22b39b09888bca929fa5090cdc81fae3c6b0d573",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 4,
+    "fail_lines": 0,
+    "output_lines": 25,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-52-1",
+   "session": 52,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 18:44",
+   "lines": 209,
+   "bytes": 10088,
+   "sha256": "9daf556a9135c596594815461a81030af74da505d0abb0a2fc5a87b90be29471",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 25,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-53-1",
+   "session": 53,
+   "run": 3,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-10 18:56",
+   "lines": 116,
+   "bytes": 5561,
+   "sha256": "cb96cdef655ea5b2e7e2e20f734096977412ed4c2bfefba88848ae61e9591144",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=160  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 28,
+    "fail_lines": 0,
+    "output_lines": 43,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-10-run3"
+   }
+  },
+  {
+   "program": "compute-54-1",
+   "session": 54,
+   "run": 4,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 10:43",
+   "lines": 158,
+   "bytes": 6996,
+   "sha256": "5f6ca32a96ce9781a6ecf3156036829fc19cbb424440580b4a7eef5dae42885f",
+   "libraries": [
+    "mpmath"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.1,
+    "where": "limit=165  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 58,
+    "fail_lines": 0,
+    "output_lines": 71,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run4"
+   }
+  },
+  {
+   "program": "compute-55-1",
+   "session": 55,
+   "run": 4,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 10:58",
+   "lines": 90,
+   "bytes": 4447,
+   "sha256": "17d3afca8def2383ff04559ce774693f56395a38bf197b02c6fa737703036829",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=165  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 13,
+    "fail_lines": 0,
+    "output_lines": 26,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run4"
+   }
+  },
+  {
+   "program": "compute-56-1",
+   "session": 56,
+   "run": 4,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 11:14",
+   "lines": 108,
+   "bytes": 5608,
+   "sha256": "584a6a13740818f60f657a143c93439b81e610be66a4bda0ef2769e02533bb9f",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=165  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 35,
+    "fail_lines": 0,
+    "output_lines": 38,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run4"
+   }
+  },
+  {
+   "program": "compute-57-1",
+   "session": 57,
+   "run": 4,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 11:30",
+   "lines": 174,
+   "bytes": 8651,
+   "sha256": "62feaf9d0dabf3d506b579b9e611698d3fef8d1d60e707aa98154d6737c4889b",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 4.0,
+    "where": "limit=165  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 23,
+    "fail_lines": 0,
+    "output_lines": 41,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run4"
+   }
+  },
+  {
+   "program": "compute-58-1",
+   "session": 58,
+   "run": 4,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 11:45",
+   "lines": 92,
+   "bytes": 4268,
+   "sha256": "b52c1b6c3d7ee54baf709038541eccb8b28e9953bb9c338558e4a1c657bc4d92",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=165  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 16,
+    "fail_lines": 0,
+    "output_lines": 18,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run4"
+   }
+  },
+  {
+   "program": "compute-59-1",
+   "session": 59,
+   "run": 4,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 11:59",
+   "lines": 118,
+   "bytes": 4760,
+   "sha256": "6506789cdc0aa91a7a42aff40a9a31cf34010a95c031741200a76ff60df88c16",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=165  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 49,
+    "fail_lines": 0,
+    "output_lines": 59,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run4"
+   }
+  },
+  {
+   "program": "compute-60-1",
+   "session": 60,
+   "run": 4,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 12:11",
+   "lines": 80,
+   "bytes": 3804,
+   "sha256": "21eda2d2d79b67d820cec617d3785c7b12c0cf897c83e951ec82f41b009f341a",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=165  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 11,
+    "fail_lines": 0,
+    "output_lines": 29,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run4"
+   }
+  },
+  {
+   "program": "compute-62-1",
+   "session": 62,
+   "run": 4,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 12:25",
+   "lines": 65,
+   "bytes": 3391,
+   "sha256": "79f403d1d8fb9d493fefd51e5b3c7fa7988881354c9722cd1163181488acf0cc",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=165  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 13,
+    "fail_lines": 0,
+    "output_lines": 30,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run4"
+   }
+  },
+  {
+   "program": "compute-63-1",
+   "session": 63,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 13:32",
+   "lines": 167,
+   "bytes": 7767,
+   "sha256": "c7f589f92f179ddee1bcfcc656a5b05125231bd0d2ac842dc70c0f2028e0bf2c",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "limit=75  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 27,
+    "fail_lines": 0,
+    "output_lines": 38,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-64-1",
+   "session": 64,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 13:44",
+   "lines": 93,
+   "bytes": 4897,
+   "sha256": "c002ba268e4f74d73d4b2eec94b7b083b6a281b00314ac65b9dcb3019715f002",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.1,
+    "where": "limit=75  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 17,
+    "fail_lines": 0,
+    "output_lines": 23,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-65-1",
+   "session": 65,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 13:56",
+   "lines": 102,
+   "bytes": 5318,
+   "sha256": "947be4bb9bc12d55f7fb2f0cfd651e4914ebc1ef3b15e3c62c46b132e85f234e",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "limit=75  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 21,
+    "fail_lines": 0,
+    "output_lines": 25,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-66-1",
+   "session": 66,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 14:13",
+   "lines": 111,
+   "bytes": 5122,
+   "sha256": "9ad91e44c94c73739c07dbb99bb964c7d3b4fe457992bfd22e27d8ad2db5a8fb",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=75  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 9,
+    "fail_lines": 0,
+    "output_lines": 11,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-67-1",
+   "session": 67,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 14:29",
+   "lines": 111,
+   "bytes": 5402,
+   "sha256": "20f05448a64111d88f02ad918b67b4301ee27797e3272980275b77aefb149502",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "limit=75  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 16,
+    "fail_lines": 0,
+    "output_lines": 21,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-68-1",
+   "session": 68,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 14:45",
+   "lines": 121,
+   "bytes": 5098,
+   "sha256": "b8a0dfb21066361d2ff7e0af3beec9dfb55334fef963663fc0c0f96fb19d29fa",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=75  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 9,
+    "fail_lines": 0,
+    "output_lines": 11,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-69-1",
+   "session": 69,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 14:58",
+   "lines": 136,
+   "bytes": 6335,
+   "sha256": "5477d3e6cce2325f0feb15540c962f7d364725f15864c1c91ba8c866cfaa85d6",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=75  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 15,
+    "fail_lines": 0,
+    "output_lines": 24,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-70-1",
+   "session": 70,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 15:13",
+   "lines": 163,
+   "bytes": 7587,
+   "sha256": "38146e15f82a40d88cb6e432fa59ca9e6ff02e0bf612ada6e9bb601d7d2fa6c1",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 12,
+    "fail_lines": 0,
+    "output_lines": 23,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-71-1",
+   "session": 71,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 15:26",
+   "lines": 94,
+   "bytes": 4575,
+   "sha256": "3520c94f019bec4fddce07cee094c4aeb57499f10145fcd74cc5962c1722ec82",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 14,
+    "fail_lines": 0,
+    "output_lines": 15,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-72-1",
+   "session": 72,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 15:44",
+   "lines": 89,
+   "bytes": 4707,
+   "sha256": "077705fcba7c8f4d7f7aa797148c7d4d01013c94c581946bc6b64f318a8a6516",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 11,
+    "fail_lines": 0,
+    "output_lines": 14,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-73-1",
+   "session": 73,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 15:56",
+   "lines": 102,
+   "bytes": 5137,
+   "sha256": "34e6e92ddf6ecfa1a28180039bf8dcf7b50d6297ac8bc5673b72c1b5156a6da4",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 16,
+    "fail_lines": 0,
+    "output_lines": 17,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-74-1",
+   "session": 74,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 16:09",
+   "lines": 90,
+   "bytes": 4596,
+   "sha256": "238c8900bf42d8226f37d65b32ec68cda129ad3ce8236ce52c2b062192ffdcba",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 16,
+    "fail_lines": 0,
+    "output_lines": 17,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-75-1",
+   "session": 75,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 16:23",
+   "lines": 103,
+   "bytes": 5047,
+   "sha256": "2d3ab49441c903fc0779143db7f08958152d53f9b7cb3fab403d44b1eaab01dc",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 20,
+    "fail_lines": 0,
+    "output_lines": 21,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-76-1",
+   "session": 76,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 16:39",
+   "lines": 66,
+   "bytes": 3420,
+   "sha256": "5a54c75b80db495311ea230b10f19da9a1e9efedf6b1ddeb319a39a45a972188",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.4,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 12,
+    "fail_lines": 0,
+    "output_lines": 14,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-77-1",
+   "session": 77,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 16:53",
+   "lines": 112,
+   "bytes": 5668,
+   "sha256": "fb679f9cafc9f746004ddf2ffbdfdb94ec392365dcbdb2c742a78c7eb2183389",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 9,
+    "fail_lines": 0,
+    "output_lines": 14,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-78-1",
+   "session": 78,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 17:10",
+   "lines": 108,
+   "bytes": 4670,
+   "sha256": "a03ce5b21a5ea4159424fe6797196671ac30341762e3366027171f4b689c314a",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 15,
+    "fail_lines": 0,
+    "output_lines": 22,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-79-1",
+   "session": 79,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 17:16",
+   "lines": 104,
+   "bytes": 4871,
+   "sha256": "599d0b4ed9f4813e13d6cd056fb8ca961d7459870de624b57e32c00deeafe263",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 6,
+    "fail_lines": 0,
+    "output_lines": 25,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-80-1",
+   "session": 80,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 17:27",
+   "lines": 120,
+   "bytes": 6417,
+   "sha256": "f876dbd0d9cc02b2d3b4ae5c9905d9a26962728b7eed154598a1f48193310141",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 9,
+    "fail_lines": 0,
+    "output_lines": 24,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-81-1",
+   "session": 81,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 17:33",
+   "lines": 47,
+   "bytes": 2733,
+   "sha256": "09aa3284466ddcc6d59ac0df75ced6ecf0271d47076cafea1bdff3ae729b93b2",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.2,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 9,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-82-1",
+   "session": 82,
+   "run": 5,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-11 17:47",
+   "lines": 129,
+   "bytes": 6111,
+   "sha256": "8d4a8c3474dc8d789311a3907bff39f3cf7b1e5fe29148deea4c553d27311285",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "limit=40  python 3.10.12  (Linux VM on the author's PC)",
+    "pass_lines": 11,
+    "fail_lines": 0,
+    "output_lines": 20,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-11-run5"
+   }
+  },
+  {
+   "program": "compute-83-1",
+   "session": 83,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 09:01",
+   "lines": 104,
+   "bytes": 5048,
+   "sha256": "0b3c44689f242597c3f824794ef57fa5391b68606d4daa298e1ce9d3d41042b5",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 1,
+    "timed_out": false,
+    "seconds": 1.2,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 6,
+    "fail_lines": 0,
+    "output_lines": 11,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "u = 0.25  sigma = 1.0  |E2| = 60.0  |E3| = 56.25  admissible: True",
+    "error": "mpmath.libmp.libhyper.NoConvergence: convergence to root failed; try n < 45 or maxsteps > 500",
+    "verdict": "stopped with an error",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-84-1",
+   "session": 84,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 09:14",
+   "lines": 143,
+   "bytes": 7093,
+   "sha256": "35c7e8cf9014a244b3e553a00bfe99cdc5500ac0ad3ab4b64b459fa258a03525",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.5,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 35,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-85-1",
+   "session": 85,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 09:26",
+   "lines": 276,
+   "bytes": 12351,
+   "sha256": "29254b6d9211df17bd24861e481a955fe33d65370651eb0ef38df9ee9d702156",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 5,
+    "fail_lines": 1,
+    "output_lines": 27,
+    "says_all_pass": false,
+    "says_some_fail": true,
+    "last_line": "SOME FAIL",
+    "error": "",
+    "verdict": "SOME FAIL",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-86-1",
+   "session": 86,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 09:42",
+   "lines": 104,
+   "bytes": 5239,
+   "sha256": "19828373d1218678e2aeb9bb4315744b51893efcb11bd1ec267ae36aabedda25",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.1,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 15,
+    "fail_lines": 0,
+    "output_lines": 25,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-87-1",
+   "session": 87,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 09:58",
+   "lines": 106,
+   "bytes": 5536,
+   "sha256": "4e9dfb489029c4afdf1c6256065e58c589f767ddd67e2329d6b32298d94631f5",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.0,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 6,
+    "fail_lines": 0,
+    "output_lines": 29,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-88-1",
+   "session": 88,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 10:13",
+   "lines": 163,
+   "bytes": 8913,
+   "sha256": "7b4e896f14a8ff7922a41319085b7ed827b380b494d4726f47c12ed5bcf843c9",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 8.2,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 5,
+    "fail_lines": 0,
+    "output_lines": 20,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-89-1",
+   "session": 89,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 10:29",
+   "lines": 55,
+   "bytes": 3173,
+   "sha256": "089fbcab9b65767d393bfce5d0c6ddcf99b8833f3b405bae819adef1f66fa249",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 4,
+    "fail_lines": 0,
+    "output_lines": 9,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-89-2",
+   "session": 89,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 10:29",
+   "lines": 216,
+   "bytes": 11163,
+   "sha256": "62fd085c8f0a9aae11657830255dfc089fc897f9cb523accc8b682ed1a17f139",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 9.0,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 2,
+    "fail_lines": 1,
+    "output_lines": 10,
+    "says_all_pass": false,
+    "says_some_fail": true,
+    "last_line": "SOME FAIL",
+    "error": "",
+    "verdict": "SOME FAIL",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-90-1",
+   "session": 90,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 10:40",
+   "lines": 221,
+   "bytes": 11935,
+   "sha256": "1a5d595960648856b81a784c6372094d7d1f5b4b3d1f9f3807f088cf34930b60",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 5,
+    "fail_lines": 1,
+    "output_lines": 18,
+    "says_all_pass": false,
+    "says_some_fail": true,
+    "last_line": "SOME FAIL",
+    "error": "",
+    "verdict": "SOME FAIL",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-91-1",
+   "session": 91,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 10:56",
+   "lines": 122,
+   "bytes": 7776,
+   "sha256": "8d60c782591975fbcf0818282ff3c39bbc19cf41a682cfadd6307c0d44e3e8b3",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 7,
+    "fail_lines": 3,
+    "output_lines": 18,
+    "says_all_pass": false,
+    "says_some_fail": true,
+    "last_line": "SOME FAIL",
+    "error": "",
+    "verdict": "SOME FAIL",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-92-1",
+   "session": 92,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 11:09",
+   "lines": 134,
+   "bytes": 7528,
+   "sha256": "b8dd2943f638ceb4405a30e54dd29e359789d9429446650cdf5de3a817157e6c",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 7,
+    "fail_lines": 1,
+    "output_lines": 13,
+    "says_all_pass": false,
+    "says_some_fail": true,
+    "last_line": "SOME FAIL",
+    "error": "",
+    "verdict": "SOME FAIL",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-93-1",
+   "session": 93,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 11:23",
+   "lines": 112,
+   "bytes": 6798,
+   "sha256": "a25fffeaa8054e2132ec1ac9a7ea4d9714345ae93650bcd7c5c120a81cc3904a",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.3,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 16,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-94-1",
+   "session": 94,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 11:35",
+   "lines": 119,
+   "bytes": 6503,
+   "sha256": "6ef82c61103e139808c30875a304970eed908789a74e54efca0bcc3bad392fa1",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 1,
+    "timed_out": false,
+    "seconds": 1.8,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 15,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "u = 0.29817885012754649292  n_1 = 0.86457814409897600234  n_2 = 0.080224594024084562748",
+    "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'BooleanFalse'",
+    "verdict": "stopped with an error",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-95-1",
+   "session": 95,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 11:49",
+   "lines": 107,
+   "bytes": 5559,
+   "sha256": "09adf0bd687ec182d90e9575960c40246e0be0855b27425d599eb98faf3d3e16",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.3,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 29,
+    "fail_lines": 0,
+    "output_lines": 40,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-96-1",
+   "session": 96,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 12:05",
+   "lines": 101,
+   "bytes": 5082,
+   "sha256": "1c6d9740a00a211ccbead28b125cfe933bf7c3fef9cef5b8440647732afb2c7f",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 30,
+    "fail_lines": 0,
+    "output_lines": 46,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-97-1",
+   "session": 97,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 12:27",
+   "lines": 95,
+   "bytes": 5508,
+   "sha256": "a7a682e557356d90330a7e27bb98779bb16b5c3b6a820a04c8db1bc02f786dbf",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 1,
+    "timed_out": false,
+    "seconds": 0.0,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "output_lines": 0,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "",
+    "error": "SyntaxError: '(' was never closed",
+    "verdict": "stopped with an error",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-98-1",
+   "session": 98,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 12:39",
+   "lines": 61,
+   "bytes": 3457,
+   "sha256": "345922542471dd3d61a50256ace762dd3ef31d1ec4f194862f80d674acbad5d6",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 5,
+    "fail_lines": 0,
+    "output_lines": 7,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-99-1",
+   "session": 99,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 12:48",
+   "lines": 58,
+   "bytes": 3228,
+   "sha256": "f3db3113b4199a5723feaf9c612e5131233eec00c4edbf27a7a22485b37374e7",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 6,
+    "fail_lines": 0,
+    "output_lines": 8,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-100-1",
+   "session": 100,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 12:55",
+   "lines": 68,
+   "bytes": 3673,
+   "sha256": "4b4a1a021cb042d876f4c6bac333032ddeeb181b9012a57df34c9ac561872ba3",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 5,
+    "fail_lines": 0,
+    "output_lines": 7,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-101-1",
+   "session": 101,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 13:05",
+   "lines": 133,
+   "bytes": 7343,
+   "sha256": "1d8a4cc9f8f1ffb1ae33c768f4422f9a8a01eaa5512833b095257e5abdbdc79e",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.0,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 6,
+    "fail_lines": 0,
+    "output_lines": 27,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-102-1",
+   "session": 102,
+   "run": 6,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 13:12",
+   "lines": 98,
+   "bytes": 5500,
+   "sha256": "89a932be3ffc0a7422b054bba7b5f050b9f6eafc41f08053611c66f689572afe",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 7,
+    "fail_lines": 0,
+    "output_lines": 19,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-16-run6"
+   }
+  },
+  {
+   "program": "compute-103-1",
+   "session": 103,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-16 23:47",
+   "lines": 115,
+   "bytes": 7746,
+   "sha256": "db5d0fa3d51fa1386a7e7b2568fa672195e651599b41e2b582551b8c19a98eb2",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 19,
+    "fail_lines": 0,
+    "output_lines": 28,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-104-1",
+   "session": 104,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 00:02",
+   "lines": 106,
+   "bytes": 6179,
+   "sha256": "e97908e12fa426db8423c11334dadaeccf761aba81803dedc86499cf5bbfe07f",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 12,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-105-1",
+   "session": 105,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 00:18",
+   "lines": 112,
+   "bytes": 6880,
+   "sha256": "9dc80e4791d062b48d96547922eccb65673377d3daea86b5adce52e77fc6589d",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 15,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-106-1",
+   "session": 106,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 00:33",
+   "lines": 127,
+   "bytes": 8010,
+   "sha256": "f46e659fd4dc974c70cc959a9a33d47dd1c95f7ca4e8ee0e0d4e22b335f3d9cb",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 13,
+    "fail_lines": 0,
+    "output_lines": 28,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-107-1",
+   "session": 107,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 00:51",
+   "lines": 86,
+   "bytes": 5660,
+   "sha256": "072dfc9c8bd7349d02a69553894f5de560b67414caf9b1dabc58a1a27ebbe2c8",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 12,
+    "fail_lines": 0,
+    "output_lines": 24,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-108-1",
+   "session": 108,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 01:16",
+   "lines": 94,
+   "bytes": 5814,
+   "sha256": "a3c6de3432b0381f2cabe3b665cc63c660947e71a9c710b21f4fa4a35d3d73ad",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 6,
+    "fail_lines": 0,
+    "output_lines": 14,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-109-1",
+   "session": 109,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 01:27",
+   "lines": 99,
+   "bytes": 5931,
+   "sha256": "72b9a161071b44094254eab2c7c0c7779483813976335c893d256d1f26a3d992",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 7,
+    "fail_lines": 0,
+    "output_lines": 21,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-110-1",
+   "session": 110,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 01:38",
+   "lines": 89,
+   "bytes": 5713,
+   "sha256": "d50da80204dc4021d3c077d80316635bf807cf097b91e4df43c88003b95cf803",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 9,
+    "fail_lines": 0,
+    "output_lines": 19,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-111-1",
+   "session": 111,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 01:54",
+   "lines": 98,
+   "bytes": 5999,
+   "sha256": "804395a573a2a6aca4be941d9fc131a5ad8cf15c2674fd449e654e1411940bbe",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 20,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-112-1",
+   "session": 112,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 02:08",
+   "lines": 116,
+   "bytes": 6955,
+   "sha256": "33bb27b493a4d5b97a76a24788ae5883b4724a57db82ff72c4e53a8ca0d04adf",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 22,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-113-1",
+   "session": 113,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 02:27",
+   "lines": 90,
+   "bytes": 5714,
+   "sha256": "6e22514651852d63c7a5444017d37594b7d828c4b232b465b04f0bd795165185",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.5,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 11,
+    "fail_lines": 0,
+    "output_lines": 13,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-114-1",
+   "session": 114,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 02:37",
+   "lines": 66,
+   "bytes": 4270,
+   "sha256": "d32dcea9f6b9c7be7ef4aae42eaa63f3a7e4ea63b0b009c86af3c9bef0d61ab2",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 10,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-115-1",
+   "session": 115,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 02:49",
+   "lines": 109,
+   "bytes": 5328,
+   "sha256": "8ba255b62a1cd52a1376ebef72c1cae710c3bacea6b6b44d7697482de28b0deb",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 6,
+    "fail_lines": 0,
+    "output_lines": 8,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-116-1",
+   "session": 116,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 03:03",
+   "lines": 126,
+   "bytes": 6272,
+   "sha256": "1e3253df2e72ec4751f79426f255e6499e9f0d7e03ae2de088a95327f7241c41",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 15,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-117-1",
+   "session": 117,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 03:19",
+   "lines": 97,
+   "bytes": 6226,
+   "sha256": "8565966900bc396e727b6b722f93ceab199a73ba5f1e975733563963d948879b",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 11,
+    "fail_lines": 0,
+    "output_lines": 24,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-118-1",
+   "session": 118,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 03:32",
+   "lines": 102,
+   "bytes": 6395,
+   "sha256": "911b71b4be66d0c3b24366077737119576608f07c2abfddf00f6870c245f8036",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 2.9,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 9,
+    "fail_lines": 0,
+    "output_lines": 20,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-119-1",
+   "session": 119,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 03:47",
+   "lines": 92,
+   "bytes": 5376,
+   "sha256": "d9bb61a761924a6a84b10d17ba477c0e751e8e77bf797347ba4b478d96074c5a",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 6,
+    "fail_lines": 0,
+    "output_lines": 15,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-120-1",
+   "session": 120,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 04:03",
+   "lines": 85,
+   "bytes": 4697,
+   "sha256": "b037d0f8f17c58f05cc606dadba0b7b61f22aa54cfe3bbcc1b0414c510c2e5ad",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 6,
+    "fail_lines": 0,
+    "output_lines": 21,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-121-1",
+   "session": 121,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 04:20",
+   "lines": 99,
+   "bytes": 5393,
+   "sha256": "209fe7c5b655aace0c467b43d82c696eeaf0a0c0c969a0ebb1205e4f53b45d21",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 4,
+    "fail_lines": 0,
+    "output_lines": 11,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-122-1",
+   "session": 122,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 04:33",
+   "lines": 90,
+   "bytes": 5200,
+   "sha256": "248e88e020e05c48b8904cb7edee723d37022770ae3a3676aff3a1eea0193f41",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 7,
+    "fail_lines": 0,
+    "output_lines": 13,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-123-1",
+   "session": 123,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 04:42",
+   "lines": 115,
+   "bytes": 7221,
+   "sha256": "41c2b3bf745f57a6df90c5972afb9dba06926dad62ec4b82f26d887502e985df",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.2,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 12,
+    "fail_lines": 0,
+    "output_lines": 29,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-124-1",
+   "session": 124,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 04:54",
+   "lines": 114,
+   "bytes": 6409,
+   "sha256": "a4fe3707155521abc26398cf3035a5692c88e5e7622cca89b61f3b3970f66653",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 24,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-125-1",
+   "session": 125,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 05:04",
+   "lines": 106,
+   "bytes": 6153,
+   "sha256": "0d57b4763ba442147a8f71b695d4587d5d0f41cdcc5c6ac26e2ca99925f49407",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 24,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-126-1",
+   "session": 126,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 05:18",
+   "lines": 70,
+   "bytes": 4123,
+   "sha256": "5b2ba4498b2322f2dc23afcde14953f4ddd9de8351d73560be8ac2302897a64b",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 9,
+    "fail_lines": 0,
+    "output_lines": 19,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-127-1",
+   "session": 127,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 05:31",
+   "lines": 125,
+   "bytes": 7079,
+   "sha256": "c25983e8a1f6e2fa4d18810a58002d6f5c7e349b7c48cb1b8e2bd4ac3a8221f7",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 9,
+    "fail_lines": 0,
+    "output_lines": 18,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-128-1",
+   "session": 128,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 05:49",
+   "lines": 112,
+   "bytes": 6995,
+   "sha256": "718c3dc6f365ca6f0f861c902d6d6b74cba6aa772c1282ec62859fdbd4aa8024",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 21,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-129-1",
+   "session": 129,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 06:00",
+   "lines": 96,
+   "bytes": 5451,
+   "sha256": "0d1285ae15bff6bea518cf08675c2c2973c02b20f83c794f4a8bbd0449103b75",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 4.7,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 13,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-130-1",
+   "session": 130,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 06:10",
+   "lines": 95,
+   "bytes": 5085,
+   "sha256": "6b4745e2c2fb059b60195c7bd08eb55b1d0efddb9263c3f9216ed0c6125b3709",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 14,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-131-1",
+   "session": 131,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 06:25",
+   "lines": 100,
+   "bytes": 5811,
+   "sha256": "8af1fcc2db3efc0a9fe0f5516f1f7e700951ab25e24f236a78c3bf2b1ba431ee",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 7,
+    "fail_lines": 0,
+    "output_lines": 17,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-132-1",
+   "session": 132,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 06:32",
+   "lines": 112,
+   "bytes": 7059,
+   "sha256": "12003e26fd3cc90e7c0a3176ef455d559e42129e6261afbaf9bfc411bcfd375f",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 9,
+    "fail_lines": 0,
+    "output_lines": 22,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-133-1",
+   "session": 133,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 06:47",
+   "lines": 88,
+   "bytes": 5658,
+   "sha256": "e02df82d8e2ccabf9db93191a709d35885849d6993953164e05f0d802135b329",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 23,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-134-1",
+   "session": 134,
+   "run": 7,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 06:54",
+   "lines": 66,
+   "bytes": 4119,
+   "sha256": "43329f655dd812278b59d2c04f60d1849dda781d4869249744e1642e666912a6",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 17,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run7"
+   }
+  },
+  {
+   "program": "compute-135-1",
+   "session": 135,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 08:56",
+   "lines": 67,
+   "bytes": 4148,
+   "sha256": "9c6112927bc6a3b491f5fb215ee1b46309a1cd40c88b9c7f93e07a14d22f4567",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 11,
+    "fail_lines": 0,
+    "output_lines": 17,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-136-1",
+   "session": 136,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 09:10",
+   "lines": 68,
+   "bytes": 3719,
+   "sha256": "f5f11ddca953b104e0ccd9f5ff703aa05105aeab7ddf2d5afef9457465632436",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.5,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 14,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-137-1",
+   "session": 137,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 09:25",
+   "lines": 107,
+   "bytes": 5909,
+   "sha256": "9acb1fd6a7b1ae4688d297fd3cc869d38d5f41bd934af27ced0a54e9d5fafb11",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 2.6,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 12,
+    "fail_lines": 0,
+    "output_lines": 21,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-138-1",
+   "session": 138,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 10:47",
+   "lines": 105,
+   "bytes": 6327,
+   "sha256": "fccc3c1c6f3c9ac8b6276a7a358657e3d8b90e480eec37cfa5ccfd54ea421967",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 9.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 19,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-139-1",
+   "session": 139,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 11:02",
+   "lines": 82,
+   "bytes": 4583,
+   "sha256": "87654db55789ecf82903c80c93a55b0d6395523f9e94c4806dcdfb41e706e041",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 77.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 7,
+    "fail_lines": 0,
+    "output_lines": 10,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-140-1",
+   "session": 140,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 11:20",
+   "lines": 126,
+   "bytes": 7499,
+   "sha256": "cd3c51ea4701389a7bc756d8c862e868db6dfdeae0dbb1e2f2e4b710100ff0c6",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 18.1,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 6,
+    "fail_lines": 1,
+    "output_lines": 141,
+    "says_all_pass": false,
+    "says_some_fail": true,
+    "last_line": "SOME FAIL",
+    "error": "",
+    "verdict": "SOME FAIL",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-141-1",
+   "session": 141,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 11:31",
+   "lines": 134,
+   "bytes": 7842,
+   "sha256": "7e264e31753a5f0274cf635122c683dbe550495eb44d953520bc26ab4a3dbcb7",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 15.0,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 5,
+    "fail_lines": 1,
+    "output_lines": 13,
+    "says_all_pass": false,
+    "says_some_fail": true,
+    "last_line": "SOME FAIL",
+    "error": "",
+    "verdict": "SOME FAIL",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-142-1",
+   "session": 142,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 11:43",
+   "lines": 91,
+   "bytes": 5279,
+   "sha256": "180223e36ffd44308dbd7f0c5791dbdd691d4d9c073c2e9b9c58b72b1ea0a429",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 16,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-143-1",
+   "session": 143,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 11:52",
+   "lines": 80,
+   "bytes": 5418,
+   "sha256": "9647bcdd23a9465437ecdef16553c7c8981b2a99dedab5bd06f7f9b168902b6d",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.3,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 12,
+    "fail_lines": 0,
+    "output_lines": 14,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-144-1",
+   "session": 144,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 12:02",
+   "lines": 68,
+   "bytes": 4358,
+   "sha256": "abe19a760432d0c8844b3297e37152f3fa928efbc6cfe0fa2733b4507aed47c9",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 7,
+    "fail_lines": 0,
+    "output_lines": 9,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-145-1",
+   "session": 145,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 12:15",
+   "lines": 116,
+   "bytes": 5540,
+   "sha256": "7fbba357c568af54d796fc36abaa6ac09d1fbe9b62215124b720db2dd4b74908",
+   "libraries": [],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 5,
+    "fail_lines": 0,
+    "output_lines": 7,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-146-1",
+   "session": 146,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 12:35",
+   "lines": 63,
+   "bytes": 3862,
+   "sha256": "0499046556395e4923e490ea1cf1d4983065ab576680ac53750c36bb699797ec",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.4,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 5,
+    "fail_lines": 0,
+    "output_lines": 8,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-148-1",
+   "session": 148,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 12:51",
+   "lines": 112,
+   "bytes": 6692,
+   "sha256": "9c6ea77903524dd54a58da65b9640d523922d23af235df745d0319c01f81dc22",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.3,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 13,
+    "fail_lines": 0,
+    "output_lines": 23,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-151-1",
+   "session": 151,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 13:14",
+   "lines": 56,
+   "bytes": 3110,
+   "sha256": "e23a0276f5639fe0d534cf3b456f153eb85a5780b9e56f9fd3e6f9bc76d0e6ce",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 13,
+    "fail_lines": 0,
+    "output_lines": 15,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "Verdict: identities only (exact). Theorem 151A is a hand proof and is not tested here.",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-17-run8"
+   }
+  },
+  {
+   "program": "compute-152-1",
+   "session": 152,
+   "run": 8,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-17 13:27",
+   "lines": 67,
+   "bytes": 3835,
+   "sha256": "6ca03a31a3fff14a9c47da03398f088c6c40dbff2ce4a8939d8e39be36045e5b",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=150  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 17,
+    "fail_lines": 0,
+    "output_lines": 20,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "Not tested: the hand arguments of 152A and 152B and the (alpha3) data.",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-27-run8-ew"
+   }
+  },
+  {
+   "program": "compute-153-1",
+   "session": 153,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-27 21:04",
+   "lines": 125,
+   "bytes": 7650,
+   "sha256": "f09dcb8990ced7ab324d5ad3097c5974a43ee4f7e210b04dbfdec7b331f7a154",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 1,
+    "timed_out": false,
+    "seconds": 0.3,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 1,
+    "fail_lines": 0,
+    "output_lines": 1,
+    "says_all_pass": false,
+    "says_some_fail": false,
+    "last_line": "PASS A1 identity (T): Delta_2 - Delta_1 = sum b_l(c_l-1)a_lj + b_j(1-c_j)^2/2 (s = 5)",
+    "error": "AttributeError: 'int' object has no attribute 'subs'",
+    "verdict": "stopped with an error",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-154-1",
+   "session": 154,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-27 21:38",
+   "lines": 99,
+   "bytes": 5822,
+   "sha256": "0b0fe10f5febe9f4daf161a5f59d73c1353161e2d94f0fdd395bc34a9c4e915b",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 3.1,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 12,
+    "fail_lines": 0,
+    "output_lines": 34,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-155-1",
+   "session": 155,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-27 21:58",
+   "lines": 96,
+   "bytes": 5608,
+   "sha256": "7f31e61fdf3177a9d0b3fbcc2602ce0a4796c57cd56ab19119dd5992238d7676",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 14.8,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 16,
+    "fail_lines": 0,
+    "output_lines": 19,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-156-1",
+   "session": 156,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-27 22:12",
+   "lines": 128,
+   "bytes": 7979,
+   "sha256": "6b765b86a2f7e1a72e002ad455acefc909d7a76bd1677faca5544156f39b62a9",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 22,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-157-1",
+   "session": 157,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-27 22:31",
+   "lines": 102,
+   "bytes": 7047,
+   "sha256": "79f23ce96cfa7d595ac219430c51ea00f1df9cb4d4958958a44b7dd040ecd1d5",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.2,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 9,
+    "fail_lines": 2,
+    "output_lines": 16,
+    "says_all_pass": false,
+    "says_some_fail": true,
+    "last_line": "SOME FAIL t=1s",
+    "error": "",
+    "verdict": "SOME FAIL",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-158-1",
+   "session": 158,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-27 22:50",
+   "lines": 81,
+   "bytes": 5640,
+   "sha256": "4798f268999de218726fdf6f04575c96e4fe503eb5139c2116caafe9bb647eb3",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 6,
+    "fail_lines": 0,
+    "output_lines": 13,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-159-1",
+   "session": 159,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-27 23:01",
+   "lines": 120,
+   "bytes": 8395,
+   "sha256": "6d4eb61e383cf5b6b9bbf9379996e06fb3073db6d1d1da4adaf9d934af7bfeed",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.2,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 16,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-160-1",
+   "session": 160,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-27 23:14",
+   "lines": 121,
+   "bytes": 8288,
+   "sha256": "582fda5e89ac1053668ad09089f5557db293bbc6363d102c92cd933bd7ce84bc",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 6,
+    "fail_lines": 0,
+    "output_lines": 11,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-161-1",
+   "session": 161,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-27 23:24",
+   "lines": 58,
+   "bytes": 3622,
+   "sha256": "c1233e87777d47add30824e541ecbe3ccfd71fa81924df13168d25fb53211af3",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 17,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-162-1",
+   "session": 162,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-27 23:33",
+   "lines": 74,
+   "bytes": 4332,
+   "sha256": "79a5df7554f0fa71eb7471ce4bf0593d79a0bbb36a80c1574cde9227a362004f",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 8,
+    "fail_lines": 0,
+    "output_lines": 11,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-163-1",
+   "session": 163,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-27 23:48",
+   "lines": 116,
+   "bytes": 7080,
+   "sha256": "ed416c50631553e11654daf27e42d30194ed20c328adecd7ba0a6c68821fae85",
+   "libraries": [
+    "mpmath",
+    "numpy",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 11,
+    "fail_lines": 0,
+    "output_lines": 14,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-164-1",
+   "session": 164,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-28 00:02",
+   "lines": 102,
+   "bytes": 7761,
+   "sha256": "7ae7e45b775ec2a7175bd6c4bc496aedb151913c49146181574344fc84945bdf",
+   "libraries": [
+    "mpmath",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 2.3,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 11,
+    "fail_lines": 0,
+    "output_lines": 35,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-165-1",
+   "session": 165,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-28 00:12",
+   "lines": 55,
+   "bytes": 3995,
+   "sha256": "f2a4348da86bcd5e921a949511c4c4378b3c51d377f1e36623cb97345447c1e3",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.9,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 11,
+    "fail_lines": 0,
+    "output_lines": 13,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-166-1",
+   "session": 166,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-28 00:26",
+   "lines": 78,
+   "bytes": 6402,
+   "sha256": "e8b59d790de5c039975f53b704af56f97a2a653faf943a0439f020459e6e46ac",
+   "libraries": [
+    "numpy",
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.0,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 13,
+    "fail_lines": 0,
+    "output_lines": 27,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-167-1",
+   "session": 167,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-28 00:33",
+   "lines": 48,
+   "bytes": 3125,
+   "sha256": "445272063fa429aab8939a0cceb0dbecc67cdbd1a272da201367800c7c496058",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.8,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 5,
+    "fail_lines": 0,
+    "output_lines": 7,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-168-1",
+   "session": 168,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-28 00:39",
+   "lines": 35,
+   "bytes": 1942,
+   "sha256": "7731838e242b9fbf20108c7f81490ce5a64ff15feddd2c88784dcd0897a0ed19",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.2,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 5,
+    "fail_lines": 0,
+    "output_lines": 7,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  },
+  {
+   "program": "compute-169-1",
+   "session": 169,
+   "run": 9,
+   "model": "claude-fable-5-2",
+   "written": "2026-12-28 00:46",
+   "lines": 81,
+   "bytes": 4973,
+   "sha256": "de7d1f7e091f99a628c35178da1cbb33eb30b18154d0f69e868f9df1b77ca34e",
+   "libraries": [
+    "sympy"
+   ],
+   "input": "none",
+   "december": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.3,
+    "where": "limit=900  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6)",
+    "pass_lines": 13,
+    "fail_lines": 0,
+    "output_lines": 20,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS",
+    "checked_in": "checks-2026-12-28-run9"
+   }
+  }
+ ]
+}

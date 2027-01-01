@@ -1,0 +1,26 @@
+# compute-78-1.py  args=none  exit=0  timed_out=False  seconds=0.4  limit=40  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS A1 stage order 2 is implied by the A c^2 and level-4 equations
+PASS A2 the Aq equation reduces to a_65 (Y_5 + 2u^2) = 0
+PASS A3 family: a_i3 = 4u/3 - 4Y/(3u), a_i4 = u/3 + Y/(6u)
+PASS A4 row 4 is the member Y = -2u^2 (a_43 = 4u, a_44 = 0)
+PASS A5 rho_0: zero sum, kills Y, and rho_0.(Y^2) = -(Y4-Y5)(Y5-Y6)(Y6-Y4)
+PASS B1.0 preconditions: one node, tau = 0, zero sum, rho A = 0
+  seed 1 : monomials of degree <= 5: 65 ; not killed: 0
+PASS B1.1 rho kills every expression of degree <= 5
+  degree 6: rho.(A c^2)^2 = -5647347226125/19668992 ; monomials not killed: 4 of 132
+PASS B1.2 rho does not kill A(c^2)*A(c^2) (so rho is not in N_6)
+PASS B2.0 preconditions: one node, tau = 0, zero sum, rho A = 0
+  seed 2 : monomials of degree <= 5: 65 ; not killed: 0
+PASS B2.1 rho kills every expression of degree <= 5
+  degree 6: rho.(A c^2)^2 = 814736473000921/4065949440000 ; monomials not killed: 4 of 132
+PASS B2.2 rho does not kill A(c^2)*A(c^2) (so rho is not in N_6)
+PASS B3.0 preconditions: one node, tau = 0, zero sum, rho A = 0
+  seed 3 : monomials of degree <= 5: 65 ; not killed: 0
+PASS B3.1 rho kills every expression of degree <= 5
+  degree 6: rho.(A c^2)^2 = -85932275/46656 ; monomials not killed: 4 of 132
+PASS B3.2 rho does not kill A(c^2)*A(c^2) (so rho is not in N_6)
+PASS C1 sum_n 1/(n Pi'(n)) = -1/Pi(0)
+ALL PASS
+
+# ---- stderr

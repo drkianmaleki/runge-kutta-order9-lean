@@ -1,0 +1,29 @@
+# compute-51-1.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=160  python 3.10.12  (Linux VM on the author's PC)
+# ---- stdout
+PASS  A1 K_3 reproduces cubics for the weight t(1-t)
+PASS  A2 K_3(1,2u) = 120 C(u)
+PASS  A3 kernel identity K(0,tau)(tD)'(tau) + D(0)K(tau,tau) = -5 K(1,tau) D(tau)
+PASS  B1 resultant in y is not identically zero
+resultant degree in u: 30
+factor: degree 4 multiplicity 3 : 2016*u**4 - 2240*u**3 + 840*u**2 - 120*u + 5
+  u = 0.0698799321718903  y = 0.416409567631083  D(2u) = -5.48778e-58  C(u) = -0.0221124  (excluded)
+  u = 0.0698799321718903  y = 0.723156986361876  D(2u) = -5.48778e-58  C(u) = -0.0221124  (excluded)
+  u = 0.0698799321718903  y = 0.942895803885482  D(2u) = -5.48778e-58  C(u) = -0.0221124  (excluded)
+  u = 0.208204783815542  y = 0.139759864343781  D(2u) = -1.05914e-57  C(u) = 0.0334734  (excluded)
+  u = 0.208204783815542  y = 0.723156986361876  D(2u) = -1.05914e-57  C(u) = 0.0334734  (excluded)
+  u = 0.208204783815542  y = 0.942895803885482  D(2u) = -1.05914e-57  C(u) = 0.0334734  (excluded)
+  u = 0.361578493180938  y = 0.139759864343781  D(2u) = 1.98816e-57  C(u) = -0.107855  (excluded)
+  u = 0.361578493180938  y = 0.416409567631083  D(2u) = 1.98816e-57  C(u) = -0.107855  (excluded)
+  u = 0.361578493180938  y = 0.942895803885482  D(2u) = 1.98816e-57  C(u) = -0.107855  (excluded)
+  u = 0.471447901942741  y = 0.139759864343781  D(2u) = -6.70773e-57  C(u) = 1.6109  (excluded)
+  u = 0.471447901942741  y = 0.416409567631083  D(2u) = -6.70773e-57  C(u) = 1.6109  (excluded)
+  u = 0.471447901942741  y = 0.723156986361876  D(2u) = -6.70773e-57  C(u) = 1.6109  (excluded)
+factor: degree 6 multiplicity 1 : 37632*u**6 - 56448*u**5 + 33824*u**4 - 10304*u**3 + 1680*u**2 - 140*u + 5
+factor: degree 12 multiplicity 1 : (long)
+  u = 0.232705638291241  y = 1.33618959076265  D(2u) = 0.00196388  C(u) = -0.0611514  b_12 = 0.06307800709  ADMISSIBLE
+  u = 0.441617116131536  y = 0.358927336423818  D(2u) = -0.0033147  C(u) = 0.900365  b_12 = 0.03310541792  ADMISSIBLE
+number of admissible real pairs (u, y): 2
+RESULT: candidate pairs remain; next test is the b-side
+ALL PASS
+
+# ---- stderr
