@@ -5410,6 +5410,153 @@
    }
   },
   {
+   "program": "certificate-row-15",
+   "file": "followups/certificate-row-15.py",
+   "runs": true,
+   "reads": [],
+   "written": "1 January 2027",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "header": true,
+    "pass_lines": 14,
+    "fail_lines": 0,
+    "output_lines": 34,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
+   "program": "certificate-row-14",
+   "file": "followups/certificate-row-14.py",
+   "runs": true,
+   "reads": [],
+   "written": "1 January 2027",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.7,
+    "header": true,
+    "pass_lines": 25,
+    "fail_lines": 0,
+    "output_lines": 52,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
+   "program": "certificate-row-16",
+   "file": "followups/certificate-row-16.py",
+   "runs": true,
+   "reads": [],
+   "written": "1 January 2027",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 1.7,
+    "header": true,
+    "pass_lines": 24,
+    "fail_lines": 0,
+    "output_lines": 42,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
+   "program": "certificate-row-13",
+   "file": "followups/certificate-row-13.py",
+   "runs": true,
+   "reads": [],
+   "written": "1 January 2027",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "header": true,
+    "pass_lines": 10,
+    "fail_lines": 0,
+    "output_lines": 24,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
+   "program": "certificate-row-7d",
+   "file": "followups/certificate-row-7d.py",
+   "runs": true,
+   "reads": [],
+   "written": "1 January 2027",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "header": true,
+    "pass_lines": 12,
+    "fail_lines": 0,
+    "output_lines": 29,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
+   "program": "certificate-row-7f",
+   "file": "followups/certificate-row-7f.py",
+   "runs": true,
+   "reads": [],
+   "written": "1 January 2027",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.6,
+    "header": true,
+    "pass_lines": 11,
+    "fail_lines": 0,
+    "output_lines": 28,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
+   "program": "certificate-row-7c",
+   "file": "followups/certificate-row-7c.py",
+   "runs": true,
+   "reads": [],
+   "written": "1 January 2027",
+   "stored": {
+    "exit": 0,
+    "timed_out": false,
+    "seconds": 0.5,
+    "header": true,
+    "pass_lines": 12,
+    "fail_lines": 0,
+    "output_lines": 24,
+    "says_all_pass": true,
+    "says_some_fail": false,
+    "last_line": "ALL PASS",
+    "error": "",
+    "verdict": "ALL PASS"
+   }
+  },
+  {
    "program": "join_97",
    "file": "followups/join_97.py",
    "runs": false,

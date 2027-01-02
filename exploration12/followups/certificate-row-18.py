@@ -2,7 +2,9 @@
 """certificate-row-18.py -- an exact form of the last step of row 18 (the leaf "12 not in T") of the model's table.
 
 A follow-up of the project, written by Claude (Fable 5.2) on 1 January 2027 in the project's chat. It is not a
-program of the runs, and nobody else has read it.
+program of the runs, and nobody else has read it. This is its second version, of the same day: check B1 now says
+that all six nodes are distinct, and check D3 compares with the printed numbers to half a unit of the last
+printed digit. No other statement changed.
 
 The step.  In the model's table of cases (session 168, section 3.3), row 18 with 12 not in T ends on
 "(R9) of 128B, 60 digits". The program of that step is compute-128-1.py (Script EB), part C. It takes the real
@@ -18,8 +20,8 @@ What this program shows, with no rounding in parts A to C.
   A.  The points are those of Script EB: the resultant of G and K~ is a constant times the cube of a quartic
       times an irreducible polynomial P12 of degree 12, and over K = Q[u]/(P12) the common root is y0 in K, with
       G = g3 (t - y0)(t^2 + e1 t + e0). This is the setting of the model's Lemma 142.1 and of its Script EP.
-  B.  At every root of P12, real or complex: the two other twins differ from each other and from 0, 2u, y0, 1
-      (so the two weights are defined), and the six nodes carry a rule that is exact to degree 8.
+  B.  At every root of P12, real or complex: the six nodes 0, 2u, y0, n, n', 1 are distinct (n, n' are the roots
+      of t^2 + e1 t + e0), and they carry a rule that is exact to degree 8.
   C.  The numerator of (R9), as an element A t + B of K[t]/(t^2 + e1 t + e0). Its norm B^2 - A B e1 + A^2 e0 is
       the product of the two orders. The norm is not zero in K. K is a field, so (R9) is not zero in either
       order at any root of P12, real or complex (Lemma 142.1).
@@ -196,11 +198,15 @@ def weight_parts(j):
 
 N3, D3 = weight_parts(3)
 N4, D4 = weight_parts(4)
-out("B1 n differs from 0, 2u, y0, n' and 1 at every root of P12 (the norm of the product of the differences is not "
-    "zero in K), so the weights of n and n' are defined", not norm(D3).is_zero and not norm(D4).is_zero)
+out("B1 the six nodes are distinct at every root of P12: 2u, 2u - 1, y0, y0 - 1 and y0 - 2u are not zero in K, and "
+    "the norm of the product of the differences of n from 0, 2u, y0, n', 1 is not zero in K; so the rule and its "
+    "weights are defined",
+    not twou.is_zero and not (twou - ONE).rem(P).is_zero and not y0.is_zero and not (y0 - ONE).rem(P).is_zero
+    and not (y0 - twou).rem(P).is_zero and not norm(D3).is_zero and not norm(D4).is_zero)
 omega = node_poly(X)
-out("B2 the six-node rule is exact to degree 8 at every root of P12: int_0^1 omega(x) x^i dx = 0 for i = 0, 1, 2, "
-    "as elements of K[t]/(t^2 + e1 t + e0)", all(Lzero(integral(omega, i)) for i in range(3)))
+out("B2 the six-node rule is exact to degree 8 at every root of P12: the nodes are distinct (B1) and "
+    "int_0^1 omega(x) x^i dx = 0 for i = 0, 1, 2, as elements of K[t]/(t^2 + e1 t + e0)",
+    all(Lzero(integral(omega, i)) for i in range(3)))
 
 # ================================================================ Part C: (R9), exactly
 print("== Part C: the condition (R9) of Script EB (lines 87 to 98), exactly")
@@ -279,10 +285,16 @@ sure = lambda v: bool(v.a > 0) or bool(v.b < 0)
 
 
 
-def inside(v, s):
-    """The enclosure v agrees with the printed number s (six digits) to a relative 1e-5."""
-    S = Q_(R(s))
-    return bool(abs(v - S).b < abs(S).a*Q_(R(1, 10**5)))
+def near(v, s, digits):
+    """The enclosure v rounds to the printed number s, which was printed with this many significant digits:
+    v lies within half a unit of the last of these digits."""
+    S = R(s)
+    e = 0
+    while abs(S) >= R(10)**(e + 1):
+        e += 1
+    while abs(S) < R(10)**e:
+        e -= 1
+    return bool(abs(v - Q_(S)).b <= Q_(R(1, 2)*R(10)**(e - digits + 1)).a)
 
 
 
@@ -319,9 +331,9 @@ out("D1 at the %d real roots of P12 with real twins, every enclosure of (R9) exc
     % (real_sets, len(sums)), good and len(sums) >= 4)
 out("D2 parts C and D agree: at each of these roots the product of the two sums equals the norm of part C divided "
     "by the norm of the denominators, to 40 digits", tied and real_sets >= 2)
-eb = ('0.0000146631', '-0.0000492153', '-0.0000116121', '0.0000960649')
+eb = ('1.46631e-5', '-4.92153e-5', '-1.16121e-5', '9.60649e-5')              # lines 13, 14, 17, 18 of its stored output
 out("D3 the four sums that Script EB printed (1.46631e-5, -4.92153e-5, -1.16121e-5, 9.60649e-5) are reproduced "
-    "to the digits printed", len(sums) == 4 and all(any(inside(v, s) for v in sums) for s in eb))
+    "to the 6 digits printed", len(sums) == 4 and all(sum(near(v, s, 6) for v in sums) == 1 for s in eb))
 
 print("Exact: parts A, B and C (rational numbers and polynomials; C1 holds at all twelve roots of P12). "
       "Part D: interval arithmetic with outward rounding, on roots isolated exactly.")

@@ -1,0 +1,28 @@
+# certificate-row-7c.py  args=none  exit=0  timed_out=False  seconds=0.5  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)
+# ---- stdout
+== Part A: the polynomial P(g) of Script BD, and the field K6 = Q[g]/(sextic)
+PASS A1 P(g) is the sextic 7938 g^6 - 27783 g^5 + 39438 g^4 - 28917 g^3 + 11473 g^2 - 2310 g + 181 up to a constant, and the sextic is irreducible over Q
+PASS A2 over K6 the 2 by 2 system of the script is not degenerate (m1 m3 - m2^2 is not zero), so y1 and y2 are the roots of t^2 - sig t + pi with sig, pi in K6
+== Part B: the tests of Script BD over K6, for the order (y1, y2) = (n, n')
+PASS B0 self-test of the arithmetic: n + n' = sig, n n' = pi, n/n = 1
+PASS B1 every quantity of the tests is defined at every root of the sextic and for both orders of y1, y2: the six nodes are distinct, h exists (6g - 4 y1 is not zero), and no denominator vanishes (every division was by an element whose norm is not zero in K6)
+PASS B2 no weight of the six-node rule vanishes, and the rule is exact to degree 8 (the moments of degree 6, 7, 8 hold exactly)
+PASS B3 the identity that the script tests on numbers (B-chk) holds exactly: Delta_4(w_3) = -B_3 S(y_3)
+== Part C: the two tests T1 and T2
+PASS C1 T1 is not zero for either order of y1, y2 at any root of the sextic, real or complex: its numerator has a norm that is not zero in K6, and K6 is a field. So no node set passes the two tests
+PASS C2 the numerator of T2 is zero exactly, at every root of the sextic and for both orders (the script prints values of the size 1e-48 for T2)
+== Part D: the tests at the real roots of the sextic, in interval arithmetic with 120 digits
+   g in [0.21087391200843501, 0.21087391200843501], y1 in [0.84655147632046974, 0.84655147632046974], y2 in [0.54344572139983525, 0.54344572139983525], h in [0.67699724312452174, 0.67699724312452174]: T1 in [-0.8954719983648095, -0.8954719983648095]
+   g in [0.21087391200843501, 0.21087391200843501], y1 in [0.54344572139983525, 0.54344572139983525], y2 in [0.84655147632046974, 0.84655147632046974], h in [0.47065173948791972, 0.47065173948791972]: T1 in [-0.95006961668332084, -0.95006961668332084]
+   g in [0.42940042212091385, 0.42940042212091385], y1 in [0.98132749752703826, 0.98132749752703826], y2 in [0.7460881661381747, 0.7460881661381747], h in [0.89218960048994867, 0.89218960048994867]: T1 in [0.61180980959087504, 0.61180980959087504]
+   g in [0.42940042212091385, 0.42940042212091385], y1 in [0.7460881661381747, 0.7460881661381747], y2 in [0.98132749752703826, 0.98132749752703826], h in [0.95222511461817688, 0.95222511461817688]: T1 in [0.99789537922466144, 0.99789537922466144]
+PASS D1 the sextic has exactly 2 real roots; at both, y1 and y2 are real, and the enclosures of T1 for the 4 node sets exclude zero; the enclosures of T2 contain zero and are narrower than 1e-90
+PASS D2 parts C and D agree, to 40 digits: at each real root, the product over the two orders of the numerator of T1 equals the norm of the exact value
+PASS D3 the points that Script BD printed are reproduced to the 12 digits printed: g, y1, y2, y3 and h of the four node sets
+PASS D4 the values of T1 (8 digits) and the six weights (6 digits) of each of the four node sets that Script BD printed are reproduced
+Exact: parts A, B and C (rational numbers and polynomials; B1 to B3, C1 and C2 hold at all six roots of the sextic). Part D: interval arithmetic with outward rounding, on roots isolated exactly.
+Not tested: the statements of sessions 48 and 52 that lead to these tests, and that the tests are the right conditions for this leaf.
+run time 0.3 s
+ALL PASS
+
+# ---- stderr

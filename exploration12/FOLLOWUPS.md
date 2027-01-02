@@ -2,7 +2,7 @@
 
 The 171 programs in `programs/` are kept as the model wrote them. Where one of them stopped for a reason of code, left a question, or did not finish, the project wrote a corrected copy or a follow-up program, in December 2026 and on 1 January 2027. Claude wrote them in the project's chat, outside the nine runs. They are kept here with their outputs. The files named `certificate-row-...` are exact forms of last steps that the model's table has on numbers; the folder's `README.md` says what they show.
 
-`run_all.py` runs the 9 of them that are programs of their own, and compares each result with the stored one. The other two, `join_97.py` and `fix_153.py`, built a corrected copy from files of the project. They are kept as records and are not run: `join_97.py` because it reads the two parts of the model's reply in session 97 from a file of the project that is not in this repository; `fix_153.py` because it reads a program from the project's own folders and writes beside them. What they built is compared with the originals in the last section.
+`run_all.py` runs the 16 of them that are programs of their own, and compares each result with the stored one. The other two, `join_97.py` and `fix_153.py`, built a corrected copy from files of the project. They are kept as records and are not run: `join_97.py` because it reads the two parts of the model's reply in session 97 from a file of the project that is not in this repository; `fix_153.py` because it reads a program from the project's own folders and writes beside them. What they built is compared with the originals in the last section.
 
 ## The files
 
@@ -26,8 +26,22 @@ The 171 programs in `programs/` are kept as the model wrote them. Where one of t
 | `followups/diag_157.log` | output of diag_157.py |
 | `followups/compute-2-2-rank.py` | written on 1 January 2027: the three ranks that compute-2-2 was written to print, each computed exactly in three ways, and a measurement of why compute-2-2 does not finish |
 | `followups/compute-2-2-rank.log` | output of compute-2-2-rank.py |
-| `followups/certificate-row-18.py` | written on 1 January 2027: an exact form of the last step of row 18 (12 not in T) of the model's table, the condition (R9), which compute-128-1 decides on 60-digit numbers |
+| `followups/certificate-row-18.py` | written on 1 January 2027, second version of the same day: an exact form of the last step of row 18 (12 not in T) of the model's table, the condition (R9), which compute-128-1 decides on 60-digit numbers |
 | `followups/certificate-row-18.log` | output of certificate-row-18.py |
+| `followups/certificate-row-15.py` | written on 1 January 2027: an exact form of the numerical last steps of row 15 of the model's table, which compute-117-1 and compute-118-1 decide on 60-digit numbers |
+| `followups/certificate-row-15.log` | output of certificate-row-15.py |
+| `followups/certificate-row-14.py` | written on 1 January 2027: an exact form of the numerical last steps of row 14, Frames A and B, of the model's table, which compute-120-1 to compute-125-1 and compute-127-1 decide on 60-digit numbers |
+| `followups/certificate-row-14.log` | output of certificate-row-14.py |
+| `followups/certificate-row-16.py` | written on 1 January 2027: an exact form of the numerical last steps of row 16 of the model's table, which compute-106-1 to compute-112-1 decide on numbers of 50 to 70 digits |
+| `followups/certificate-row-16.log` | output of certificate-row-16.py |
+| `followups/certificate-row-13.py` | written on 1 January 2027: an exact form of the numerical last step of row 13 of the model's table, which compute-97-1 (joined: compute-97-1-joined.py) decides on 60-digit numbers |
+| `followups/certificate-row-13.log` | output of certificate-row-13.py |
+| `followups/certificate-row-7d.py` | written on 1 January 2027: an exact form of the numerical last step of leaf 7d of the model's table, which compute-57-1 decides on 60-digit numbers |
+| `followups/certificate-row-7d.log` | output of certificate-row-7d.py |
+| `followups/certificate-row-7f.py` | written on 1 January 2027: an exact form of the numerical last step of leaf 7f of the model's table, which compute-70-1 decides on 60-digit numbers |
+| `followups/certificate-row-7f.log` | output of certificate-row-7f.py |
+| `followups/certificate-row-7c.py` | written on 1 January 2027: an exact form of the numerical last step of leaf 7c of the model's table, which compute-52-1 decides on 50-digit numbers |
+| `followups/certificate-row-7c.log` | output of certificate-row-7c.py |
 
 ## The stored results
 
@@ -44,6 +58,13 @@ Read off the stored outputs, in the same way as in `PROGRAMS.md`.
 | `followups/diag_157.py` | December 2026 | ALL PASS | 5 | 0 | ALL PASS t=1s |
 | `followups/compute-2-2-rank.py` | 1 January 2027 | ALL PASS | 9 | 0 | ALL PASS |
 | `followups/certificate-row-18.py` | 1 January 2027 | ALL PASS | 11 | 0 | ALL PASS |
+| `followups/certificate-row-15.py` | 1 January 2027 | ALL PASS | 14 | 0 | ALL PASS |
+| `followups/certificate-row-14.py` | 1 January 2027 | ALL PASS | 25 | 0 | ALL PASS |
+| `followups/certificate-row-16.py` | 1 January 2027 | ALL PASS | 24 | 0 | ALL PASS |
+| `followups/certificate-row-13.py` | 1 January 2027 | ALL PASS | 10 | 0 | ALL PASS |
+| `followups/certificate-row-7d.py` | 1 January 2027 | ALL PASS | 12 | 0 | ALL PASS |
+| `followups/certificate-row-7f.py` | 1 January 2027 | ALL PASS | 11 | 0 | ALL PASS |
+| `followups/certificate-row-7c.py` | 1 January 2027 | ALL PASS | 12 | 0 | ALL PASS |
 
 ## How the corrected copies differ from the originals
 

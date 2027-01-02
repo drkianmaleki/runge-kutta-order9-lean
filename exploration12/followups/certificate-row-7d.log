@@ -1,0 +1,33 @@
+# certificate-row-7d.py  args=none  exit=0  timed_out=False  seconds=0.6  limit=600  (Linux 6.8.0-149-generic, python 3.10.12, sympy 1.14.0, mpmath 1.3.0, numpy 2.2.6; run_all.py of 2027-01-01)
+# ---- stdout
+== Part A: the eliminant of Script BI, and the field K6 = Q[w1]/(sextic)
+PASS A1 the quartics Pi_4 = A + s B are orthogonal to t (1 - t), t^2 (1 - t), t^3 (1 - t) for every s; the eliminant is (w1 - 1) * sextic/588 with sextic = 4704 w1^6 - 17640 w1^5 + 26852 w1^4 - 21098 w1^3 + 8932 w1^2 - 1897 w1 + 152, which is irreducible over Q
+PASS A2 over K6: B(w1) is not zero; with s = -A(w1)/B(w1), both w1 and 2 w1 - 1 are roots of Pi_4; the other two nodes are the roots of t^2 + c1 t + c2 with c1, c2 in K6
+== Part B: the closed test of Script BI over K6, for the order (w3, w4) = (n', n)
+PASS B0 self-test of the arithmetic: n + n' = -c1, n n' = c2, n/n = 1, Pi_4(n) = 0
+PASS B1 every quantity of the closed test is defined at every root of the sextic and for both orders of the two further nodes: the six nodes are distinct and no denominator vanishes (every division was by an element whose norm is not zero in K6)
+PASS B2 no weight of the six-node rule vanishes, and the rule is exact to degree 8 (the moments of degree 6, 7, 8 hold exactly)
+PASS B3 the identity that the script tests on numbers holds exactly: K_7 = beta_3 V^2 (2W - V)/W^3
+== Part C: the test value T0 = I_Q(w4)/max|q_i|
+PASS C1 T0 is not zero for either order of the two further nodes at any root of the sextic, real or complex: I_Q(w4) has a norm that is not zero in K6, and K6 is a field. So no node set passes the tests T0 to T3
+   for information: the norms of T1, T2, T3 are zero in K6: [False, False, False]
+== Part D: the closed test at the real roots of the sextic, in interval arithmetic with 120 digits
+   w1 in [0.19096073319598018, 0.19096073319598018], w3 in [0.83957312322450112, 0.83957312322450112], w4 in [0.52536538388321137, 0.52536538388321137]: T0 in [-0.0073293497500158526, -0.0073293497500158526]
+      T1 in [0.025000796075418502, 0.025000796075418502], T2 in [0.013134552827548125, 0.013134552827548125], T3 in [0.0069004393883791403, 0.0069004393883791403]
+   w1 in [0.19096073319598018, 0.19096073319598018], w3 in [0.52536538388321137, 0.52536538388321137], w4 in [0.83957312322450112, 0.83957312322450112]: T0 in [0.016178273759468613, 0.016178273759468613]
+      T1 in [0.0041714097363127243, 0.0041714097363127243], T2 in [0.0035022035005651666, 0.0035022035005651666], T3 in [0.0029403559311372778, 0.0029403559311372778]
+   w1 in [0.70182114987245351, 0.70182114987245351], w3 in [0.91977540597591544, 0.91977540597591544], w4 in [0.135421855901024, 0.135421855901024]: T0 in [0.0015907287823587621, 0.0015907287823587621]
+      T1 in [0.016104519490279348, 0.016104519490279348], T2 in [0.0021809039177678422, 0.0021809039177678422], T3 in [0.00029534205608593542, 0.00029534205608593542]
+   w1 in [0.70182114987245351, 0.70182114987245351], w3 in [0.135421855901024, 0.135421855901024], w4 in [0.91977540597591544, 0.91977540597591544]: T0 in [-0.13836914008260388, -0.13836914008260388]
+      T1 in [0.0030658876401826836, 0.0030658876401826836], T2 in [0.0028199280489255691, 0.0028199280489255691], T3 in [0.0025937004660233865, 0.0025937004660233865]
+PASS D1 the sextic has exactly 2 real roots; at both, the two further nodes are real, and the enclosures of T0 for the 4 node sets exclude zero
+PASS D2 parts C and D agree, to 40 digits: at each real root, the products over the two orders of I_Q(w4), T1, T2 and T3 equal the norms of the exact values
+PASS D3 the points that Script BI printed are reproduced: the two real roots (to 14 of the 15 digits printed) and the nodes of the four node sets (15 digits)
+PASS D4 the six weights of each of the four node sets that Script BI printed are reproduced to 10 digits
+PASS D5 the tests T0 to T3 of each of the four node sets that Script BI printed are reproduced to 12 digits
+Exact: parts A, B and C (rational numbers and polynomials; B1 to B3 and C1 hold at all six roots of the sextic). Part D: interval arithmetic with outward rounding, on roots isolated exactly.
+Not tested: Theorem 57A and the lemmas of sessions 55 to 57 that lead to this test, and that the test is the right condition for this leaf.
+run time 0.4 s
+ALL PASS
+
+# ---- stderr
